@@ -19,7 +19,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <FirebaseProvider>
-        <body className={`antialiased`}>
+        <body className={`snap-y snap-mandatory overflow-y-scroll h-screen`}>
           <Header />
           {children}
           <SnsButtons />
