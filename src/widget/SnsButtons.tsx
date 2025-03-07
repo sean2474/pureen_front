@@ -33,7 +33,7 @@ const snsLinks = [
   },
   {
     name: "Blog",
-    icon: "/sns_logo/youtube.png", // 예시로 중복 아이콘
+    icon: "/sns_logo/naver_blog.png", 
     url: "https://blog.naver.com/pureen_skin",
   },
 ]
@@ -77,7 +77,7 @@ export function SnsButtons() {
             <Image
               src={sns.icon}
               alt={sns.name}
-              width={28}   // 아이콘 크기
+              width={28}
               height={28}
             />
           </Link>

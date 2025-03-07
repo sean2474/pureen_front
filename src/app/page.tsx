@@ -1,3 +1,4 @@
+import { Divider } from "@/components/Divider";
 import { LocationIcon } from "@/components/Icons";
 import { NaverMap } from "@/components/NaverMap";
 import ScrollReveal from "@/components/ScrollReveal";
@@ -6,9 +7,6 @@ import Image from "next/image";
 import Link from "next/link";
 
 export default function HomePage() {
-  const Divider = () => (
-    <ScrollReveal className="w-8 border border-gray-400 h-0" side="left"/>
-  )
   return (
     <main className="min-h-screen">
       <HeroSlider />

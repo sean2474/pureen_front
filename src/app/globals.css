@@ -18,8 +18,9 @@
 
 :root {
   --background: #f3ece1;
-  --font: #6f594c;
   --secondary: #fbf6f3;
+  --font: #6f594c;
+  --font-secondary: #a28770;
 }
 
 html {
@@ -30,10 +31,31 @@ body {
   color: var(--foreground);
   background: var(--background);
   font-family: "GowunBatang";
-
+  color: #383838;
 }
+
 .scroll-reveal-show {
   @apply translate-y-0 translate-x-0 opacity-100;
+}
+
+.title {
+  @apply text-4xl lg:text-5xl font-bold
+}
+
+.title-sm {
+  @apply text-3xl font-bold
+}
+
+.subtitle {
+  @apply font-bold text-sm lg:text-base
+}
+
+.paragraph {
+  @apply leading-snug break-keep text-base text-balance
+}
+
+.paragraph-sm {
+  @apply leading-snug break-keep text-xs lg:text-sm text-balance
 }
 
 * {

@@ -72,9 +72,7 @@ export default function ScrollReveal({
   return (
     <div
       ref={ref}
-      // 초기 상태: transform + opacity로 숨겨놓기
-      // 나타날 때 .scroll-reveal-show를 추가하여 transform, opacity가 0으로 변화
-      className={`scroll-reveal transition-all duration-1000 delay-100 ease-out ${initialTransform} ${className}`}
+      className={`scroll-reveal transition-all duration-[1300ms] delay-100 ease-[cubic-bezier(.14,.46,0,1.34)] ${initialTransform} ${className}`}
       style={{
         transitionDelay: delay,
       }}

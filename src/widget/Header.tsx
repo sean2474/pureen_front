@@ -16,7 +16,6 @@ const menuItems = [
       { name: "의료진안내", href: "/about/staff" },
       { name: "오시는길", href: "/about/map" },
       { name: "병원내부사진", href: "/about/gallery" },
-      { name: "공지사항", href: "/notice" },
     ],
   },
   {
@@ -148,7 +147,7 @@ export const Header = () => {
           <Link
             className={`
               absolute top-6 lg:relative lg:top-0 transition-all duration-500 ease-out
-              flex cursor-pointer -mt-2
+              flex cursor-pointer -mt-2 z-50
               ${
                 mobileMenuOpen
                   ? "left-1/2 -translate-x-2/3 scale-[2] top-[72px]"
@@ -157,6 +156,7 @@ export const Header = () => {
               ${!scrolled ? "lg:-mt-4" : ""}
             `}
             href={"/"}
+            onClick={() => setMobileMenuOpen(false)}
           >
             <Image
               src={`/main_logo.png`}
