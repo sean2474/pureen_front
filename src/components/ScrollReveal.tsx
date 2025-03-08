@@ -8,6 +8,7 @@ interface ScrollRevealProps {
   side?: Side; // 기본값: "bottom"
   className?: string;
   delay?: string;
+  revealHeight?: string
 }
 
 /**
@@ -21,6 +22,7 @@ export default function ScrollReveal({
   side = "bottom",
   className,
   delay = "0ms",
+  revealHeight = "-30%",
   children,
 }: PropsWithChildren<ScrollRevealProps>) {
   const ref = useRef<HTMLDivElement>(null);
@@ -39,7 +41,7 @@ export default function ScrollReveal({
       },
       {
         root: null,            // 뷰포트를 기준
-        rootMargin: "0px 0px -30% 0px",
+        rootMargin: `0px 0px ${revealHeight} 0px`,
         threshold: 0,         // 요소가 1px이라도 뷰포트에 들어오면 isIntersecting = true
       }
     );

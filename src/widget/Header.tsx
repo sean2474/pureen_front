@@ -204,7 +204,7 @@ export const Header = () => {
         ${!scrolled ? "lg:h-36" : ""}
         ${
           mobileMenuOpen
-            ? "h-full bg-opacity-90 overflow-y-scroll"
+            ? "h-full bg-opacity-90 overflow-y-scroll overflow-x-hidden"
             : "bg-opacity-50 delay-300 lg:delay-0"
         }
       `}

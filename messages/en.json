@@ -144,5 +144,112 @@
       "separator": "/",
       "part2": "PURE SKIN GREEN DERMATOLOGY"
     }
+  },
+  "staff": {
+    "banner": {
+      "subtitle": "PUREEN DERMATOLOGY",
+      "title": "Our Doctors",
+      "paragraph1": "Introducing the dedicated and experienced",
+      "paragraph2": "medical team of Pureen Dermatology."
+    },
+    "doctor1": {
+      "name": "Dr. Kim Yeonjin",
+      "subTitle": "Board Certified Dermatologist",
+      "linkLabel": "",
+
+      "section1Title": "Media Appearances",
+      "section1Item1": "SBS Morning Wide, Good Morning",
+      "section1Item2": "KBS Mystery of Life, Morning Forum, Good Morning Korea",
+      "section1Item3": "MBC Good Day, Morning Live",
+      "section1Item4": "MBN Secrets of the Tongue, King of Thumb, JTBC Doctor’s Match",
+      "section1Item5": "YTN King of Thumb, Channel A My Body",
+      
+      "section2Title": "Education & Career",
+      "section2Item1": "Graduated from Ewha Womans University, College of Medicine",
+      "section2Item2": "Master’s & Ph.D. at Ewha Womans University Medical School",
+      "section2Item3": "Completed Dermatology Residency at Ewha Medical Center, Ph.D.",
+      "section2Item4": "Adjunct Professor at Ewha Womans Univ. Medical Center",
+      
+      "section3Title": "Publications & Activities",
+      "section3Item1": "Author of ‘Beautiful Skin’ (2008)",
+      "section3Item2": "Author of ‘Before Fashion, Skincare Comes First’ (2015)",
+      "section3Item3": "Author of ‘Semi-permanent Makeup by Dermatologist’ (2018)",
+      "section3Item4": "Served as editorial board member of K.Derm Society",
+      "section3Item5": "Member of volunteer group “Skin Love Sharing”",
+      "section3Item6": "Executive board member of Korean Society for Laser Medicine & Surgery",
+      "section3Item7": "Public relations director of Seocho-gu Medical Association"
+    },
+
+    "doctor2": {
+      "name": "Dr. Kang Minjeong",
+      "subTitle": "Board Certified Dermatologist",
+      "linkLabel": "",
+
+      "section1Title": "Academic Societies",
+      "section1Item1": "Korean Dermatological Association",
+      "section1Item2": "Korean Society for Dermatology",
+      "section1Item3": "Korean Acne Society",
+      "section1Item4": "Korean Society for Laser Dermatology",
+      "section1Item5": "Korean Society for Aesthetic Dermatology",
+      "section1Item6": "Korean Anti-aging Dermatology Society",
+      "section1Item7": "Korean Hair Research Society",
+      "section1Item8": "Korean Society of Cosmetic Medicine",
+      "section1Item9": "Board Certified Dermatologist",
+
+      "section2Title": "Education & Career",
+      "section2Item1": "Graduated from Ewha Womans University, College of Medicine",
+      "section2Item2": "Dermatology residency at Ewha University",
+      "section2Item3": "Master’s & Ph.D. at Ewha Womans University Medical School",
+      "section2Item4": "Former Director, Chan & Park Dermatology (Yeouido)",
+      "section2Item5": "Former Director, Chan & Park Dermatology (Yangjae)",
+      "section2Item6": "Former Director, Chan & Park Dermatology (Mokdong)"
+    },
+
+    "doctor3": {
+      "name": "Dr. Lee Yuna",
+      "subTitle": "Board Certified Dermatologist",
+      "linkLabel": "",
+
+      "section1Title": "Education & Career",
+      "section1Item1": "Graduated from Ewha Womans University",
+      "section1Item2": "Graduated from Konkuk University Graduate School of Medicine",
+      "section1Item3": "Dermatology residency at Konkuk University Hospital",
+      "section1Item4": "Adjunct Associate Professor at Konkuk University Hospital",
+      "section1Item5": "Former Director, Chang Dermatology",
+
+      "section2Title": "Academic Societies",
+      "section2Item1": "Korean Dermatological Association",
+      "section2Item2": "Korean Society for Dermatology",
+      "section2Item3": "Korean Society for Laser Dermatology",
+      "section2Item4": "Korean Anti-aging Dermatology Society",
+      "section2Item5": "Korean Society for Aesthetic Dermatology",
+      "section2Item6": "Korean Acne Society",
+      "section2Item7": "Korean Hair Research Society",
+      "section2Item8": "Korean Society of Cosmetic Medicine"
+    },
+
+    "doctor4": {
+      "name": "Dr. Kim Heejin",
+      "subTitle": "Pureen Dermatology (2nd Branch)",
+      "linkLabel": "Go to 2nd Branch",
+
+      "section1Title": "Education & Career",
+      "section1Item1": "Mt. Sinai Hospital, New York",
+      "section1Item2": "Mt. Sinai Medical Center (NY) Internship",
+      "section1Item3": "Mt. Sinai Hospital, New York",
+      "section1Item4": "Mt. Sinai Medical Center (NY) Residency",
+      "section1Item5": "Weill Cornell Medical Center, New York",
+      "section1Item6": "Weill Cornell Medical Center Fellowship",
+      "section1Item7": "NYU Medical Center Fellowship",
+      "section1Item8": "VYU Medical Center Fellowship",
+      "section1Item9": "Thomas Jefferson University (Clinical Instructor)",
+
+      "section2Title": "Academic Societies",
+      "section2Item1": "American Society for Laser Medicine and Surgery",
+      "section2Item2": "American Academy of Aesthetic Medicine",
+      "section2Item3": "Obesity Medicine Association",
+      "section2Item4": "American Academy of Anti-Aging Medicine",
+      "section2Item5": "Licensed in both Korea & USA"
+    }
   }
 }

@@ -144,5 +144,109 @@
       "separator": "/",
       "part2": "PURE SKIN GREEN DERMATOLOGY"
     }
+  },
+  "staff": {
+    "banner": {
+      "subtitle": "PUREEN DERMATOLOGY",
+      "title": "의료진 안내",
+      "paragraph1": "풍부한 경험과 끊임없이 노력하는",
+      "paragraph2": "퓨린피부과의 의료진을 소개합니다."
+    },
+    "doctor1": {
+      "name": "김연진 대표원장",
+      "subTitle": "퓨린피부과 전문의",
+      "linkLabel": "",
+
+      "section1Title": "방송출연",
+      "section1Item1": "SBS 모닝와이드, 좋은아침",
+      "section1Item2": "KBS 생로병사의 비밀, 아침마당, 굿모닝 대한민국",
+      "section1Item3": "MBC 기분좋은날, 생방송 오늘아침",
+      "section1Item4": "MBN 천기누설, 엄지의 제왕 JTBC 닥터의승부",
+      "section1Item5": "YTN 엄지의제왕, ChA 나는 몸신이다",
+
+      "section2Title": "학력 및 경력",
+      "section2Item1": "이화여자대학교 의과대학 졸업",
+      "section2Item2": "이화여자대학교 의과대학 대학원 졸업",
+      "section2Item3": "이화의료원 피부과 전문의, 박사학위 취득",
+      "section2Item4": "이화여자 대학교 의료원 피부과 외래교수",
+
+      "section3Title": "도서 및 활동",
+      "section3Item1": "피부미인 도서 저자 2008",
+      "section3Item2": "연예보다 패션보다 피부가 먼저다 저자 2015",
+      "section3Item3": "피부과 의사가 알려주는 반영구 메이크업 저자 2018",
+      "section3Item4": "피부과의사회 간행위원회 간사 역임",
+      "section3Item5": "봉사단체 피부사랑 나눔회 회원",
+      "section3Item6": "대한의학 레이저학회 이사",
+      "section3Item7": "서초구 의사회 공보이사"
+    },
+    "doctor2": {
+      "name": "강민정 원장",
+      "subTitle": "퓨린피부과 전문의",
+      "linkLabel": "",
+
+      "section1Title": "학회활동",
+      "section1Item1": "대한피부과 의사회 정회원",
+      "section1Item2": "대한 피부과학회 정회원",
+      "section1Item3": "대한 여드름학회 회원",
+      "section1Item4": "대한 레이저피부모발학회 회원",
+      "section1Item5": "대한 피부미용외과학회 회원",
+      "section1Item6": "대한 항노화학회 회원",
+      "section1Item7": "대한 모발학회 회원",
+      "section1Item8": "대한 화장품의학회 회원",
+      "section1Item9": "피부과전문의",
+
+      "section2Title": "학회활동",
+      "section2Item1": "이화여자대학교 의과대학 졸업",
+      "section2Item2": "이화여자대학교 피부과 전문의",
+      "section2Item3": "이화여자대학교 의과대학 의학과 석/박사 취득",
+      "section2Item4": "전) 여의도 차앤박피부과 원장",
+      "section2Item5": "전) 양재 차앤박피부과 원장",
+      "section2Item6": "전) 목동 차앤박피부과 원장"
+    },
+    "doctor3": {
+      "name": "이유나 원장",
+      "subTitle": "퓨린피부과 전문의",
+      "linkLabel": "",
+
+      "section1Title": "학력 및 경력",
+      "section1Item1": "이화여자대학교 졸업",
+      "section1Item2": "건국대학교 의학전문대학원 졸업",
+      "section1Item3": "건국대학교병원 피부과 전문의",
+      "section1Item4": "건국대학교병원 피부과 외래부교수",
+      "section1Item5": "전) 창피부과 원장",
+
+      "section2Title": "학회활동",
+      "section2Item1": "대한 피부과의사회 정회원",
+      "section2Item2": "대한 피부과학회 정회원",
+      "section2Item3": "대한 레이저피부모발학회 회원",
+      "section2Item4": "대한 피부항노화학회 회원",
+      "section2Item5": "대한 피부미용외과학회 회원",
+      "section2Item6": "대한 여드름학회 회원",
+      "section2Item7": "대한 모발학회 회원",
+      "section2Item8": "대한 화장품의학회 회원"
+    },
+    "doctor4": {
+      "name": "김희진 원장",
+      "subTitle": "퓨린피부과 2호점",
+      "linkLabel": "2호점 바로가기",
+
+      "section1Title": "학력 및 경력",
+      "section1Item1": "뉴욕 마운트 사이나이 병원",
+      "section1Item2": "New York Mt Sinai Medical Center 인턴수료",
+      "section1Item3": "뉴욕 마운트 사이나이 병원",
+      "section1Item4": "New York Mt Sinai Medical Center 레지던트 수료",
+      "section1Item5": "뉴욕 코넬대 병원",
+      "section1Item6": "Weill Cornell Medical Center 전임의",
+      "section1Item7": "뉴욕대 학병원",
+      "section1Item8": "VYU Medical center 전임의",
+      "section1Item9": "토마스 제퍼슨 대학 (Thomas Jefferson University clinical instructor)",
+
+      "section2Title": "학회 활동",
+      "section2Item1": "American Society for Laser Medicine and Surgery",
+      "section2Item2": "American Academy of Aesthetic Medicine",
+      "section2Item3": "Obesity Medicine Association",
+      "section2Item4": "American Academy of Anti-Aging Medicine",
+      "section2Item5": "한국/미국의사면허 복수 소지자"
+    }
   }
 }
