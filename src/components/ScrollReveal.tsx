@@ -6,8 +6,8 @@ type Side = "left" | "right" | "top" | "bottom";
 
 interface ScrollRevealProps {
   side?: Side; // 기본값: "bottom"
-  className?: string
-  delay?: string
+  className?: string;
+  delay?: string;
 }
 
 /**
@@ -29,29 +29,26 @@ export default function ScrollReveal({
     const element = ref.current;
     if (!element) return;
 
-    // IntersectionObserver로 화면 진입 감지
+    // IntersectionObserver 옵션: rootMargin을 이용해 "중앙 근처"에서 isIntersecting이 true가 되도록 조정
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
-          // 뷰포트에 들어오면 애니메이션 클래스 추가
           element.classList.add("scroll-reveal-show");
-          // 한 번 나타난 뒤에는 옵저버 해제(원한다면)
           observer.unobserve(entry.target);
         }
       },
       {
-        threshold: 0.1, // 10% 정도 보이면 실행
+        root: null,            // 뷰포트를 기준
+        rootMargin: "0px 0px -30% 0px",
+        threshold: 0,         // 요소가 1px이라도 뷰포트에 들어오면 isIntersecting = true
       }
     );
 
     observer.observe(element);
-
-    // cleanup
     return () => observer.disconnect();
   }, []);
 
   // side(방향)에 따른 초기 transform 설정
-  // (Tailwind 클래스 + 커스텀 CSS 혼합 사용)
   let initialTransform = "";
   switch (side) {
     case "left":

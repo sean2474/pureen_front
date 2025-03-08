@@ -1,0 +1,148 @@
+{
+  "home": {
+    "specialThreeTitle": "Three Special Highlights of Pureen",
+    "specialThreeDescription": "Since its inception, Pureen Dermatology has prioritized safety, quality products, and cleanliness above all else. We never compromise on convenience or cost, always striving for the highest standards. Led by Dr. Kim Yeon-jin, a board-certified dermatologist, our clinic has been operating since 2002, founded on consistent research and extensive clinical experience.",
+
+    "banner1Title": "7 Promises",
+    "banner1Description": "We cherish our gratitude to everyone who visits Pureen Dermatology and therefore uphold the following 7 promises.",
+    "banner1Button": "Learn More",
+
+    "banner2Title": "CLEAN SYSTEM",
+    "banner2Description": "As a board-certified dermatologist, Dr. Kim Yeon-jin has been running the clinic for nearly 20 years, grounded in continuous research and clinical expertise.",
+    "banner2Button": "Learn More",
+
+    "youtubeTitle": "PUREEN YOUTUBE",
+    "youtubeSubtitle": "Secret Notes by Dr. Kim Yeon-jin, Board-Certified Dermatologist at Pureen Dermatology",
+
+    "scheduleAlt": "Schedule",
+
+    "pureSkinGreen": "PURE SKIN GREEN DERMATOLOGY",
+    "pureenDermTitle": "PUREEN DERMATOLOGY",
+    "pureenDermDescription": "From the very beginning, Pureen Dermatology has maintained an unwavering commitment to safety, top-quality products, and cleanliness. We never settle for less when it comes to convenience or cost, always pursuing the very best.",
+    
+    "locationButton": "Directions"
+  },
+  "heroSlider": {
+    "overlay1Title": "PURE SKIN GREEN DERMATOLOGY",
+    "overlay1Desc": "From the beginning, Pureen Dermatology has always prioritized safety, quality products, and cleanliness, never compromising on convenience or cost and constantly striving for the very best.",
+
+    "overlay2Title": "Pureen's CLEAN SYSTEM",
+    "overlay2Desc": "At Pureen, every instrument used in treatments is thoroughly sterilized. We follow a strict 'one instrument per patient' policy to maintain a rigorous CLEAN SYSTEM.",
+
+    "overlay3Title": "A Hygienic Treatment Environment",
+    "overlay3Desc": "Pureen Dermatology places the utmost importance on cleanliness and hygiene throughout our entire facility.",
+
+    "overlay4Title": "Highly Experienced Medical Team",
+    "overlay4Desc": "Our dedicated medical staff continuously conducts research and strives for the highest level of patient satisfaction at Pureen Dermatology."
+  },
+  "aboutIntro": {
+    "banner": {
+      "subtitle": "PUREEN DERMATOLOGY",
+      "title": "Greeting",
+      "paragraph": "Pureen always strives to be kind and ensure you are satisfied with your improved skin."
+    },
+    "section2": {
+      "subtitle": "Pureen Dermatology Specialist",
+      "title": "Dr. Kim Yeonjin",
+      "paragraph": "We value natural beauty, insist on safe procedures and quality equipment, and always continue to learn and grow."
+    },
+    "section3": {
+      "heading1": "Three Special Advantages",
+      "heading2": "of Pureen",
+      "paragraph1": "Since opening, Pureen has always prioritized safety, high-quality products, and cleanliness.",
+      "paragraph2": "We never compromise on convenience or cost, always striving to deliver the very best.",
+      "paragraph3": "Dr. Kim, a board-certified dermatologist since 2002, has continuously operated this clinic based on her extensive research and clinical experience."
+    },
+    "section4": {
+      "heading1": "Seven Promises",
+      "heading2": "from Pureen",
+      "paragraph1": "We always keep gratitude for our visitors in mind, and aim to maintain these seven promises:",
+      "list1": "1. Treating patients as we would treat ourselves and our own families",
+      "list2": "2. Only introducing treatments that we've personally tried and found truly beneficial",
+      "list3": "3. Using top-notch equipment and materials",
+      "list4": "4. Avoiding unnecessary procedures and prioritizing safety above all else",
+      "list5": "5. Committing to honest care and aiming for the best outcome for each cost",
+      "list6": "6. Constantly studying and researching improvements",
+      "list7": "7. Emphasizing the treatment of fundamental skin conditions"
+    },
+    "section5": {
+      "heading": "CLEAN SYSTEM",
+      "paragraph1": "Pureen sterilizes all instruments after every use, adhering to a strict one-patient-one-instrument principle for thorough hygiene.",
+      "paragraph2": "*Forceps, acne extractors, scissors, etc. are sterilized in single-use pouches. We use one instrument per day for acne/wart/corn treatments, along with single-use sponges."
+    }
+  },
+  "mapPage": {
+    "title": "Directions",
+    "desc1": "Pure Skin Dermatology is located on the 4th floor of Banpo Xi Plaza (Starbucks on the 1st floor), right in front of Exit 3 of Banpo Station (Line 7).",
+    "desc2": "There are multiple elevators in the building, so you can easily use the nearest one for a more convenient visit.",
+    "parkingTitle": "Parking Information",
+    "parkingDesc": "Just before Banpo Xi Plaza, on the right side, is the entrance to Banpo Xi Apartment (GATE2).\nPlease enter through the underground parking entrance immediately to the left of GATE2.\nThe parking lot is located opposite the bus-only parking entrance of the Express Bus Terminal.\nAfter passing the airport bus stop, turn right to enter the underground parking.\nIf you pass the plaza, you will need to make a U-turn to come back.\n"
+  },
+  "header": {
+    "menu": {
+      "hospitalIntroduction": "About",
+      "skin": "Skin",
+      "elastic": "Elastic",
+      "acne": "Acne",
+      "booster": "Booster",
+      "schedule": "Schedule",
+      "inquiry": "Contact"
+    },
+    "submenu": {
+      "intro": "Greeting",
+      "staff": "Staff",
+      "map": "Map",
+      "gallery": "Gallery",
+
+      "rebelliteSi": "Rebellite Si",
+      "gmax": "Gmax Pro",
+      "picoway": "PicoWay",
+      "gv": "Gv",
+      "ldm": "LDM",
+
+      "thermage": "Thermage FLX",
+      "ulthera": "Ulthera",
+      "eyeUlthera": "Eye Ulthera",
+      "inmode": "Inmode",
+      "potenza": "Potenza",
+      "shurink": "Shurink",
+
+      "clearToning": "Clear Toning",
+      "gvg": "Gv_Genesis",
+      "agnes": "Agnes",
+      "drt": "Drt",
+
+      "skinBotox": "Skin Botox",
+      "rejuran": "Rejuran Healer",
+      "eyeRejuran": "Eye Rejuran",
+      "juvelook": "Juvelook"
+    },
+    "login": "Login",
+    "kr": "KR",
+    "en": "EN"
+  },
+  "footer": {
+    "menu": {
+      "home": "HOME",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Use",
+      "schedule": "Schedule",
+      "about": "About Us"
+    },
+    "companyLabel": "COMPANY",
+    "companyName": "Kim Yeonjin's Pure Skin Dermatology",
+    "telLabel": "TEL",
+    "telNumber": "02-3477-7070",
+    "hoursLabel": "HOURS",
+    "hoursText": "Mon - Fri: 10:00 - 18:30 (Lunch 12:30 ~ 14:00)\nSat : 10:00 - 15:00",
+    "businessLicenseLabel": "BUSINESS LICENSE",
+    "businessLicenseNumber": "1141450602",
+    "addressLabel": "ADDRESS",
+    "addressText": "06544, 20-45 Banpo-dong, Seocho-gu, Seoul / 24 Jamwon-ro\nBanpo Xi Plaza 4F",
+    "copyright": {
+      "part1": "Copyright Kim Yeonjin's Pure Skin Dermatology All right reserved",
+      "separator": "/",
+      "part2": "PURE SKIN GREEN DERMATOLOGY"
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "home": {
+    "specialThreeTitle": "퓨린만의 특별한 3가지",
+    "specialThreeDescription": "퓨린피부과는 시작부터 지금까지 안전과 좋은 제품, 청결을 가장 중요시합니다. 퓨린피부과는 편리함이나 비용과 타협하지않고늘 최고의 것을 추구하며 운영하고 있습니다. ‘김연진 대표원장’은 피부과 전문의로서 2002년 개원 이래로 꾸준한 연구와 시술 경력을 바탕으로 병원을 운영해오고 있습니다.",
+
+    "banner1Title": "7가지 약속",
+    "banner1Description": "항상 퓨린 피부과를 찾아 주시는 분들께 감사한 마음을 지키며 아래 7가지 약속을 만들고 지켜 나가자고 합니다",
+    "banner1Button": "자세히 보기",
+
+    "banner2Title": "CLEAN SYSTEM",
+    "banner2Description": "'김연진 대표원장'은 피부과 전문의로서 20여년에 가까운 시간동안 꾸준한 연구와 시술 경력을 바탕으로 병원을 운영해오고 있습니다.",
+    "banner2Button": "자세히 보기",
+
+    "youtubeTitle": "PUREEN YOUTUBE",
+    "youtubeSubtitle": "퓨린피부과 피부과전문의 김연진의 #시크릿노트",
+
+    "scheduleAlt": "스케줄",
+
+    "pureSkinGreen": "PURE SKIN GREEN DERMATOLOGY",
+    "pureenDermTitle": "PUREEN DERMATOLOGY",
+    "pureenDermDescription": "퓨린피부과는 시작부터 지금까지 안전, 좋은제품, 청결을 가장 중요시하며 편리함이나 비용과 타협하지않고 늘 최고의 것을 추구합니다.",
+
+    "locationButton": "오시는길"
+  },
+  "heroSlider": {
+    "overlay1Title": "PURE SKIN GREEN DERMATOLOGY",
+    "overlay1Desc": "퓨린피부과는 시작부터 지금까지 안전, 좋은제품, 청결을 가장 중요시하며 편리함이나 비용과 타협하지않고 늘 최고의 것을 추구합니다.",
+
+    "overlay2Title": "퓨린만의 CLEAN SYSTEM",
+    "overlay2Desc": "두 퓨린은 치료 시 마다 사용되는 기구를 멸균소독하고 1인1기구 사용을 원칙으로 위생관리에 철저한 CLEAN SYSTEM을 적용하고 있습니다.",
+
+    "overlay3Title": "위생적인 치료환경",
+    "overlay3Desc": "퓨린피부과는 모든 시설에 청결과 위생을 가장 중요시 합니다.",
+
+    "overlay4Title": "풍부한 경험의 의료진",
+    "overlay4Desc": "퓨린피부과의 의료진은 고객만족을 위해 항상 끊임없이 연구하고 노력합니다."
+  },
+  "aboutIntro": {
+    "banner": {
+      "subtitle": "PUREEN DERMATOLOGY",
+      "title": "원장 인사말",
+      "paragraph": "퓨린은 항상 친절함과 자신의 변화된 피부에 만족감을 드리기 위해 최선을 다합니다."
+    },
+    "section2": {
+      "subtitle": "퓨린피부과 피부과 전문의",
+      "title": "김연진 대표원장",
+      "paragraph": "자연스러운 아름다움을 중요시하고 안전한 시술과 좋은 장비만을 고집하며 항상 공부하고 발전하는 퓨린피부과가 되겠습니다."
+    },
+    "section3": {
+      "heading1": "퓨린만의",
+      "heading2": "특별한 3가지",
+      "paragraph1": "퓨린피부과는 시작부터 지금까지 안전과 좋은 제품, 청결을 가장 중요시합니다.",
+      "paragraph2": "퓨린피부과는 편리함이나 비용과 타협하지않고늘 최고의 것을 추구하며 운영하고 있습니다.",
+      "paragraph3": "'김연진 대표원장'은 피부과 전문의로서 2002년 개원 이래로 꾸준한 연구와 시술 경력을 바탕으로 병원을 운영해오고 있습니다."
+    },
+    "section4": {
+      "heading1": "퓨린피부과의",
+      "heading2": "7가지 약속",
+      "paragraph1": "항상 퓨린 피부과를 찾아 주시는 분들께 감사한 마음을 지키며 7가지 약속을 만들고 지켜 나가고자 합니다.",
+      "list1": "1. 환자들을 나와 내 가족과 같이 생각하는 병원",
+      "list2": "2. 직접 경험해보고 좋은 것만 도입하는 병원",
+      "list3": "3. 좋은 장비와 재료를 사용하여 치료하는 병원",
+      "list4": "4. 무리한 시술을 하지 않고 안전을 최우선으로 하는 병원",
+      "list5": "5. 정직한 진료, 비용대비 가장 좋은 치료를 하기 위해 노력하는 병원",
+      "list6": "6. 늘 공부하고 연구하는 병원",
+      "list7": "7. 피부의 기본이 되는 질환치료를 중시하는 병원"
+    },
+    "section5": {
+      "heading": "CLEAN SYSTEM",
+      "paragraph1": "퓨린은 치료 시 마다 사용되는 기구를 멸균소독하고 1인1기구 사용을 원칙으로 위생관리에 철저한 CLEAN SYSTEM 을 적용하고 있습니다.",
+      "paragraph2": "*포셉, 여드름 압출기, 가위 등 치료 시 사용되는 기구는 1회용 소독포로 소독. 여드름 압출기, 사마귀, 티눈 시술 시 1일1기구 / 1회용 해면 사용."
+    }
+  },
+  "mapPage": {
+    "title": "오시는 길",
+    "desc1": "7호선 반포역 3번 출구 바로 앞에 위치한 반포자이프라자(1층 스타벅스) 건물 4층에 퓨린피부과가 있습니다.",
+    "desc2": "건물 내 엘리베이터가 여러 대 있으니 가까운 엘리베이터를 이용하시면 더욱 편리하게 방문하실 수 있습니다.",
+    "parkingTitle": "주차장 안내",
+    "parkingDesc": "반포자이프라자 건물 조금 못 미친 우측에 반포자이아파트 입구(GATE2)가 있습니다.\n아파트 입구(GATE2) 바로 왼편에 위치한 지하주차장 입구로 진입하시면 됩니다.\n주차장은 고속버스터미널 버스전용 주차장 입구 맞은편에 위치해 있습니다.\n공항버스정류장을 지나자마자 오른쪽으로 우회전하시면 지하주차장으로 연결됩니다.\n상가를 지나치신 경우, 유턴 후 다시 찾아오셔야 합니다.\n"
+  },  
+  "header": {
+    "menu": {
+      "hospitalIntroduction": "병원소개",
+      "skin": "피부",
+      "elastic": "탄력",
+      "acne": "여드름",
+      "booster": "부스터",
+      "schedule": "진료시간표",
+      "inquiry": "문의하기"
+    },
+    "submenu": {
+      "intro": "원장인사말",
+      "staff": "의료진안내",
+      "map": "오시는길",
+      "gallery": "병원내부사진",
+
+      "rebelliteSi": "레블라이트 Si",
+      "gmax": "Gmax Pro",
+      "picoway": "피코웨이",
+      "gv": "Gv",
+      "ldm": "LDM",
+
+      "thermage": "써마지FLX",
+      "ulthera": "울쎄라",
+      "eyeUlthera": "아이울쎄라",
+      "inmode": "인모드",
+      "potenza": "포텐자",
+      "shurink": "슈링크",
+
+      "clearToning": "클리어토닝",
+      "gvg": "Gv_Genesis",
+      "agnes": "아그네스",
+      "drt": "Drt",
+
+      "skinBotox": "스킨보톡스",
+      "rejuran": "리쥬란힐러",
+      "eyeRejuran": "아이리쥬란",
+      "juvelook": "쥬베룩"
+    },
+    "login": "로그인",
+    "kr": "KR",
+    "en": "EN"
+  },
+  "footer": {
+    "menu": {
+      "home": "HOME",
+      "privacy": "개인정보취급방침",
+      "terms": "이용약관",
+      "schedule": "진료 시간표",
+      "about": "병원소개"
+    },
+    "companyLabel": "COMPANY",
+    "companyName": "김연진의 퓨린피부과의원",
+    "telLabel": "TEL",
+    "telNumber": "02-3477-7070",
+    "hoursLabel": "HOURS",
+    "hoursText": "월 - 금 : 10:00 - 18:30 (점심시간 12:30 ~ 14:00)\n토 : 10:00 - 15:00",
+    "businessLicenseLabel": "BUSINESS LICENSE",
+    "businessLicenseNumber": "1141450602",
+    "addressLabel": "ADDRESS",
+    "addressText": "06544 서울특별시 서초구 반포동 20-45 / 잠원로 24\n반포자이프라자 4층",
+    "copyright": {
+      "part1": "Copyright 김연진의 퓨린피부과의원 All right reserved",
+      "separator": "/",
+      "part2": "PURE SKIN GREEN DERMATOLOGY"
+    }
+  }
+}

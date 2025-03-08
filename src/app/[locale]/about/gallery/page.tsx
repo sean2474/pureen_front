@@ -27,8 +27,8 @@ export default function Page() {
           <Image
             src={`/photos/${num}.jpg`}
             alt={`image ${num}`}
-            fill           // width/height 대신 'fill' 모드로 부모 요소를 전부 채우게 함
-            style={{ objectFit: "cover" }}  // 이미지를 채우면서 비율 맞춰 자르기
+            fill
+            style={{ objectFit: "cover", objectPosition: "left" }} 
           />
         </picture>
       ))}

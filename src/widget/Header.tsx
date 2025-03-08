@@ -2,84 +2,38 @@
 
 import { useEffect, useState } from "react";
 import Image from "next/image";
-import Link from "next/link";
+// i18n Link (locale props 가능)
+import { Link, usePathname } from "@/i18n/navigation";
+import { usePathname as usePathname_react } from "next/navigation";
+
+// 컴포넌트
 import { Hamburger } from "@/components/Hamburger";
 import { PlusMinusButton } from "@/components/PlusMinusButton";
+import { useTranslations } from "next-intl";
 
-// ------------------ 공통 메뉴 데이터 ------------------
-// 1) 하위 항목 있는 섹션들 (모바일 아코디언 & 데스크톱 드롭다운)
-const menuItems = [
-  {
-    title: "병원소개",
-    items: [
-      { name: "원장인사말", href: "/about/intro" },
-      { name: "의료진안내", href: "/about/staff" },
-      { name: "오시는길", href: "/about/map" },
-      { name: "병원내부사진", href: "/about/gallery" },
-    ],
-  },
-  {
-    title: "피부",
-    items: [
-      { name: "레블라이트 Si", href: "/program?type=skin&sub=rebellite-si" },
-      { name: "Gmax Pro", href: "/program?type=skin&sub=gmax" },
-      { name: "피코웨이", href: "/program?type=skin&sub=picoway" },
-      { name: "Gv", href: "/program?type=skin&sub=gv" },
-      { name: "LDM", href: "/program?type=skin&sub=ldm" },
-    ],
-  },
-  {
-    title: "탄력",
-    items: [
-      { name: "써마지FLX", href: "/program?type=elastic&sub=thermage" },
-      { name: "울쎄라", href: "/program?type=elastic&sub=ulthera" },
-      { name: "아이울쎄라", href: "/program?type=elastic&sub=eye-ulthera" },
-      { name: "인모드", href: "/program?type=elastic&sub=inmode" },
-      { name: "포텐자", href: "/program?type=elastic&sub=potenza" },
-      { name: "슈링크", href: "/program?type=elastic&sub=shurink" },
-    ],
-  },
-  {
-    title: "여드름",
-    items: [
-      { name: "클리어토닝", href: "/program?type=acne&sub=clear-toning" },
-      { name: "Gv_Genesis", href: "/program?type=acne&sub=gvg" },
-      { name: "아그네스", href: "/program?type=acne&sub=agnes" },
-      { name: "Drt", href: "/program?type=acne&sub=drt" },
-    ],
-  },
-  {
-    title: "부스터",
-    items: [
-      { name: "스킨보톡스", href: "/program?type=booster&sub=skin-botox" },
-      { name: "리쥬란힐러", href: "/program?type=booster&sub=rejuran" },
-      { name: "아이리쥬란", href: "/program?type=booster&sub=eye-rejuran" },
-      { name: "쥬베룩", href: "/program?type=booster&sub=juvelook" },
-    ],
-  },
-];
+// (예시) i18n 훅 import
+// 실제로는 next-i18next, next-intl 등 쓰는 라이브러리에 따라 다름
+// import { useTranslation } from "@/i18n/useTranslation";
 
-// 2) 단일 링크 항목들
-const singleItems = [
-  { name: "진료시간표", href: "/schedule", target: "" },
-  { name: "문의하기", href: "https://pf.kakao.com/_fhxhWu", target: "_blank" },
-];
-
-// ------------------ Header 컴포넌트 ------------------
 export const Header = () => {
+  // ----------------------------------------
+  // 0) i18n 가져오기 (아래는 예시용)
+  // ----------------------------------------
+  const t = useTranslations();
+
+  // ----------------------------------------
+  // 1) state, 훅들
+  // ----------------------------------------
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
-  // 모바일 아코디언: 열려 있는 섹션 index
+  // 모바일 아코디언 (열려있는 섹션)
   const [prevOpenSection, setPrevOpenSection] = useState<number | null>(null);
   const [openSection, setOpenSection] = useState<number | null>(null);
 
-  // 토글 아코디언 섹션
-  const toggleSection = (index: number) => {
-    setPrevOpenSection(openSection);
-    if (openSection === index) setOpenSection(null);
-    else setOpenSection(index);
-  };
+  const pathname = usePathname();
+  const actual_path = usePathname_react();
+  const current_lang = actual_path.split("/")[1];
 
   // 스크롤 감지
   useEffect(() => {
@@ -100,90 +54,207 @@ export const Header = () => {
 
   // 모바일 메뉴 열릴 때 Body 스크롤 막기
   useEffect(() => {
-    if (mobileMenuOpen) {
-      document.body.style.overflow = "hidden";
-    } else {
-      document.body.style.overflow = "auto";
-    }
+    document.body.style.overflow = mobileMenuOpen ? "hidden" : "auto";
     return () => {
       document.body.style.overflow = "auto";
     };
   }, [mobileMenuOpen]);
 
-  // ------------------ 데스크톱 메뉴용 (드롭다운) ------------------
-  // menuItems + singleItems를 합쳐서, "items"가 있으면 드롭다운, 없으면 단일 링크.
+  // 아코디언 열고/닫기
+  const toggleSection = (index: number) => {
+    setPrevOpenSection(openSection);
+    setOpenSection(openSection === index ? null : index);
+  };
+
+  // ----------------------------------------
+  // 2) 메뉴 데이터 (i18n 적용)
+  // ----------------------------------------
+  // 하위 항목 있는 섹션들
+  const menuItems = [
+    {
+      // t("header.menu.hospitalIntroduction")
+      title: t("header.menu.hospitalIntroduction"),
+      items: [
+        { name: t("header.submenu.intro"), href: "/about/intro" },
+        { name: t("header.submenu.staff"), href: "/about/staff" },
+        { name: t("header.submenu.map"), href: "/about/map" },
+        { name: t("header.submenu.gallery"), href: "/about/gallery" },
+      ],
+    },
+    {
+      title: t("header.menu.skin"),
+      items: [
+        {
+          name: t("header.submenu.rebelliteSi"),
+          href: "/program?type=skin&sub=rebellite-si",
+        },
+        {
+          name: t("header.submenu.gmax"),
+          href: "/program?type=skin&sub=gmax",
+        },
+        {
+          name: t("header.submenu.picoway"),
+          href: "/program?type=skin&sub=picoway",
+        },
+        { name: t("header.submenu.gv"), href: "/program?type=skin&sub=gv" },
+        { name: t("header.submenu.ldm"), href: "/program?type=skin&sub=ldm" },
+      ],
+    },
+    {
+      title: t("header.menu.elastic"),
+      items: [
+        {
+          name: t("header.submenu.thermage"),
+          href: "/program?type=elastic&sub=thermage",
+        },
+        {
+          name: t("header.submenu.ulthera"),
+          href: "/program?type=elastic&sub=ulthera",
+        },
+        {
+          name: t("header.submenu.eyeUlthera"),
+          href: "/program?type=elastic&sub=eye-ulthera",
+        },
+        {
+          name: t("header.submenu.inmode"),
+          href: "/program?type=elastic&sub=inmode",
+        },
+        {
+          name: t("header.submenu.potenza"),
+          href: "/program?type=elastic&sub=potenza",
+        },
+        {
+          name: t("header.submenu.shurink"),
+          href: "/program?type=elastic&sub=shurink",
+        },
+      ],
+    },
+    {
+      title: t("header.menu.acne"),
+      items: [
+        {
+          name: t("header.submenu.clearToning"),
+          href: "/program?type=acne&sub=clear-toning",
+        },
+        {
+          name: t("header.submenu.gvg"),
+          href: "/program?type=acne&sub=gvg",
+        },
+        {
+          name: t("header.submenu.agnes"),
+          href: "/program?type=acne&sub=agnes",
+        },
+        { name: t("header.submenu.drt"), href: "/program?type=acne&sub=drt" },
+      ],
+    },
+    {
+      title: t("header.menu.booster"),
+      items: [
+        {
+          name: t("header.submenu.skinBotox"),
+          href: "/program?type=booster&sub=skin-botox",
+        },
+        {
+          name: t("header.submenu.rejuran"),
+          href: "/program?type=booster&sub=rejuran",
+        },
+        {
+          name: t("header.submenu.eyeRejuran"),
+          href: "/program?type=booster&sub=eye-rejuran",
+        },
+        {
+          name: t("header.submenu.juvelook"),
+          href: "/program?type=booster&sub=juvelook",
+        },
+      ],
+    },
+  ];
+
+  // 단일 링크 항목들
+  const singleItems = [
+    { name: t("header.menu.schedule"), href: "/schedule", target: "" },
+    {
+      name: t("header.menu.inquiry"),
+      href: "https://pf.kakao.com/_fhxhWu",
+      target: "_blank",
+    },
+  ];
+
+  // 합친 메뉴 (데스크톱 드롭다운 용)
   const desktopMenu = [
     ...menuItems.map((m) => ({
       name: m.title,
-      items: m.items, // 하위 메뉴
+      items: m.items,
       href: null,
     })),
     ...singleItems.map((s) => ({
       name: s.name,
       items: null,
-      href: s.href, // 하위 메뉴 없이 바로 이동
+      href: s.href,
       target: s.target,
     })),
   ];
 
+  // ----------------------------------------
+  // 3) UI 렌더링
+  // ----------------------------------------
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-[9999] px-2 md:px-12 transition-all duration-300 ease-in text-font backdrop-blur-md bg-white h-16
+      className={`fixed inset-x-0 top-0 z-[9999] px-2 lg:pr-12 transition-all duration-300 ease-in text-font backdrop-blur-md bg-white h-16
         ${!scrolled ? "lg:h-36" : ""}
         ${
           mobileMenuOpen
-            ? "h-full bg-opacity-90"
+            ? "h-full bg-opacity-90 overflow-y-scroll"
             : "bg-opacity-50 delay-300 lg:delay-0"
         }
       `}
     >
-      {/* ----------------- 상단 네비게이션 바 ----------------- */}
+      {/* -------------- 상단 네비게이션 바 -------------- */}
       <nav
-        className={`flex w-full items-start mt-6 lg:h-full lg:mt-0 lg:items-center`}
+        className={`flex w-full items-start mt-6 lg:h-full lg:mt-0 lg:items-center justify-between`}
         aria-label="Global"
       >
         {/* 로고 */}
-        <div className="flex items-center gap-x-40 w-full">
+        <div className="flex items-center lg:gap-28 w-full">
           <Link
             className={`
-              absolute top-6 lg:relative lg:top-0 transition-all duration-500 ease-out
+              absolute lg:relative transition-all duration-500 ease-out
               flex cursor-pointer -mt-2 z-50
               ${
                 mobileMenuOpen
                   ? "left-1/2 -translate-x-2/3 scale-[2] top-[72px]"
-                  : "left-4 md:left-12 translate-x-0 scale-[1]"
+                  : "left-4 md:left-12 translate-x-0 scale-[1] top-1.5"
               }
-              ${!scrolled ? "lg:-mt-4" : ""}
+              ${scrolled ? "lg:top-0" : "lg:-top-1"}
             `}
             href={"/"}
             onClick={() => setMobileMenuOpen(false)}
           >
-            <Image
-              src={`/main_logo.png`}
-              className={`transition-all duration-300 delay-100 ${
-                scrolled ? "lg:scale-100" : "lg:scale-150"
-              }`}
-              alt="Main Logo"
-              width={88}
-              height={31}
-            />
+            <div className="relative w-[100px] h-16">
+              <Image
+                src={`/main_logo.png`}
+                className={`transition-all duration-300 delay-100 object-contain ${
+                  scrolled ? "lg:scale-100" : "lg:scale-150"
+                }`}
+                alt="Main Logo"
+                fill
+              />
+            </div>
           </Link>
 
           {/* -------------- 데스크톱 메뉴 -------------- */}
           <div className="hidden lg:flex lg:gap-x-4 -ml-4">
             {desktopMenu.map((item, idx) =>
               item.items ? (
-                // 드롭다운 (하위 items가 존재)
+                // 드롭다운 (하위 items 존재)
                 <div className="relative group" key={idx}>
-                  {/* 상위 버튼 (hover 시 드롭다운 열림) */}
                   <button className="inline-flex items-center text-sm font-semibold leading-6 px-3 py-2 hover:text-primary">
                     {item.name}
                   </button>
-                  {/* 드롭다운 박스 */}
                   <div
                     className={`
-                      absolute left-0 top-full min-w-[10rem] bg-font divide-y px-3 py-2 divide-white/15
-                      shadow-lg z-50
+                      absolute left-0 top-full bg-font divide-y px-3 py-2 divide-white/15
+                      shadow-lg z-50 break-keep
                       invisible opacity-0 group-hover:visible group-hover:opacity-100
                       transition-all duration-200
                     `}
@@ -192,15 +263,15 @@ export const Header = () => {
                       <Link
                         href={sub.href}
                         key={subIdx}
-                        className="block px-4 py-2 text-sm text-background hover:font-extrabold"
+                        className="block px-4 py-2 text-sm text-center text-background hover:font-extrabold"
                       >
-                        {sub.name}
+                        {sub.name.replaceAll(" ", "\u00A0")}
                       </Link>
                     ))}
                   </div>
                 </div>
               ) : (
-                // 단일 링크 (items가 없으면 바로 이동)
+                // 단일 링크
                 <Link
                   href={item.href || "#"}
                   key={idx}
@@ -214,11 +285,41 @@ export const Header = () => {
           </div>
         </div>
 
+        {/* 우측: 언어 스위치 + 로그인 */}
+        <div className="hidden lg:flex items-center justify-between w-64">
+          <div className="divide-x-[1px] divide-font">
+            <Link
+              className={`cursor-pointer px-3 inline ${
+                current_lang === "kr" && "font-bold"
+              }`}
+              href={pathname}
+              locale="kr"
+            >
+              {t("header.kr")}
+            </Link>
+            <Link
+              className={`cursor-pointer px-3 inline ${
+                current_lang === "en" && "font-bold"
+              }`}
+              href={pathname}
+              locale="en"
+            >
+              {t("header.en")}
+            </Link>
+          </div>
+          <Link
+            href={""}
+            className="w-24 text-center p-3 bg-font border border-font text-background hover:bg-opacity-0 hover:font-bold hover:text-font transition-all duration-300"
+          >
+            {t("header.login")}
+          </Link>
+        </div>
+
         {/* -------------- 모바일 햄버거 버튼 -------------- */}
         <div className="flex lg:hidden">
           <button
             type="button"
-            className="-m-2.5 inline-flex items-center justify-center rounded-md p-2.5 px-4 md:px-2.5"
+            className="-m-2.5 inline-flex items-center justify-center rounded-md p-2.5 px-4 pr-6 md:pr-12"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
           >
             <span className="sr-only">Open main menu</span>
@@ -227,7 +328,7 @@ export const Header = () => {
         </div>
       </nav>
 
-      {/* ----------------- 모바일 메뉴 (슬라이드 + 아코디언) ----------------- */}
+      {/* -------------- 모바일 메뉴(슬라이드+아코디언) -------------- */}
       <div
         className={`
           transform transition-all duration-500 ease-in-out
@@ -239,9 +340,9 @@ export const Header = () => {
           lg:hidden
         `}
       >
-        <nav className="h-full overflow-y-auto pt-24 pb-6 px-4">
+        <nav className="h-full pt-32 pb-6 px-4">
           <div className="container mx-auto max-w-md">
-            {/* -------------- 모바일 아코디언: 하위 메뉴 있는 섹션들 -------------- */}
+            {/* 모바일 아코디언 */}
             <div className="w-full">
               {menuItems.map((section, index) => (
                 <div key={index} className="border-b">
@@ -254,7 +355,7 @@ export const Header = () => {
                     <PlusMinusButton open={openSection === index} size={0.5} />
                   </button>
 
-                  {/* 아코디언 콘텐츠 */}
+                  {/* 아코디언 영역 */}
                   <div
                     className={`
                       overflow-hidden transition-all ease-out px-4
@@ -284,7 +385,7 @@ export const Header = () => {
               ))}
             </div>
 
-            {/* -------------- 모바일: 단일 링크들 -------------- */}
+            {/* 모바일 단일 링크들 */}
             <div className="mt-4 flex flex-col space-y-2">
               {singleItems.map((item, index) => (
                 <Link
@@ -297,6 +398,39 @@ export const Header = () => {
                   {item.name}
                 </Link>
               ))}
+            </div>
+
+            {/* 언어 스위치 + 로그인 */}
+            <div className="flex items-center justify-between px-1 mt-10">
+              <div className="divide-x-[1px] divide-font">
+                <Link
+                  className={`cursor-pointer px-3 inline ${
+                    current_lang === "kr" && "font-bold"
+                  }`}
+                  href={pathname}
+                  locale="kr"
+                  onClick={() => setMobileMenuOpen(false)}
+                >
+                  {t("header.kr")}
+                </Link>
+                <Link
+                  className={`cursor-pointer px-3 inline ${
+                    current_lang === "en" && "font-bold"
+                  }`}
+                  href={pathname}
+                  locale="en"
+                  onClick={() => setMobileMenuOpen(false)}
+                >
+                  {t("header.en")}
+                </Link>
+              </div>
+              <Link
+                href={""}
+                className="w-24 text-center p-3 bg-font border border-font text-background hover:bg-opacity-0 hover:font-bold hover:text-font transition-all duration-300"
+                onClick={() => setMobileMenuOpen(false)}
+              >
+                {t("header.login")}
+              </Link>
             </div>
           </div>
         </nav>
