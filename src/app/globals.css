@@ -54,6 +54,12 @@ body {
   @apply leading-snug break-keep text-xs lg:text-sm text-balance
 }
 
+@layer components {
+  .skeleton {
+    @apply animate-shimmer bg-gradient-custom bg-custom;
+  }
+}
+
 * {
   /* outline: 1px solid red; */
 }

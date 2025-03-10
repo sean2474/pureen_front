@@ -10,6 +10,7 @@ import { Header } from '@/widget/Header';
 import { SnsButtons } from '@/widget/SnsButtons';
 import { Footer } from '@/widget/Footer';
 import FirebaseProvider from "@/context/FireBaseProvider";
+import NextAuthProvider from "@/context/NextAuthProvider";
  
 export const metadata: Metadata = {
   title: "퓨린피부과",
@@ -37,12 +38,14 @@ export default async function LocaleLayout({
     <html lang={locale}>
       <FirebaseProvider>
       <body className="antialiased">
-        <NextIntlClientProvider messages={messages}>
-          <Header />
-          {children}
-          <SnsButtons />
-          <Footer locale={locale} />
-        </NextIntlClientProvider>
+        <NextAuthProvider>
+          <NextIntlClientProvider messages={messages}>
+            <Header />
+            {children}
+            <SnsButtons />
+            <Footer locale={locale} />
+          </NextIntlClientProvider>
+        </NextAuthProvider>
       </body>
       </FirebaseProvider>
     </html>

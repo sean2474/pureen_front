@@ -2,28 +2,17 @@
 
 import { useEffect, useState } from "react";
 import Image from "next/image";
-// i18n Link (locale props 가능)
 import { Link, usePathname } from "@/i18n/navigation";
 import { usePathname as usePathname_react } from "next/navigation";
-
-// 컴포넌트
+import { signOut, useSession } from "next-auth/react";
 import { Hamburger } from "@/components/Hamburger";
 import { PlusMinusButton } from "@/components/PlusMinusButton";
 import { useTranslations } from "next-intl";
-
-// (예시) i18n 훅 import
-// 실제로는 next-i18next, next-intl 등 쓰는 라이브러리에 따라 다름
-// import { useTranslation } from "@/i18n/useTranslation";
+import { LogoutIcon, MyInfoIcon, UserIcon } from "@/components/Icons";
 
 export const Header = () => {
-  // ----------------------------------------
-  // 0) i18n 가져오기 (아래는 예시용)
-  // ----------------------------------------
   const t = useTranslations();
 
-  // ----------------------------------------
-  // 1) state, 훅들
-  // ----------------------------------------
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
@@ -34,6 +23,12 @@ export const Header = () => {
   const pathname = usePathname();
   const actual_path = usePathname_react();
   const current_lang = actual_path.split("/")[1];
+
+  const { data: session, status } = useSession();
+
+  useEffect(() => {
+    console.log(session, status);
+  }, [session, status]);
 
   // 스크롤 감지
   useEffect(() => {
@@ -66,10 +61,6 @@ export const Header = () => {
     setOpenSection(openSection === index ? null : index);
   };
 
-  // ----------------------------------------
-  // 2) 메뉴 데이터 (i18n 적용)
-  // ----------------------------------------
-  // 하위 항목 있는 섹션들
   const menuItems = [
     {
       // t("header.menu.hospitalIntroduction")
@@ -170,7 +161,6 @@ export const Header = () => {
     },
   ];
 
-  // 단일 링크 항목들
   const singleItems = [
     { name: t("header.menu.schedule"), href: "/schedule", target: "" },
     {
@@ -180,7 +170,6 @@ export const Header = () => {
     },
   ];
 
-  // 합친 메뉴 (데스크톱 드롭다운 용)
   const desktopMenu = [
     ...menuItems.map((m) => ({
       name: m.title,
@@ -195,9 +184,49 @@ export const Header = () => {
     })),
   ];
 
-  // ----------------------------------------
-  // 3) UI 렌더링
-  // ----------------------------------------
+  const UserBtn = () => {
+    switch (status) {
+      case "loading":
+        return (<div className="skeleton w-24 h-8 opacity-20" />);
+      case "authenticated":
+        return (
+          <div className="relative w-10 h-10 cursor-pointer group"> 
+            <UserIcon />
+            <div className="absolute right-0 top-full bg-font divide-y px-3 py-2 divide-white/15 w-40
+                    shadow-lg z-50 break-keep
+                    invisible opacity-0 group-hover:visible group-hover:opacity-100
+                    transition-all duration-200">
+              <Link href={""} className="flex items-center gap-3 px-4 py-2 text-sm text-center text-background hover:font-extrabold"> 
+                <div className="relative w-6 h-6">
+                  <MyInfoIcon /> 
+                </div>
+                {t("header.myInfo").replaceAll(" ", "\u00A0")} 
+              </Link>
+              <div className="flex items-center gap-3 px-4 py-2 text-sm text-center text-background hover:font-extrabold" onClick={() => signOut()}>
+                <div className="relative w-6 h-6">
+                  <LogoutIcon /> 
+                </div>
+                {t("header.logout").replaceAll(" ", "\u00A0")}
+              </div>
+            </div>
+          </div>
+        );
+      case "unauthenticated":
+        return (
+          <Link
+            href={"/auth/login"}
+            className="w-24 text-center p-3 bg-font border border-font text-background hover:bg-opacity-0 hover:font-bold hover:text-font transition-all duration-300"
+          >
+            {t("header.login")}
+          </Link>
+        );
+      default:
+        throw new Error("wrong status");
+    }
+  }
+
+  if (pathname.includes("/auth")) return <></>;
+  
   return (
     <header
       className={`fixed inset-x-0 top-0 z-[9999] px-2 lg:pr-12 transition-all duration-300 ease-in text-font backdrop-blur-md bg-white h-16
@@ -307,12 +336,7 @@ export const Header = () => {
               {t("header.en")}
             </Link>
           </div>
-          <Link
-            href={""}
-            className="w-24 text-center p-3 bg-font border border-font text-background hover:bg-opacity-0 hover:font-bold hover:text-font transition-all duration-300"
-          >
-            {t("header.login")}
-          </Link>
+          <UserBtn />
         </div>
 
         {/* -------------- 모바일 햄버거 버튼 -------------- */}
@@ -424,13 +448,18 @@ export const Header = () => {
                   {t("header.en")}
                 </Link>
               </div>
-              <Link
-                href={""}
-                className="w-24 text-center p-3 bg-font border border-font text-background hover:bg-opacity-0 hover:font-bold hover:text-font transition-all duration-300"
-                onClick={() => setMobileMenuOpen(false)}
-              >
-                {t("header.login")}
-              </Link>
+              {session 
+              ? <div>
+                  <UserIcon />
+                </div>
+              : <Link
+                  href={"/auth/login"}
+                  className="w-24 text-center p-3 bg-font border border-font text-background hover:bg-opacity-0 hover:font-bold hover:text-font transition-all duration-300"
+                  onClick={() => setMobileMenuOpen(false)}
+                >
+                  {t("header.login")}
+                </Link>
+              }
             </div>
           </div>
         </nav>

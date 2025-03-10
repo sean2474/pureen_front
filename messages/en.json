@@ -118,6 +118,8 @@
       "juvelook": "Juvelook"
     },
     "login": "Login",
+    "logout": "Sign out",
+    "myInfo": "My Info",
     "kr": "KR",
     "en": "EN"
   },
