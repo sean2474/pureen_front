@@ -8,6 +8,9 @@ export default {
   ],
   theme: {
     extend: {
+      translate: {
+        '1/2': '50%',
+      },
       colors: {
         background: "rgb(243 236 225 / <alpha-value>)",
         secondary: "rgb(251 246 243 / <alpha-value>)",
@@ -34,5 +37,21 @@ export default {
       },
     },
   },
-  plugins: [require("tailwind-scrollbar-hide")],
+  plugins: [
+    require("tailwind-scrollbar-hide"),
+    function({ addUtilities }: any) {
+      addUtilities({
+        '.center': {
+          'justify-content': 'center',
+          'align-items': 'center',
+        },
+        '.translate-1\\/2': {
+          transform: 'translate(50%, 50%)',
+        },
+        '.-translate-1\\/2': {
+          transform: 'translate(-50%, -50%)',
+        },
+      });
+    }
+  ],
 } satisfies Config;

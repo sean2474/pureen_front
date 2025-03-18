@@ -3,12 +3,13 @@
 import { useEffect, useState } from "react";
 import Image from "next/image";
 import { Link, usePathname } from "@/i18n/navigation";
-import { usePathname as usePathname_react } from "next/navigation";
 import { signOut, useSession } from "next-auth/react";
 import { Hamburger } from "@/components/Hamburger";
 import { PlusMinusButton } from "@/components/PlusMinusButton";
-import { useTranslations } from "next-intl";
-import { LogoutIcon, MyInfoIcon, UserIcon } from "@/components/Icons";
+import { useLocale, useTranslations } from "next-intl";
+import { AdminIcon, LogoutIcon, MyInfoIcon, UserIcon } from "@/components/Icons";
+import { PrismaClient } from "@prisma/client";
+import { getUserRole } from "@/actions/getUserRole";
 
 export const Header = () => {
   const t = useTranslations();
@@ -20,15 +21,22 @@ export const Header = () => {
   const [prevOpenSection, setPrevOpenSection] = useState<number | null>(null);
   const [openSection, setOpenSection] = useState<number | null>(null);
 
+  const [ role, setRole ] = useState<"USER" | "ADMIN" | undefined>();
+
+  const locale = useLocale();
   const pathname = usePathname();
-  const actual_path = usePathname_react();
-  const current_lang = actual_path.split("/")[1];
 
   const { data: session, status } = useSession();
 
   useEffect(() => {
-    console.log(session, status);
-  }, [session, status]);
+    if (session) {
+      "use server";
+      getUserRole(session.user.email || "")
+      .then((role) => {
+        setRole(role);
+      });
+    }
+  }, [session]);
 
   // 스크롤 감지
   useEffect(() => {
@@ -70,6 +78,7 @@ export const Header = () => {
         { name: t("header.submenu.staff"), href: "/about/staff" },
         { name: t("header.submenu.map"), href: "/about/map" },
         { name: t("header.submenu.gallery"), href: "/about/gallery" },
+        { name: t("header.menu.schedule"), href: "/schedule" },
       ],
     },
     {
@@ -162,7 +171,11 @@ export const Header = () => {
   ];
 
   const singleItems = [
-    { name: t("header.menu.schedule"), href: "/schedule", target: "" },
+    {
+      name: t("header.menu.store"),
+      href: "/store",
+      target: "",
+    },
     {
       name: t("header.menu.inquiry"),
       href: "https://pf.kakao.com/_fhxhWu",
@@ -196,12 +209,20 @@ export const Header = () => {
                     shadow-lg z-50 break-keep
                     invisible opacity-0 group-hover:visible group-hover:opacity-100
                     transition-all duration-200">
-              <Link href={""} className="flex items-center gap-3 px-4 py-2 text-sm text-center text-background hover:font-extrabold"> 
+              <Link href={"/myinfo"} className="flex items-center gap-3 px-4 py-2 text-sm text-center text-background hover:font-extrabold"> 
                 <div className="relative w-6 h-6">
                   <MyInfoIcon /> 
                 </div>
                 {t("header.myInfo").replaceAll(" ", "\u00A0")} 
               </Link>
+              { role === "ADMIN" && 
+                <Link className="flex items-center gap-3 px-4 py-2 text-sm text-center text-background hover:font-extrabold" href={"/admin"}>
+                  <div className="relative w-6 h-6">
+                    <AdminIcon /> 
+                  </div>
+                  어드민
+                </Link>
+              }
               <div className="flex items-center gap-3 px-4 py-2 text-sm text-center text-background hover:font-extrabold" onClick={() => signOut()}>
                 <div className="relative w-6 h-6">
                   <LogoutIcon /> 
@@ -319,7 +340,7 @@ export const Header = () => {
           <div className="divide-x-[1px] divide-font">
             <Link
               className={`cursor-pointer px-3 inline ${
-                current_lang === "kr" && "font-bold"
+                locale === "kr" && "font-bold"
               }`}
               href={pathname}
               locale="kr"
@@ -328,7 +349,7 @@ export const Header = () => {
             </Link>
             <Link
               className={`cursor-pointer px-3 inline ${
-                current_lang === "en" && "font-bold"
+                locale === "en" && "font-bold"
               }`}
               href={pathname}
               locale="en"
@@ -429,7 +450,7 @@ export const Header = () => {
               <div className="divide-x-[1px] divide-font">
                 <Link
                   className={`cursor-pointer px-3 inline ${
-                    current_lang === "kr" && "font-bold"
+                    locale === "kr" && "font-bold"
                   }`}
                   href={pathname}
                   locale="kr"
@@ -439,7 +460,7 @@ export const Header = () => {
                 </Link>
                 <Link
                   className={`cursor-pointer px-3 inline ${
-                    current_lang === "en" && "font-bold"
+                    locale === "en" && "font-bold"
                   }`}
                   href={pathname}
                   locale="en"

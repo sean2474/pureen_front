@@ -86,6 +86,7 @@
       "acne": "Acne",
       "booster": "Booster",
       "schedule": "Schedule",
+      "store": "Pureen Store",
       "inquiry": "Contact"
     },
     "submenu": {
@@ -252,6 +253,13 @@
       "section2Item3": "Obesity Medicine Association",
       "section2Item4": "American Academy of Anti-Aging Medicine",
       "section2Item5": "Licensed in both Korea & USA"
+    }
+  },
+  "login": {
+    "buttons": {
+      "google": "Continue with Google",
+      "kakao": "Continue with Kakao",
+      "naver": "Continue with Naver"
     }
   }
 }

@@ -1,19 +1,14 @@
+"use client";
+
 import { Link } from "@/i18n/navigation";
-import { getTranslations } from "next-intl/server";
-import { notFound } from "next/navigation";
+import { useTranslations } from "next-intl";
+import { usePathname } from "next/navigation";
 
-export async function Footer({ locale }: { locale: string }) {
-  let messages;
-  try {
-    // locale에 맞는 메시지 파일(kr.json 또는 en.json) 불러오기
-    messages = (await import(`/messages/${locale}.json`)).default;
-  } catch {
-    notFound();
-  }
+export function Footer() {
+  const pathname = usePathname();
+  const t = useTranslations();
 
-  // getTranslations: 주어진 messages로부터 t 함수 생성
-  // JSON 내에서 t('footer.xxx')로 접근 가능
-  const t = await getTranslations({ locale, messages });
+  if (pathname.includes("/auth")) return (<></>);
 
   return (
     <footer className="bg-gray-100 py-8">

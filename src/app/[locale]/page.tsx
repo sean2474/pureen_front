@@ -154,7 +154,7 @@ export default async function HomePage({
       <section className="m-auto py-5 px-1 lg:px-10 bg-secondary overflow-hidden">
         <ScrollReveal className="relative w-full lg:max-w-3xl aspect-square bg-secondary flex justify-center items-center m-auto">
           <Image
-            src="/schedule/schedule.jpg"
+            src={`/schedule/schedule_${locale}.jpg`}
             alt={t("home.scheduleAlt")}
             fill
             className="

@@ -86,6 +86,7 @@
       "acne": "여드름",
       "booster": "부스터",
       "schedule": "진료시간표",
+      "store": "퓨린스토어",
       "inquiry": "문의하기"
     },
     "submenu": {
@@ -249,6 +250,13 @@
       "section2Item3": "Obesity Medicine Association",
       "section2Item4": "American Academy of Anti-Aging Medicine",
       "section2Item5": "한국/미국의사면허 복수 소지자"
+    }
+  },
+  "login": {
+    "buttons": {
+      "google": "구글 계정으로 로그인하기",
+      "kakao": "카카오 계정으로 로그인하기",
+      "naver": "네이버 계정으로 로그인하기"
     }
   }
 }

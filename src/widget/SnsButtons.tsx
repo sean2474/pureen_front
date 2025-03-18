@@ -4,6 +4,7 @@ import Link from "next/link"
 import Image from "next/image"
 import { DotToX } from "@/components/DotToX"
 import { useState } from "react"
+import { usePathname } from "next/navigation"
 
 const snsLinks = [
   {
@@ -39,7 +40,10 @@ const snsLinks = [
 ]
 
 export function SnsButtons() {
+  const pathname = usePathname();
   const [open, setOpen] = useState(true)
+
+  if (pathname.includes("/auth")) return (<></>);
 
   const onClick = () => {
     setOpen(!open)
@@ -48,10 +52,6 @@ export function SnsButtons() {
   return (
     <div
       className="fixed bottom-10 right-5 z-40">
-      {/* 
-        아이콘들과 버튼을 하나의 relative 컨테이너에 담아서
-        아이콘들을 absolute로 배치하고 bottom 값 애니메이션 
-      */}
       <div className="relative w-10 h-10">
         {snsLinks.map((sns, idx) => (
           <Link
@@ -69,8 +69,6 @@ export function SnsButtons() {
               ${open ? "opacity-100 scale-100" : "opacity-0 scale-50"}
             `}
             style={{
-              // open이면 각 아이콘이 버튼 위로 순서대로 펼쳐지도록
-              // (idx+1)에 따라 위로 배치. 예: 1번째 아이콘 60px 위, 2번째 120px 위, ...
               bottom: open ? `${(idx + 1) * 60}px` : "0px",
             }}
           >

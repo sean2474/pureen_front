@@ -48,7 +48,7 @@ export default function ScrollReveal({
 
     observer.observe(element);
     return () => observer.disconnect();
-  }, []);
+  }, [revealHeight]);
 
   // side(방향)에 따른 초기 transform 설정
   let initialTransform = "";

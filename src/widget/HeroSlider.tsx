@@ -68,7 +68,7 @@ export default function HeroSlider() {
   const overlays: JSX.Element[] = [
     // Overlay #1
     (
-      <div className="relative -bottom-8 md:bottom-0 z-10 p-8 text-white md:text-font flex flex-col justify-center h-full select-none w-5/6 md:w-1/2 lg:w-5/12 lg:pr-28 md:bg-secondary/80 md:pl-10 lg:pl-32">
+      <div key={0} className="relative -bottom-8 md:bottom-0 z-10 p-8 text-white md:text-font flex flex-col justify-center h-full select-none w-5/6 md:w-1/2 lg:w-5/12 lg:pr-28 md:bg-secondary/80 md:pl-10 lg:pl-32">
         <h2 className="text-2xl md:text-4xl font-bold mb-4">
           {t("overlay1Title")}
         </h2>
@@ -79,7 +79,7 @@ export default function HeroSlider() {
     ),
     // Overlay #2
     (
-      <div className="relative -bottom-8 md:bottom-0 z-10 p-8 text-white flex flex-col justify-center h-full select-none md:pl-32 lg:pl-60 md:w-1/2">
+      <div key={1} className="relative -bottom-8 md:bottom-0 z-10 p-8 text-white flex flex-col justify-center h-full select-none md:pl-32 lg:pl-60 md:w-1/2">
         <h2 className="text-2xl md:text-4xl font-bold mb-4">
           {t("overlay2Title")}
         </h2>
@@ -90,7 +90,7 @@ export default function HeroSlider() {
     ),
     // Overlay #3
     (
-      <div className="relative -bottom-8 md:bottom-0 z-10 p-8 text-white flex flex-col justify-center h-full select-none md:pl-32 lg:pl-60 md:w-1/2">
+      <div key={2} className="relative -bottom-8 md:bottom-0 z-10 p-8 text-white flex flex-col justify-center h-full select-none md:pl-32 lg:pl-60 md:w-1/2">
         <h2 className="text-2xl md:text-4xl font-bold mb-4">
           {t("overlay3Title")}
         </h2>
@@ -101,7 +101,7 @@ export default function HeroSlider() {
     ),
     // Overlay #4
     (
-      <div className="relative -bottom-8 md:bottom-0 z-10 p-8 text-white flex flex-col justify-center h-full select-none md:pl-32 lg:pl-60 md:w-1/2">
+      <div key={3} className="relative -bottom-8 md:bottom-0 z-10 p-8 text-white flex flex-col justify-center h-full select-none md:pl-32 lg:pl-60 md:w-1/2">
         <h2 className="text-2xl md:text-4xl font-bold mb-4">
           {t("overlay4Title")}
         </h2>
