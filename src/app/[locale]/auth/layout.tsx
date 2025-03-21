@@ -1,10 +1,21 @@
 import { LanguageBtn } from "@/components/Buttons";
 import { BackIcon } from "@/components/Icons";
 import { Link } from "@/i18n/navigation";
-import { getLocale } from "next-intl/server";
+import { Metadata } from "next";
+import { getTranslations } from "next-intl/server";
+
+export async function generateMetadata(): Promise<Metadata> {
+  // "signup" 네임스페이스로부터 번역 정보를 가져옵니다
+  const t = await getTranslations("signup");
+
+  return {
+    // en.json / kr.json 내 "signup.metadata.title" 값을 title로 사용
+    title: t("metadata.title")
+  };
+}
 
 export default async function LocaleLayout({ children }: { children: React.ReactNode }) {
-  const locale = await getLocale();
+  const t = await getTranslations();
   
   return (
     <div>
@@ -14,7 +25,7 @@ export default async function LocaleLayout({ children }: { children: React.React
             <BackIcon />
           </div>
           <div className="font-bold">
-            { locale === "en" ? <>Back to home</> : <>홈페이지로 돌아가기</>}
+            {t("layout.back")}
           </div>
         </Link>
         <LanguageBtn />

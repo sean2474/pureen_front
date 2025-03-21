@@ -8,7 +8,7 @@ export function Footer() {
   const pathname = usePathname();
   const t = useTranslations();
 
-  if (pathname.includes("/auth")) return (<></>);
+  if (pathname.includes("/auth") || pathname.includes("/myInfo")) return (<></>);
 
   return (
     <footer className="bg-gray-100 py-8">

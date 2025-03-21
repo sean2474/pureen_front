@@ -1,6 +1,6 @@
 import { auth } from '@/lib/auth';
 import Image from 'next/image';
-import { getLocale } from 'next-intl/server';
+import { getLocale, getTranslations } from 'next-intl/server';
 import { SignupForm } from '@/widget/forms/SignupForm';
 import { redirect } from 'next/navigation';
 
@@ -8,7 +8,7 @@ export default async function LoginPage() {
   const session = await auth();
   if (session) redirect(`/${await getLocale()}/`)
 
-  const locale = await getLocale();
+  const t = await getTranslations("info");
 
   return ( 
     <main className='flex center'>
@@ -18,7 +18,7 @@ export default async function LoginPage() {
             <Image src={'/icons/pureen_icon.png'} alt={'main logo'} className="object-contain" fill />
           </div>
           <div className='text-2xl font-bold'>
-            {locale === 'en' ? 'Create an account' : '계정 만들기'}
+            {t("title")}
           </div>
         </div>
         <SignupForm />

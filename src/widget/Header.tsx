@@ -6,10 +6,10 @@ import { Link, usePathname } from "@/i18n/navigation";
 import { signOut, useSession } from "next-auth/react";
 import { Hamburger } from "@/components/Hamburger";
 import { PlusMinusButton } from "@/components/PlusMinusButton";
-import { useLocale, useTranslations } from "next-intl";
+import { useTranslations } from "next-intl";
 import { AdminIcon, LogoutIcon, MyInfoIcon, UserIcon } from "@/components/Icons";
-import { PrismaClient } from "@prisma/client";
 import { getUserRole } from "@/actions/getUserRole";
+import { LanguageBtn } from "@/components/Buttons";
 
 export const Header = () => {
   const t = useTranslations();
@@ -23,7 +23,6 @@ export const Header = () => {
 
   const [ role, setRole ] = useState<"USER" | "ADMIN" | undefined>();
 
-  const locale = useLocale();
   const pathname = usePathname();
 
   const { data: session, status } = useSession();
@@ -71,7 +70,6 @@ export const Header = () => {
 
   const menuItems = [
     {
-      // t("header.menu.hospitalIntroduction")
       title: t("header.menu.hospitalIntroduction"),
       items: [
         { name: t("header.submenu.intro"), href: "/about/intro" },
@@ -203,13 +201,13 @@ export const Header = () => {
         return (<div className="skeleton w-24 h-8 opacity-20" />);
       case "authenticated":
         return (
-          <div className="relative w-10 h-10 cursor-pointer group"> 
+          <div className="relative w-10 h-10 cursor-pointer group ml-6"> 
             <UserIcon />
             <div className="absolute right-0 top-full bg-font divide-y px-3 py-2 divide-white/15 w-40
                     shadow-lg z-50 break-keep
                     invisible opacity-0 group-hover:visible group-hover:opacity-100
                     transition-all duration-200">
-              <Link href={"/myinfo"} className="flex items-center gap-3 px-4 py-2 text-sm text-center text-background hover:font-extrabold"> 
+              <Link href={"/myInfo"} className="flex items-center gap-3 px-4 py-2 text-sm text-center text-background hover:font-extrabold"> 
                 <div className="relative w-6 h-6">
                   <MyInfoIcon /> 
                 </div>
@@ -236,7 +234,7 @@ export const Header = () => {
         return (
           <Link
             href={"/auth/login"}
-            className="w-24 text-center p-3 bg-font border border-font text-background hover:bg-opacity-0 hover:font-bold hover:text-font transition-all duration-300"
+            className="min-w-24 w-24 text-center p-3 bg-font border border-font text-background hover:bg-opacity-0 hover:font-bold hover:text-font transition-all duration-300"
           >
             {t("header.login")}
           </Link>
@@ -336,27 +334,8 @@ export const Header = () => {
         </div>
 
         {/* 우측: 언어 스위치 + 로그인 */}
-        <div className="hidden lg:flex items-center justify-between w-64">
-          <div className="divide-x-[1px] divide-font">
-            <Link
-              className={`cursor-pointer px-3 inline ${
-                locale === "kr" && "font-bold"
-              }`}
-              href={pathname}
-              locale="kr"
-            >
-              {t("header.kr")}
-            </Link>
-            <Link
-              className={`cursor-pointer px-3 inline ${
-                locale === "en" && "font-bold"
-              }`}
-              href={pathname}
-              locale="en"
-            >
-              {t("header.en")}
-            </Link>
-          </div>
+        <div className="hidden lg:flex items-center justify-end gap-4">
+          <LanguageBtn />
           <UserBtn />
         </div>
 
@@ -402,16 +381,10 @@ export const Header = () => {
 
                   {/* 아코디언 영역 */}
                   <div
-                    className={`
-                      overflow-hidden transition-all ease-out px-4
-                      ${
-                        openSection === index
-                          ? `max-h-[300px] duration-[1000ms] ${
-                              prevOpenSection !== null && "delay-200"
-                            }`
-                          : "max-h-0 duration-300"
-                      }
-                    `}
+                    className={`overflow-hidden transition-all ease-out px-4
+                      ${openSection === index
+                        ? `max-h-[300px] duration-[1000ms] ${prevOpenSection !== null && "delay-200"}`
+                        : "max-h-0 duration-300"}`}
                   >
                     <div className="flex flex-col space-y-3 px-4 pb-3">
                       {section.items.map((item, i) => (
@@ -447,32 +420,12 @@ export const Header = () => {
 
             {/* 언어 스위치 + 로그인 */}
             <div className="flex items-center justify-between px-1 mt-10">
-              <div className="divide-x-[1px] divide-font">
-                <Link
-                  className={`cursor-pointer px-3 inline ${
-                    locale === "kr" && "font-bold"
-                  }`}
-                  href={pathname}
-                  locale="kr"
-                  onClick={() => setMobileMenuOpen(false)}
-                >
-                  {t("header.kr")}
-                </Link>
-                <Link
-                  className={`cursor-pointer px-3 inline ${
-                    locale === "en" && "font-bold"
-                  }`}
-                  href={pathname}
-                  locale="en"
-                  onClick={() => setMobileMenuOpen(false)}
-                >
-                  {t("header.en")}
-                </Link>
-              </div>
+              <LanguageBtn />
               {session 
-              ? <div>
-                  <UserIcon />
-                </div>
+              ? <Link className="flex center gap-2 cursor-pointer hover:font-bold" href={"/myInfo"} onClick={() => setMobileMenuOpen(false)}>
+                  <div> {t("header.myInfo")} </div>
+                  <UserIcon className="w-10 h-10" />
+                </Link>
               : <Link
                   href={"/auth/login"}
                   className="w-24 text-center p-3 bg-font border border-font text-background hover:bg-opacity-0 hover:font-bold hover:text-font transition-all duration-300"

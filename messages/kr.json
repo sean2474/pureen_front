@@ -120,9 +120,7 @@
     },
     "login": "로그인",
     "logout": "로그아웃",
-    "myInfo": "내 정보",
-    "kr": "KR",
-    "en": "EN"
+    "myInfo": "내 정보"
   },
   "footer": {
     "menu": {
@@ -257,6 +255,68 @@
       "google": "구글 계정으로 로그인하기",
       "kakao": "카카오 계정으로 로그인하기",
       "naver": "네이버 계정으로 로그인하기"
+    },
+    "metadata": "로그인 - 퓨린피부과",
+    "welcomeBack": "로그인",
+    "noAccount": "계정이 없으신가요?",
+    "signUp": "회원가입",
+    "form": {
+      "invalid": "잘못된 이메일 혹은 비밀번호 입니다",
+      "forgot": "비밀번호를 잊으셨나요?",
+      "continue": "로그인"
     }
+  },
+  "signup": {
+    "metadata": {
+      "title": "회원가입 - 퓨린피부과"
+    },
+    "createAnAccount": "계정 만들기",
+    "continue": "계속",
+    "alreadyHaveAccount": "이미 계정이 있으신가요?",
+    "login": "로그인",
+    "title": "계정 만들기",
+    "form": {
+      "submit": "계속",
+      "loading": "처리  중...",
+      "wrongPw": "비밀번호 형식이 유호하지 않습니다",
+      "back": "돌아가기"
+    },
+    "rule": {
+      "hasMinLength": "10글자 이상",
+      "hasLetter": "알파벳 포함",
+      "hasDigit": "숫자 포함",
+      "hasSpecial": "특수문자 포함"
+    },
+    "info": {
+      "title": "세부 정보 입력",
+      "later": "나중에 설정하기",
+      "name": "이름",
+      "complete": "회원가입 완료하기",
+      "zipCode": "우편번호",
+      "find": "주소 찾기",
+      "address": "주소",
+      "detail": "상세주소"
+    }
+  },
+  "info": {
+    "personal": {
+      "name": "이름 (성 포함)",
+      "email": "이메일 주소",
+      "phone": "핸드폰 번호"
+    },
+    "tabs": {
+      "personal": "개인정보",
+      "shipping": "배송현황",
+      "security": "보안"
+    }
+  },
+  "layout": {
+    "back": "홈페이지로 돌아가기"
+  },
+  "input": {
+    "email": "이메일 주소*",
+    "pw": "비밀번호*",
+    "newPw": "새 비밀번호*",
+    "pwConfirm": "비밀번호 확인*"
   }
 }

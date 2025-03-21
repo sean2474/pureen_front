@@ -120,9 +120,7 @@
     },
     "login": "Login",
     "logout": "Sign out",
-    "myInfo": "My Info",
-    "kr": "KR",
-    "en": "EN"
+    "myInfo": "My Info"
   },
   "footer": {
     "menu": {
@@ -260,6 +258,68 @@
       "google": "Continue with Google",
       "kakao": "Continue with Kakao",
       "naver": "Continue with Naver"
+    },
+    "metadata": "Login - Dr.Pureen",
+    "welcomeBack": "Welcome Back",
+    "noAccount": "Don't have an account?",
+    "signUp": "Sign up",
+    "form": {
+      "invalid": "Invalid Credential",
+      "forgot": "Forgot password?",
+      "continue": "Continue"
     }
+  },
+  "signup": {
+    "metadata": {
+      "title": "Sign up - Dr.Pureen"
+    },
+    "createAnAccount": "Create an account",
+    "continue": "Continue",
+    "alreadyHaveAccount": "Already have an account?",
+    "login": "Login",
+    "title": "Create an account",
+    "form": {
+      "submit": "Continue",
+      "loading": "Proceeding...",
+      "wrongPw": "Wrong Password Format",
+      "back": "go back"
+    },
+    "rule": {
+      "hasMinLength": "At least 10 characters",
+      "hasLetter": "At least one letter",
+      "hasDigit": "At least one digit",
+      "hasSpecial": "At least one special character"
+    },
+    "info": {
+      "title": "Detailed Information",
+      "later": "Set Up Later",
+      "name": "Name",
+      "complete": "Complete Sign Up",
+      "zipCode": "ZipCode",
+      "find": "Find Address",
+      "address": "Address",
+      "detail": "Detailed Address"
+    }
+  },
+  "info": {
+    "personal": {
+      "name": "Full name",
+      "email": "Email address",
+      "phone": "Phone number"
+    },
+    "tabs": {
+      "personal": "Personal Info",
+      "shipping": "Your Orders",
+      "security": "Security"
+    }
+  },
+  "layout": {
+    "back": "Back to home"
+  },
+  "input": {
+    "email": "Email address*",
+    "pw": "Password*",
+    "newPw": "New Password*",
+    "pwConfirm": "Confirm password*"
   }
 }

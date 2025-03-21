@@ -92,6 +92,7 @@ model OrderItem {
 enum OrderStatus {
   PENDING
   CONFIRMED
+  PREPARING
   SHIPPED
   CANCELLED
 }
@@ -108,33 +109,54 @@ model Category {
 }
 
 model SubMenu {
-  id         String    @id @default(uuid())
+  id         String       @id @default(uuid())
   name_ko    String
   name_en    String
   type       String
   sub        String
-  contents   Content[]
-  category   Category  @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+  category   Category     @relation(fields: [categoryId], references: [id], onDelete: Cascade)
   categoryId String
-  createdAt  DateTime  @default(now())
-  updatedAt  DateTime  @updatedAt
+  createdAt  DateTime     @default(now())
+  updatedAt  DateTime     @updatedAt
+
+  textContents  TextContent[]
+  imageContents ImageContent[]
 }
 
-model Content {
-  id          String        @id @default(uuid())
-  subMenu     SubMenu       @relation(fields: [subMenuId], references: [id], onDelete: Cascade)
-  subMenuId   String
+model TextContent {
+  id          String   @id @default(uuid())
   order       Int
-  contentType ContentType
-  data_ko     Json
-  data_en     Json
-  createdAt   DateTime      @default(now())
-  updatedAt   DateTime      @updatedAt
+  subMenu     SubMenu  @relation(fields: [subMenuId], references: [id], onDelete: Cascade)
+  subMenuId   String
+  contentType TextContentType
+  data_ko     String?
+  data_en     String?
+  data_jp     String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
 }
 
-enum ContentType {
+model ImageContent {
+  id          String   @id @default(uuid())
+  order       Int
+  subMenu     SubMenu  @relation(fields: [subMenuId], references: [id], onDelete: Cascade)
+  subMenuId   String
+  contentType ImageContentType
+  imageUrls   String[]
+  mbImageUrls String[]
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+enum TextContentType {
+  TITLE
+  SUB_TITLE
   TEXT
-  IMAGE
   LIST
+}
+
+enum ImageContentType {
+  IMAGE
   STEPS
 }
+

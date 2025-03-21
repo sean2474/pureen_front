@@ -5,7 +5,7 @@ import { useSearchParams } from 'next/navigation';
 import { signup } from '@/actions/signup';
 import { EmailInput, PasswordConfirmInput, PasswordInput } from '@/components/Input';
 import { Link } from '@/i18n/navigation';
-import { useLocale } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import { signIn } from 'next-auth/react';
 
 export function SignupForm() {
@@ -22,7 +22,7 @@ export function SignupForm() {
   });
   const [showPwIndicator, setShowPwIndicator] = useState(false);
 
-  const locale = useLocale();
+  const t = useTranslations("signup.form");
 
   const encodedEmail = searchParams.get('state');
   const email = encodedEmail ? atob(decodeURIComponent(encodedEmail)) : '';
@@ -47,7 +47,7 @@ export function SignupForm() {
     setError(null);
 
     if (!isValidPassword(formData.get("password") as string)) {
-      setError(locale === "en" ? "Wrong Password Format": "비밀번호 형식이 유호하지 않습니다");
+      setError(t("wrongPw"));
       return;
     }
 
@@ -81,16 +81,16 @@ export function SignupForm() {
         <EmailInput defaultValue={email} readOnly />
         <div className="relative">
           <PasswordInput onChange={handlePasswordChange} value={password} onFocus={() => setShowPwIndicator(true)} onBlur={() => setShowPwIndicator(false)}/>
-          {showPwIndicator && <PasswordRulesIndicator rules={rules} locale={locale} />}
+          {showPwIndicator && <PasswordRulesIndicator rules={rules} />}
         </div>
         <PasswordConfirmInput />
 
         <button type='submit' className='w-full text-background bg-font border-font border border-solid transition-all duration-300 hover:bg-background hover:text-font mt-6 h-14 rounded-md font-bold'>
-          {isLoading ? locale === 'en' ? 'Proceeding...' : '처리  중...' : locale === 'en' ? 'Continue' : '계속'}
+          {isLoading ? t("loading") : t("submit")}
           </button>
         </form>
         <Link className='text-font bg-background border-background border border-solid hover:brightness-90 transition duration-300 mt-3 flex center text-center h-10 px-3 rounded-md font-bold' href={`/auth/signup?state=${encodedEmail}`}>
-          {locale === 'en' ? 'go back' : '돌아가기'}
+          {t("back")}
         </Link>
     </>
   );
@@ -118,21 +118,23 @@ function isValidPassword(password: string): boolean {
   return passwordRegex.test(password);
 }
 
-function PasswordRulesIndicator({ rules, locale }: { rules: Rules, locale: string }) {
+function PasswordRulesIndicator({ rules }: { rules: Rules }) {
+  const t = useTranslations("signup.rule");
   return (
-    <ul className='bg-white p-2.5 absolute z-40 left-0 right-0 top-16 border border-solid border-font rounded-md space-y-1'>
+    <ul className='bg-white p-2.5 absolute z-40 left-0 top-16 border border-solid border-font rounded-md space-y-1'>
       <li className='flex items-center'>
-        <span className='font-mono pr-2 text-xs'>{rules.hasMinLength ? "✅" : "❌"}</span> 10글자 이상
+        <span className='font-mono pr-2 text-xs'>{rules.hasMinLength ? "✅" : "❌"}</span> {t('hasMinLength')}
       </li>
       <li className='flex items-center'>
-        <span className='font-mono pr-2 text-xs'>{rules.hasLetter ? "✅" : "❌"}</span> 알파벳 포함
+        <span className='font-mono pr-2 text-xs'>{rules.hasLetter ? "✅" : "❌"}</span> {t('hasLetter')}
       </li>
       <li className='flex items-center'>
-        <span className='font-mono pr-2 text-xs'>{rules.hasDigit ? "✅" : "❌"}</span> 숫자 포함
+        <span className='font-mono pr-2 text-xs'>{rules.hasDigit ? "✅" : "❌"}</span> {t('hasDigit')}
       </li>
       <li className='flex items-center'>
-        <span className='font-mono pr-2 text-xs'>{rules.hasSpecial ? "✅" : "❌"}</span> 특수문자 포함
+        <span className='font-mono pr-2 text-xs'>{rules.hasSpecial ? "✅" : "❌"}</span> {t('hasSpecial')}
       </li>
+      <div className='absolute w-2 h-2 bg-white border-l border-t border-font top-0 left-[10%] translate-x-1/2 rotate-45 -translate-y-[9px]' />
     </ul>
   );
 }

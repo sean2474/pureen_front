@@ -114,7 +114,7 @@ export default function HeroSlider() {
 
   return (
     <div
-      className="relative w-full h-svh"
+      className="relative w-full h-[100svh]"
       style={{ touchAction: "pan-y" }}
       onPointerDown={handlePointerDown}
       onPointerUp={handlePointerUp}

@@ -1,0 +1,300 @@
+{
+  "home": {
+    "specialThreeTitle": "ピュリーンの特別な3つの魅力",
+    "specialThreeDescription": "創業以来、ピュリーン皮膚科は安全性、品質の高い製品、そして清潔さを最も重視しています。利便性やコストを妥協せず、常に最高の基準を目指しています。認定皮膚科医であるキム・ヨンジン医師の指導のもと、2002年から一貫した研究と豊富な臨床経験に基づいて運営されています。",
+    "banner1Title": "7つの約束",
+    "banner1Description": "ピュリーン皮膚科をご利用いただく皆様への感謝の気持ちを込め、以下の7つの約束を守り続けます。",
+    "banner1Button": "詳細を見る",
+    "banner2Title": "クリーンシステム",
+    "banner2Description": "認定皮膚科医であるキム・ヨンジン医師は、20年近くにわたり継続的な研究と豊富な臨床経験に基づいて当院を運営しています。",
+    "banner2Button": "詳細を見る",
+    "youtubeTitle": "ピュリーン YouTube",
+    "youtubeSubtitle": "ピュリーン皮膚科の認定皮膚科医 キム・ヨンジン医師によるシークレットノート",
+    "scheduleAlt": "スケジュール",
+    "pureSkinGreen": "PURE SKIN GREEN DERMATOLOGY",
+    "pureenDermTitle": "ピュリーン皮膚科",
+    "pureenDermDescription": "創業当初から、ピュリーン皮膚科は安全性、最高品質の製品、そして清潔さに対する揺るぎないこだわりを持ち続けています。利便性や費用で妥協することなく、常に最高を追求しています。",
+    "locationButton": "アクセス"
+  },
+  "heroSlider": {
+    "overlay1Title": "PURE SKIN GREEN DERMATOLOGY",
+    "overlay1Desc": "創業当初から、ピュリーン皮膚科は安全性、品質の高い製品、そして清潔さを最優先し、利便性やコストを決して妥協することなく、常に最高を目指しています。",
+    "overlay2Title": "ピュリーンのクリーンシステム",
+    "overlay2Desc": "ピュリーンでは、治療に使用するすべての器具を徹底的に滅菌しています。患者ごとに1器具を使用する厳格な方針に基づき、徹底したクリーンシステムを維持しています。",
+    "overlay3Title": "清潔な治療環境",
+    "overlay3Desc": "ピュリーン皮膚科は、施設全体の清潔さと衛生管理を最も重視しています。",
+    "overlay4Title": "豊富な経験を持つ医療チーム",
+    "overlay4Desc": "当院の医療スタッフは常に研究を重ね、最高の患者満足度を追求しています。"
+  },
+  "aboutIntro": {
+    "banner": {
+      "subtitle": "ピュリーン皮膚科",
+      "title": "ご挨拶",
+      "paragraph": "ピュリーンは、常に親切さを心掛け、あなたの美しく変わる肌にご満足いただけるよう努めています。"
+    },
+    "section2": {
+      "subtitle": "ピュリーン皮膚科の専門医",
+      "title": "キム・ヨンジン医師",
+      "paragraph": "自然な美しさを大切にし、安全な施術と高品質な機器にこだわり、常に学び成長し続けます。"
+    },
+    "section3": {
+      "heading1": "ピュリーンの特別な3つの強み",
+      "heading2": "について",
+      "paragraph1": "開院以来、ピュリーンは安全性、高品質な製品、そして清潔さを常に最優先にしてきました。",
+      "paragraph2": "利便性やコストで妥協することなく、常に最高のサービスを提供することを目指しています。",
+      "paragraph3": "2002年から認定皮膚科医として活躍しているキム医師は、豊富な研究と臨床経験に基づき、当院を運営し続けています。"
+    },
+    "section4": {
+      "heading1": "ピュリーンの7つの約束",
+      "heading2": "の約束",
+      "paragraph1": "来院される皆様への感謝の気持ちを忘れず、以下の7つの約束を守り続けることを誓います：",
+      "list1": "1. 患者様を自分自身や家族同然に大切にする",
+      "list2": "2. 自ら体験し、本当に有益だと確信した治療のみを導入する",
+      "list3": "3. 最高水準の機器と材料を使用する",
+      "list4": "4. 不必要な施術を避け、安全性を最優先にする",
+      "list5": "5. 正直な医療を提供し、費用に見合った最良の結果を追求する",
+      "list6": "6. 常に学び、研究を続ける",
+      "list7": "7. 肌の基本となる疾患治療を重視する"
+    },
+    "section5": {
+      "heading": "クリーンシステム",
+      "paragraph1": "ピュリーンでは、すべての器具を使用後に滅菌し、徹底した衛生管理のために患者ごとに1器具を使用する厳格な方針を守っています。",
+      "paragraph2": "*鉗子、ニキビ押出器、ハサミなどは使い捨ての滅菌パウチで処理されます。ニキビ、いぼ、タコの治療では1日1器具と使い捨てスポンジを使用します。"
+    }
+  },
+  "mapPage": {
+    "title": "アクセス",
+    "desc1": "ピュアスキン皮膚科は、バンポ駅（7号線）3番出口の目の前に位置するバンポ・シー・プラザ（1階はスターバックス）の4階にあります。",
+    "desc2": "建物内には複数のエレベーターがあるため、一番近いものを利用して快適にご来院いただけます。",
+    "parkingTitle": "駐車場情報",
+    "parkingDesc": "バンポ・シー・プラザの直前、右側にバンポ・シー・アパート（GATE2）の入口があります。\nGATE2のすぐ左側にある地下駐車場の入口からお入りください。\n駐車場は、エクスプレスバスターミナルのバス専用駐車場入口の向かいに位置しています。\n空港バス停を過ぎたら、右折して地下駐車場にお入りください。\nプラザを過ぎた場合は、Uターンして戻る必要があります。\n"
+  },
+  "header": {
+    "menu": {
+      "hospitalIntroduction": "病院紹介",
+      "skin": "スキン",
+      "elastic": "弾力",
+      "acne": "ニキビ",
+      "booster": "ブースター",
+      "schedule": "診療時間表",
+      "store": "ピュリーンストア",
+      "inquiry": "お問い合わせ"
+    },
+    "submenu": {
+      "intro": "ご挨拶",
+      "staff": "医師紹介",
+      "map": "地図",
+      "gallery": "ギャラリー",
+      "rebelliteSi": "Rebellite Si",
+      "gmax": "Gmax Pro",
+      "picoway": "PicoWay",
+      "gv": "Gv",
+      "ldm": "LDM",
+      "thermage": "Thermage FLX",
+      "ulthera": "Ulthera",
+      "eyeUlthera": "Eye Ulthera",
+      "inmode": "Inmode",
+      "potenza": "Potenza",
+      "shurink": "Shurink",
+      "clearToning": "クリアトーニング",
+      "gvg": "Gv_Genesis",
+      "agnes": "Agnes",
+      "drt": "Drt",
+      "skinBotox": "スキンボトックス",
+      "rejuran": "リジュランヒーラー",
+      "eyeRejuran": "アイリジュラン",
+      "juvelook": "ジュヴェルック"
+    },
+    "login": "ログイン",
+    "logout": "サインアウト",
+    "myInfo": "マイ情報"
+  },
+  "footer": {
+    "menu": {
+      "home": "ホーム",
+      "privacy": "プライバシーポリシー",
+      "terms": "利用規約",
+      "schedule": "診療時間表",
+      "about": "病院紹介"
+    },
+    "companyLabel": "会社",
+    "companyName": "キム・ヨンジンのピュアスキン皮膚科",
+    "telLabel": "TEL",
+    "telNumber": "02-3477-7070",
+    "hoursLabel": "営業時間",
+    "hoursText": "月〜金: 10:00 - 18:30 (ランチ 12:30～14:00)\n土: 10:00 - 15:00",
+    "businessLicenseLabel": "事業登録番号",
+    "businessLicenseNumber": "1141450602",
+    "addressLabel": "住所",
+    "addressText": "06544, ソウル特別市ソチョ区パンポ洞 20-45 / ジャムウォン路 24\nBanpo Xi Plaza 4F",
+    "copyright": {
+      "part1": "Copyright キム・ヨンジンのピュアスキン皮膚科 All right reserved",
+      "separator": "/",
+      "part2": "ピュアスキングリーン皮膚科"
+    }
+  },
+  "staff": {
+    "banner": {
+      "subtitle": "ピュリーン皮膚科",
+      "title": "当院の医師",
+      "paragraph1": "献身的で経験豊富な",
+      "paragraph2": "ピュリーン皮膚科の医療チームをご紹介します。"
+    },
+    "doctor1": {
+      "name": "キム・ヨンジン医師",
+      "subTitle": "認定皮膚科医",
+      "linkLabel": "",
+      "section1Title": "メディア出演",
+      "section1Item1": "SBS モーニングワイド、グッドモーニング",
+      "section1Item2": "KBS ミステリー・オブ・ライフ、モーニングフォーラム、グッドモーニング・コリア",
+      "section1Item3": "MBC グッドデイ、モーニングライブ",
+      "section1Item4": "MBN シークレッツ・オブ・ザ・タング、キング・オブ・サム、JTBC ドクターズマッチ",
+      "section1Item5": "YTN キング・オブ・サム、チャネルA マイボディ",
+      "section2Title": "学歴・経歴",
+      "section2Item1": "梨花女子大学医学部卒業",
+      "section2Item2": "梨花女子大学医科大学院修士・博士課程修了",
+      "section2Item3": "梨花医療センターで皮膚科レジデンシーを修了し、博士号を取得",
+      "section2Item4": "梨花女子大学医療院の非常勤教授",
+      "section3Title": "著書・活動",
+      "section3Item1": "『ビューティフルスキン』(2008)の著者",
+      "section3Item2": "『ファッションの前に、まずスキンケア』(2015)の著者",
+      "section3Item3": "『皮膚科医が教える半永久メイクアップ』(2018)の著者",
+      "section3Item4": "K.Derm Society 編集委員を務める",
+      "section3Item5": "ボランティアグループ「スキンラブシェアリング」のメンバー",
+      "section3Item6": "韓国レーザー医療外科学会の理事",
+      "section3Item7": "ソチョ区医師会の広報担当"
+    },
+    "doctor2": {
+      "name": "カン・ミンジョン医師",
+      "subTitle": "認定皮膚科医",
+      "linkLabel": "",
+      "section1Title": "学会所属",
+      "section1Item1": "韓国皮膚科学会",
+      "section1Item2": "韓国皮膚科学会",
+      "section1Item3": "韓国ニキビ学会",
+      "section1Item4": "韓国レーザー皮膚科学会",
+      "section1Item5": "韓国美容皮膚科学会",
+      "section1Item6": "韓国抗老化皮膚科学会",
+      "section1Item7": "韓国毛髪研究会",
+      "section1Item8": "韓国化粧品医学会",
+      "section1Item9": "認定皮膚科医",
+      "section2Title": "学歴・経歴",
+      "section2Item1": "梨花女子大学医学部卒業",
+      "section2Item2": "梨花女子大学で皮膚科レジデンシー修了",
+      "section2Item3": "梨花女子大学医科大学院修士・博士課程修了",
+      "section2Item4": "元、チャン＆パーク皮膚科（ヨイド）院長",
+      "section2Item5": "元、チャン＆パーク皮膚科（ヤンジェ）院長",
+      "section2Item6": "元、チャン＆パーク皮膚科（モクドン）院長"
+    },
+    "doctor3": {
+      "name": "リー・ユナ医師",
+      "subTitle": "認定皮膚科医",
+      "linkLabel": "",
+      "section1Title": "学歴・経歴",
+      "section1Item1": "梨花女子大学卒業",
+      "section1Item2": "建国大学医科大学院卒業",
+      "section1Item3": "建国大学病院で皮膚科レジデンシー修了",
+      "section1Item4": "建国大学病院の非常勤准教授",
+      "section1Item5": "元、チャン皮膚科院長",
+      "section2Title": "学会所属",
+      "section2Item1": "韓国皮膚科学会",
+      "section2Item2": "韓国皮膚科学会",
+      "section2Item3": "韓国レーザー皮膚科学会",
+      "section2Item4": "韓国抗老化皮膚科学会",
+      "section2Item5": "韓国美容皮膚科学会",
+      "section2Item6": "韓国ニキビ学会",
+      "section2Item7": "韓国毛髪研究会",
+      "section2Item8": "韓国化粧品医学会"
+    },
+    "doctor4": {
+      "name": "キム・ヒジン医師",
+      "subTitle": "ピュリーン皮膚科（第2院）",
+      "linkLabel": "第2院へ移動",
+      "section1Title": "学歴・経歴",
+      "section1Item1": "ニューヨーク、マウントサイナイ病院",
+      "section1Item2": "ニューヨーク、マウントサイナイ医療センター インターンシップ",
+      "section1Item3": "ニューヨーク、マウントサイナイ病院",
+      "section1Item4": "ニューヨーク、マウントサイナイ医療センター レジデンシー",
+      "section1Item5": "ニューヨーク、ワイル・コーネル医療センター",
+      "section1Item6": "ニューヨーク、ワイル・コーネル医療センター フェローシップ",
+      "section1Item7": "ニューヨーク大学医療センター フェローシップ",
+      "section1Item8": "VYU医療センター フェローシップ",
+      "section1Item9": "トーマス・ジェファーソン大学（臨床講師）",
+      "section2Title": "学会所属",
+      "section2Item1": "米国レーザー医療外科学会",
+      "section2Item2": "米国美容医学会",
+      "section2Item3": "肥満医学協会",
+      "section2Item4": "米国アンチエイジング医学会",
+      "section2Item5": "韓国および米国で認定済み"
+    }
+  },
+  "login": {
+    "buttons": {
+      "google": "Googleで続行",
+      "kakao": "Kakaoで続行",
+      "naver": "Naverで続行"
+    },
+    "metadata": "ログイン - Dr.Pureen",
+    "welcomeBack": "おかえりなさい",
+    "noAccount": "アカウントをお持ちでないですか？",
+    "signUp": "サインアップ",
+    "form": {
+      "invalid": "認証情報が無効です",
+      "forgot": "パスワードをお忘れですか？",
+      "continue": "続行"
+    }
+  },
+  "signup": {
+    "metadata": {
+      "title": "サインアップ - Dr.Pureen"
+    },
+    "createAnAccount": "アカウント作成",
+    "continue": "続行",
+    "alreadyHaveAccount": "既にアカウントをお持ちですか？",
+    "login": "ログイン",
+    "title": "アカウント作成",
+    "form": {
+      "submit": "続行",
+      "loading": "処理中...",
+      "wrongPw": "パスワードの形式が正しくありません",
+      "back": "戻る"
+    },
+    "rule": {
+      "hasMinLength": "10文字以上",
+      "hasLetter": "英字を含む",
+      "hasDigit": "数字を含む",
+      "hasSpecial": "特殊文字を含む"
+    },
+    "info": {
+      "title": "詳細情報",
+      "later": "後で設定する",
+      "name": "名前",
+      "complete": "サインアップ完了",
+      "zipCode": "郵便番号",
+      "find": "住所検索",
+      "address": "住所",
+      "detail": "詳細住所"
+    }
+  },
+  "info": {
+    "personal": {
+      "name": "氏名",
+      "email": "メールアドレス",
+      "phone": "電話番号"
+    },
+    "tabs": {
+      "personal": "個人情報",
+      "shipping": "ご注文状況",
+      "security": "セキュリティ"
+    }
+  },
+  "layout": {
+    "back": "ホームに戻る"
+  },
+  "input": {
+    "email": "メールアドレス*",
+    "pw": "パスワード*",
+    "newPw": "新しいパスワード*",
+    "pwConfirm": "パスワード確認*"
+  }
+}

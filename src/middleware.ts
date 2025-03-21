@@ -27,5 +27,5 @@ export default async function middleware(req: NextRequest) {
 }
 
 export const config = {
-  matcher: ['/', '/(de|en)/:path*', '/admin/:path*'],
+  matcher: ['/', '/(de|en)/:path*', '/admin/:path*', '/((?!api|trpc|_next|_vercel|.*\\..*).*)'],
 };

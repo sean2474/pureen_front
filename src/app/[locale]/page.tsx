@@ -5,28 +5,12 @@ import ScrollReveal from "@/components/ScrollReveal";
 import HeroSlider from "@/widget/HeroSlider";
 import Image from "next/image";
 
-import { getTranslations } from "next-intl/server";
-import { notFound } from "next/navigation";
+import { getLocale, getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 
-export default async function HomePage({
-  params
-}: {
-  params: Promise<{ locale: string }>;
-}) {
-  const { locale } = await params;
-  
-  let messages;
-  try {
-    // Dynamically import the locale file (kr.json or en.json)
-    messages = (await import(`/messages/${locale}.json`)).default;
-  } catch {
-    notFound();
-  }
-
-  // getTranslations returns a translator function 't'
-  // so we can do t('home.xxx') for each message in our JSON
-  const t = await getTranslations({ locale, messages });
+export default async function HomePage() {
+  const locale = await getLocale();
+  const t = await getTranslations();
 
   return (
     <main className="min-h-screen">

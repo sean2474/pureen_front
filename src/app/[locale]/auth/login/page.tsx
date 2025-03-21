@@ -2,16 +2,16 @@ import { auth } from '@/lib/auth';
 import { Link } from '@/i18n/navigation';
 import Image from 'next/image';
 import { LoginBtn } from '@/components/Buttons';
-import { getLocale } from 'next-intl/server';
+import { getLocale, getTranslations } from 'next-intl/server';
 import { LoginForm } from '@/widget/forms/LoginForm';
 import { Metadata } from 'next';
 import { redirect } from 'next/navigation';
 
 export async function generateMetadata(): Promise<Metadata> {
-  const locale = await getLocale();
+  const t = await getTranslations();
 
   return {
-    title: locale === 'en' ? 'Login - Dr.Pureen' : '로그인 - 퓨린피부과'
+    title: t("login.metadata")
   };
 }
 
@@ -20,6 +20,7 @@ export default async function LoginPage() {
   if (session) redirect(`/${await getLocale()}/`)
 
   const locale = await getLocale();
+  const t = await getTranslations();
 
   return ( 
     <main className='flex center'>
@@ -29,16 +30,16 @@ export default async function LoginPage() {
             <Image src={'/icons/pureen_icon.png'} alt={'main logo'} className="object-contain" fill />
           </div>
           <div className='text-2xl font-bold'>
-            {locale === 'en' ? 'Welcome Back' : '로그인'}
+            {t("login.welcomeBack")}
           </div>
         </div>
 
         <LoginForm />
 
         <div className='mt-6'>
-          {locale === 'en' ? "Don't have an account?" : "계정이 없으신가요?"}
+          {t("login.noAccount")}
           <Link href={'/auth/signup'} className='font-bold ml-1'>
-            {locale === 'en' ? 'Sign up' : '회원가입'}
+            {t("login.signUp")}
           </Link>
         </div>
 
