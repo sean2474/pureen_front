@@ -1,0 +1,82 @@
+'use client';
+
+import Image from 'next/image';
+import { Divider } from '../Divider';
+import ScrollReveal from '../ScrollReveal';
+
+interface DeviceHeroProps {
+  title: string;
+  subTitle?: string;
+  description: string[] | string;
+  imagePath?: string;
+  bgColor?: string;
+}
+
+/**
+ * Hero section for device pages
+ * 
+ * @component
+ * @example
+ * ```tsx
+ * <DeviceHero 
+ *   title="레블라이트SI 레이저토닝" 
+ *   subTitle="RevLite SI"
+ *   description={["설명 첫 줄", "설명 두번째 줄"]} 
+ *   imagePath="/images/programs/rebellite-si/device.png"
+ * />
+ * ```
+ */
+export const DeviceHero: React.FC<DeviceHeroProps> = ({
+  title,
+  subTitle,
+  description,
+  imagePath,
+  bgColor = "bg-beige-100"
+}) => {
+  const descriptionArray = Array.isArray(description) ? description : [description];
+
+  return (
+    <section className={`relative ${bgColor} overflow-hidden py-20`}>
+      <div className="container mx-auto px-4 md:px-6 flex flex-col md:flex-row items-center justify-center">
+        <div className="md:w-1/2 space-y-6 mb-10 md:mb-0">
+          <div className="flex flex-col justify-end items-end gap-2">
+            {subTitle && (
+              <ScrollReveal side='left' className="text-2xl md:text-3xl text-center md:text-left text-subfont mr-1">
+                {subTitle}
+              </ScrollReveal>
+            )}
+            <ScrollReveal side='left' delay='100ms' className="text-4xl md:text-5xl font-medium text-center md:text-left text-font">
+              {title}
+            </ScrollReveal>
+          </div>
+          <div className="flex justify-end mr-2">
+            <Divider />
+          </div>
+          <div className="flex flex-col gap-2 items-end">
+            {descriptionArray.map((line, index) => (
+              <ScrollReveal side='left' delay={`${index * 100 + 200}ms`} key={index} className="text-base md:text-lg text-end md:text-left">
+                {line}
+              </ScrollReveal>
+            ))}
+          </div>
+        </div>
+        {imagePath && (
+          <div className="md:w-1/2 flex justify-center md:justify-start">
+            <ScrollReveal className="relative w-64 h-64 md:w-96 md:h-96">
+              <Image 
+                src={imagePath} 
+                alt={`${title} Device`}
+                fill
+                className="object-contain"
+              />
+            </ScrollReveal>
+          </div>
+        )}
+      </div>
+      
+      {/* Background design elements */}
+      <div className="absolute -top-20 -left-20 w-64 h-64 rounded-full bg-beige-200 opacity-40 blur-3xl"></div>
+      <div className="absolute top-40 -right-20 w-80 h-80 rounded-full bg-beige-200 opacity-30 blur-3xl"></div>
+    </section>
+  );
+};

@@ -7,10 +7,13 @@ import Image from "next/image";
 
 import { getLocale, getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
+import { sendVerificationEmail } from "@/lib/mail";
 
 export default async function HomePage() {
   const locale = await getLocale();
   const t = await getTranslations();
+
+  // await sendVerificationEmail("sean24740@gmail.com", 123456);
 
   return (
     <main className="min-h-screen">

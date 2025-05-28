@@ -28,6 +28,7 @@ body {
   background: var(--background);
   font-family: "GowunBatang";
   color: #383838;
+  margin: 0;
 }
 
 .scroll-reveal-show {

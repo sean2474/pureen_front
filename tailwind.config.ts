@@ -15,7 +15,7 @@ export default {
         background: "rgb(243 236 225 / <alpha-value>)",
         secondary: "rgb(251 246 243 / <alpha-value>)",
         font: "rgb(111 89 76 / <alpha-value>)",
-        subfont: "rgb(170 129 117 / <alpha-value>)",
+        subfont: "rgb(161 121 109 / <alpha-value>)",
         light: "rgb(162 135 112 / <alpha-value>)",
       },
       fontFamily: {

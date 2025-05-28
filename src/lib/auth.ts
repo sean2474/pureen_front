@@ -14,7 +14,6 @@ import { prisma } from "@/lib/prisma";
 import bcrypt from "bcrypt";
 import { getLocale } from "next-intl/server";
 import { AdapterAccount } from "next-auth/adapters";
-import { log } from "console";
 
 export const config = {
   adapter: {

@@ -336,7 +336,7 @@ export const Header = () => {
         {/* 우측: 언어 스위치 + 로그인 */}
         <div className="hidden lg:flex items-center justify-end gap-4">
           <LanguageBtn />
-          <UserBtn />
+          {/* <UserBtn /> */}
         </div>
 
         {/* -------------- 모바일 햄버거 버튼 -------------- */}
@@ -419,7 +419,7 @@ export const Header = () => {
             </div>
 
             {/* 언어 스위치 + 로그인 */}
-            <div className="flex items-center justify-between px-1 mt-10">
+            {/* <div className="flex items-center justify-between px-1 mt-10">
               <LanguageBtn />
               {session 
               ? <Link className="flex center gap-2 cursor-pointer hover:font-bold" href={"/myInfo"} onClick={() => setMobileMenuOpen(false)}>
@@ -434,7 +434,7 @@ export const Header = () => {
                   {t("header.login")}
                 </Link>
               }
-            </div>
+            </div> */}
           </div>
         </nav>
       </div>

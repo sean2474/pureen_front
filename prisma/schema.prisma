@@ -21,11 +21,22 @@ model User {
   phoneNumber       String?   
   address           String?    
   isNewUser         Boolean   @default(true)
+  createdAt         DateTime  @default(now())
+  updatedAt         DateTime  @updatedAt
+
   accounts          Account[]
   sessions          Session[]
   orders            Order[]
-  createdAt         DateTime  @default(now())
-  updatedAt         DateTime  @updatedAt
+  EmailVerificationToken EmailVerificationToken[]
+}
+
+model EmailVerificationToken {
+  id         String   @id @default(uuid())
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  userId     String
+  token      String   @unique
+  expiresAt  DateTime
+  createdAt  DateTime @default(now())
 }
 
 model Account {
@@ -52,6 +63,7 @@ model Session {
   sessionToken String   @unique
   userId       String
   expires      DateTime
+
   user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
 }
 
@@ -78,6 +90,8 @@ model Order {
   status       OrderStatus @default(PENDING)
   createdAt    DateTime   @default(now())
   updatedAt    DateTime   @updatedAt
+  deliveredAt  DateTime?
+  address      String
 }
 
 model OrderItem {
@@ -87,6 +101,9 @@ model OrderItem {
   subMenuId   String
   quantity    Int
   price       Int
+  title       String
+  description String
+  imageUrl    String
 }
 
 enum OrderStatus {
@@ -94,15 +111,17 @@ enum OrderStatus {
   CONFIRMED
   PREPARING
   SHIPPED
+  COMPLETED
   CANCELLED
 }
 
-// ----------- 병원기기 데이터베이스 ----------- 
-
+// ----------- 병원기기 데이터베이스 -----------
 model Category {
   id        String    @id @default(uuid())
   title_ko  String
   title_en  String
+  title_jp  String
+  type      String
   subMenus  SubMenu[]
   createdAt DateTime  @default(now())
   updatedAt DateTime  @updatedAt
@@ -112,40 +131,52 @@ model SubMenu {
   id         String       @id @default(uuid())
   name_ko    String
   name_en    String
-  type       String
+  name_jp    String
   sub        String
   category   Category     @relation(fields: [categoryId], references: [id], onDelete: Cascade)
   categoryId String
   createdAt  DateTime     @default(now())
   updatedAt  DateTime     @updatedAt
 
+  sections Section[]
+}
+
+model Section {
+  id          String         @id @default(uuid())
+  order       Int
+  subMenu     SubMenu        @relation(fields: [subMenuId], references: [id], onDelete: Cascade)
+  subMenuId   String
+  layout      LayoutType     @default(MAIN)
+
   textContents  TextContent[]
   imageContents ImageContent[]
+  createdAt   DateTime       @default(now())
+  updatedAt   DateTime       @updatedAt
 }
 
 model TextContent {
-  id          String   @id @default(uuid())
+  id          String         @id @default(uuid())
   order       Int
-  subMenu     SubMenu  @relation(fields: [subMenuId], references: [id], onDelete: Cascade)
-  subMenuId   String
+  section     Section        @relation(fields: [sectionId], references: [id], onDelete: Cascade)
+  sectionId   String
   contentType TextContentType
   data_ko     String?
   data_en     String?
   data_jp     String?
-  createdAt   DateTime @default(now())
-  updatedAt   DateTime @updatedAt
+  createdAt   DateTime       @default(now())
+  updatedAt   DateTime       @updatedAt
 }
 
 model ImageContent {
-  id          String   @id @default(uuid())
-  order       Int
-  subMenu     SubMenu  @relation(fields: [subMenuId], references: [id], onDelete: Cascade)
-  subMenuId   String
-  contentType ImageContentType
-  imageUrls   String[]
-  mbImageUrls String[]
-  createdAt   DateTime @default(now())
-  updatedAt   DateTime @updatedAt
+  id           String         @id @default(uuid())
+  order        Int
+  section      Section        @relation(fields: [sectionId], references: [id], onDelete: Cascade)
+  sectionId    String
+  contentType  ImageContentType
+  imageUrls    String[]
+  descriptions String[]
+  createdAt    DateTime       @default(now())
+  updatedAt    DateTime       @updatedAt
 }
 
 enum TextContentType {
@@ -160,3 +191,39 @@ enum ImageContentType {
   STEPS
 }
 
+enum LayoutType {
+  MAIN
+  ABOUT
+  EFFECT
+  TARGET
+  CAUTION
+  KEYPOINT
+  QNA
+}
+
+// ----------- Activity Log 데이터베이스 -----------
+model ActivityLog {
+  id          String     @id @default(uuid())
+  userId      String
+  action      ActionType
+  entityType  EntityType
+  entityId    String
+  description String
+  createdAt   DateTime   @default(now())
+}
+
+enum ActionType {
+  CREATE
+  UPDATE
+  DELETE
+}
+
+enum EntityType {
+  CATEGORY
+  SUBMENU
+  SECTION
+  TEXT_CONTENT
+  IMAGE_CONTENT
+  ORDER
+  USER
+}
