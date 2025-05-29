@@ -2,18 +2,9 @@
 
 import { Divider } from "../Divider";
 import ScrollReveal from "../ScrollReveal";
+import { KeyPointsSection } from "@/types/program";
 
-interface KeyPoint {
-  title?: string;
-  content: string;
-  icon?: string;
-}
-
-interface DeviceKeyPointsProps {
-  title: string;
-  subtitle?: string;
-  points: KeyPoint[];
-  bulletStyle?: 'number' | 'bullet' | 'check' | 'none';
+type DeviceKeyPointsProps = Omit<KeyPointsSection, 'type'> & {
   bgColor?: string;
 }
 
@@ -82,9 +73,9 @@ export const DeviceKeyPoints: React.FC<DeviceKeyPointsProps> = ({
               {getBulletStyle(index)}
               <div>
                 {point.title && (
-                  <h3 className="text-lg mb-1 font-bold">{point.title}</h3>
+                  <h3 className="text-xl mb-1 font-bold">{point.title}</h3>
                 )}
-                <p className="text-base md:text-lg mt-[1px]">
+                <p className="text-base mt-[1px]">
                   {point.content}
                 </p>
               </div>

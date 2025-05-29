@@ -37,15 +37,17 @@ export const DeviceHero: React.FC<DeviceHeroProps> = ({
 
   return (
     <section className={`relative ${bgColor} overflow-hidden py-20`}>
-      <div className="container mx-auto px-4 md:px-6 flex flex-col md:flex-row items-center justify-center">
+      <div className="container mx-auto px-4 md:px-6 flex flex-col md:flex-row items-center justify-center gap-8">
         <div className="md:w-1/2 space-y-6 mb-10 md:mb-0">
           <div className="flex flex-col justify-end items-end gap-2">
             {subTitle && (
-              <ScrollReveal side='left' className="text-2xl md:text-3xl text-center md:text-left text-subfont mr-1">
-                {subTitle}
+              <ScrollReveal side='left' className="max-w-64 text-lg md:text-xl text-center md:text-right text-subfont mr-1 flex flex-col">
+                {subTitle.split("\n").map((line, index) => (
+                  <span key={index}>{line}</span>
+                ))}
               </ScrollReveal>
             )}
-            <ScrollReveal side='left' delay='100ms' className="text-4xl md:text-5xl font-medium text-center md:text-left text-font">
+            <ScrollReveal side='left' delay='100ms' className="text-4xl md:text-5xl font-bold text-center md:text-left text-font">
               {title}
             </ScrollReveal>
           </div>
@@ -54,7 +56,7 @@ export const DeviceHero: React.FC<DeviceHeroProps> = ({
           </div>
           <div className="flex flex-col gap-2 items-end">
             {descriptionArray.map((line, index) => (
-              <ScrollReveal side='left' delay={`${index * 100 + 200}ms`} key={index} className="text-base md:text-lg text-end md:text-left">
+              <ScrollReveal side='left' delay={`${index * 100 + 200}ms`} key={index} className="text-base md:text-lg text-end md:text-end text-balance">
                 {line}
               </ScrollReveal>
             ))}

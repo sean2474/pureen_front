@@ -1,42 +1,272 @@
 import { notFound } from "next/navigation";
-import { getTranslations } from "next-intl/server";
+import React from "react";
+
+// Import program data
+import { getProgramById } from "@/data/programs";
 
 // Import device components
 import {
   DeviceHero,
   DeviceAbout,
   DeviceProcessSteps,
+  DeviceTreatmentSteps,
+  DeviceKeyPoints,
   DeviceTargetConditions,
   DeviceSpecialFeature,
-  DeviceFAQ
+  DeviceFeatureGrid,
+  DevicePrecautions,
+  DeviceFAQ,
+  DeviceComparisonTable,
+  DeviceBeforeAfter,
+  DeviceImage
 } from "@/components/device";
-
-// Import program dat
-
-// Import types
-import { DeviceProgramData } from "@/types/device";
 
 export default async function Page({
   searchParams
 }: {
-  searchParams?: Promise<{ [key: string]: string | string[] | undefined }>;
+  searchParams: Promise<{ [key: string]: string | string[] | undefined }>
 }) {
-  const params = (await searchParams)!;
-  const t = await getTranslations();
+  const params = await searchParams;
+  const subType = params.sub as string || "";
+  
+  const programInfo = getProgramById(subType);
 
-  const type = params.type as string;
-  const sub = params.sub as string;
+  if (!programInfo) notFound();
+  
+  const renderSections = () => {
+    if (!programInfo.sections) return null;
+    
+    // 각 섹션 렌더링
+    return programInfo.sections.map((section, index) => {
+      // 배경색을 번갈아가며 적용
+      const bgColor = index % 2 === 1 ? "bg-background" : "bg-secondary";
+      
+      // 각 섹션별 컴포넌트 렌더링
+      switch(section.type) {
+        case 'about': {
+          const aboutSection = section as any;
+          return (
+            <DeviceAbout
+              key={`${section.type}-${index}`}
+              title={aboutSection.title}
+              subtitle={aboutSection.subtitle}
+              content={aboutSection.content}
+              image={aboutSection.image}
+              bgColor={bgColor}
+            />
+          );
+        }
+        
+        case 'keyPoints': {
+          const keyPointsSection = section as any;
+          return (
+            <DeviceKeyPoints
+              key={`${section.type}-${index}`}
+              title={keyPointsSection.title}
+              points={keyPointsSection.points}
+              bulletStyle={(keyPointsSection.bulletStyle as "bullet" | "number" | "check" | "none") || "bullet"}
+              bgColor={bgColor}
+            />
+          );
+        }
+          
+        case 'processSteps': {
+          const processStepsSection = section as any;
+          // 프로세스 스텝 데이터 변환 - step 속성 추가
+          const processSteps = processStepsSection.steps.map((step: any, idx: number) => ({
+            step: step.step || idx + 1,
+            title: step.title,
+            description: step.description,
+            imagePath: step.image || step.imagePath
+          }));
+          
+          return (
+            <DeviceProcessSteps
+              key={`${section.type}-${index}`}
+              title={processStepsSection.title}
+              steps={processSteps}
+              bgColor={bgColor}
+            />
+          );
+        }
+          
+        case 'treatmentSteps': {
+          const treatmentStepsSection = section as any;
+          // 트리트먼트 스텝 데이터 변환 - step 속성 추가
+          const treatmentSteps = treatmentStepsSection.steps.map((step: any, idx: number) => ({
+            step: step.step || idx + 1,
+            title: step.title,
+            description: step.description,
+            imagePath: step.image || step.imagePath || ""
+          }));
+          
+          return (
+            <DeviceTreatmentSteps
+              key={`${section.type}-${index}`}
+              title={treatmentStepsSection.title}
+              steps={treatmentSteps}
+              bgColor={bgColor}
+            />
+          );
+        }
+          
+        case 'targetConditions': {
+          const targetConditionsSection = section as any;
+          return (
+            <DeviceTargetConditions
+              key={`${section.type}-${index}`}
+              title={targetConditionsSection.title}
+              conditions={targetConditionsSection.conditions}
+              bgColor={bgColor}
+            />
+          );
+        }
+          
+        case 'specialFeature': {
+          const specialFeatureSection = section as any;
+          return (
+            <DeviceSpecialFeature
+              key={`${section.type}-${index}`}
+              title={specialFeatureSection.title}
+              subtitle={specialFeatureSection.subtitle}
+              content={specialFeatureSection.content}
+              imagePath={specialFeatureSection.imagePath}
+              imagePosition={(specialFeatureSection.imagePosition as "left" | "right") || "right"}
+              bgColor={bgColor}
+            />
+          );
+        }
+          
+        case 'comparisonTable': {
+          const comparisonTableSection = section as any;
+          // 비교 테이블 데이터 변환 - features 속성 추가
+          const comparisonItems = comparisonTableSection.items.map((item: any) => ({
+            title: item.title,
+            left: item.left,
+            right: item.right,
+            features: item.features || []
+          }));
+          
+          return (
+            <DeviceComparisonTable
+              key={`${section.type}-${index}`}
+              title={comparisonTableSection.title}
+              subtitle={comparisonTableSection.subtitle}
+              items={comparisonItems}
+              bgColor={bgColor}
+            />
+          );
+        }
+          
+        case 'effects': {
+          const effectsSection = section as any;
+          return (
+            <DeviceFeatureGrid
+              key={`${section.type}-${index}`}
+              title={effectsSection.title}
+              subtitle={effectsSection.subtitle}
+              features={effectsSection.effects.map((effect: any) => ({
+                title: effect.title,
+                description: effect.description,
+                icon: effect.icon,
+                image: effect.image
+              }))}
+              columns={3}
+              bgColor={bgColor}
+            />
+          );
+        }
+          
+        case 'featureGrid': {
+          const featureGridSection = section as any;
+          return (
+            <DeviceFeatureGrid
+              key={`${section.type}-${index}`}
+              title={featureGridSection.title}
+              subtitle={featureGridSection.subtitle}
+              features={featureGridSection.features}
+              columns={featureGridSection.columns || 3}
+              bgColor={bgColor}
+            />
+          );
+        }
+          
+        case 'certification': {
+          const certificationSection = section as any;
+          return (
+            <DeviceSpecialFeature
+              key={`${section.type}-${index}`}
+              title={certificationSection.title}
+              subtitle={certificationSection.subtitle}
+              content={certificationSection.content}
+              bgColor={bgColor}
+            />
+          );
+        }
+          
+        case 'image': {
+          const imageSection = section as any;
+          return (
+            <DeviceImage
+              key={`${section.type}-${index}`}
+              imagePath={imageSection.imagePath}
+              bgColor={bgColor}
+            />
+          );
+        }
+          
+        case 'beforeAfter': {
+          const beforeAfterSection = section as any;
+          return (
+            <DeviceBeforeAfter
+              key={`${section.type}-${index}`}
+              title={beforeAfterSection.title}
+              subtitle={beforeAfterSection.subtitle}
+              comparisons={beforeAfterSection.comparisons || beforeAfterSection.items}
+              bgColor={bgColor}
+            />
+          );
+        }
+          
+        case 'precautions': {
+          const precautionsSection = section as any;
+          return (
+            <DevicePrecautions
+              key={`${section.type}-${index}`}
+              title={precautionsSection.title}
+              precautions={precautionsSection.precautions}
+              bgColor={bgColor}
+            />
+          );
+        }
+          
+        case 'faq': {
+          const faqSection = section as any;
+          return (
+            <DeviceFAQ
+              key={`${section.type}-${index}`}
+              title={faqSection.title}
+              faqs={faqSection.faqs}
+              bgColor={bgColor}
+            />
+          );
+        }
+          
+        default:
+          return null;
+      }
+    });
+  };
 
-  if (!(type || sub)) notFound();
-
-  // 프로그램 타입과 서브타입에 따라 적절한 데이터를 로드합니다
-  let programInfo: DeviceProgramData | null = null;
-
-  // 프로그램 정보가 없는 경우 기본 메시지 표시
   return (
-    <div className="min-h-screen flex flex-col items-center justify-center mt-20">
-      <h1 className="text-2xl font-bold">Program: {type} - {sub}</h1>
-      <p className="mt-4 text-gray-600">이 프로그램 페이지는 준비 중입니다.</p>
+    <div className="mt-20">
+      <DeviceHero
+        title={programInfo.title}
+        subTitle={programInfo.subtitle}
+        imagePath={programInfo.heroImage}
+        description={programInfo.description}
+      />
+      {renderSections()}
     </div>
   );
 }

@@ -1,54 +1,73 @@
 'use client';
 
 import ScrollReveal from "../ScrollReveal";
+import { Divider } from "../Divider";
+import { ProcessStepsSection } from "@/types/program";
 
-interface Step {
-  step: number;
-  title: string;
-  image?: string;
-}
-
-interface DeviceProcessStepsProps {
-  title: string;
-  steps: Step[];
+type DeviceProcessStepsProps = Omit<ProcessStepsSection, 'type'> & {
   bgColor?: string;
 }
 
 /**
- * Process steps/procedure section for device pages
+ * Process steps component for device pages
  * 
  * @component
  * @example
  * ```tsx
  * <DeviceProcessSteps 
- *   title="레블라이트 SI의 장점" 
+ *   title="레블라이트 SI 시술과정" 
  *   steps={[
- *     { step: 1, title: "레이저로 피부 깊숙한 곳까지 조사합니다." },
- *     { step: 2, title: "진피층의 색소만 선택하여 파괴합니다." }
+ *     { step: 1, title: "피부 상태 확인" },
+ *     { step: 2, title: "세정 후 시술 진행" }
  *   ]}
  * />
  * ```
  */
 export const DeviceProcessSteps: React.FC<DeviceProcessStepsProps> = ({
   title,
+  subtitle,
   steps,
-  bgColor = "bg-beige-50"
+  bgColor = "bg-background"
 }) => {
   return (
     <section className={`py-16 ${bgColor}`}>
-      <div className="container mx-auto px-4 md:px-6 max-w-4xl">
-        <ScrollReveal side='left' delay='100ms' className="text-2xl md:text-3xl font-medium text-brown-800 mb-8 text-center">
-          {title}
-        </ScrollReveal>
+      <div className="max-w-4xl mx-auto px-4 md:px-6">
+        <div className="text-center mb-4">
+          <ScrollReveal side='left' className="text-2xl md:text-3xl font-medium text-font mb-2">
+            {title}
+          </ScrollReveal>
+          {subtitle && (
+            <ScrollReveal side='left' delay='100ms' className="text-lg text-subfont">
+              {subtitle}
+            </ScrollReveal>
+          )}
+        </div>
+        
+        <div className="flex justify-center mb-8">
+          <Divider delay="200ms" />
+        </div>
+        
         <div className="space-y-6">
-          {steps.map((step) => (
-            <ScrollReveal side='left' delay={`${step.step * 100 + 200}ms`} key={step.step} className="bg-white p-6 rounded-lg shadow-sm flex items-center gap-6">
-              <div className="w-12 h-12 md:w-16 md:h-16 flex-shrink-0 rounded-lg bg-font flex items-center justify-center text-background font-bold text-2xl md:text-3xl">
+          {steps.map((step, index) => (
+            <ScrollReveal 
+              side='left' 
+              delay={`${(step.step || index + 1) * 100 + 300}ms`} 
+              key={index}
+              className={`p-6 rounded-lg flex items-center gap-6 ${bgColor === "bg-background" ? "bg-secondary" : "bg-light"}`}
+            >
+              <div className={`w-12 h-12 md:w-16 md:h-16 flex-shrink-0 rounded-lg ${bgColor === "bg-background" ? "bg-font" : "bg-secondary"} flex items-center justify-center ${bgColor === "bg-background" ? "text-background" : "text-font"} font-bold text-2xl md:text-3xl`}>
                 {step.step}
               </div>
-              <p className="flex-grow text-base md:text-lg text-brown-700">
-                {step.title}
-              </p>
+              <div className="flex flex-col">
+                <p className={`flex-grow text-base md:text-lg ${bgColor === "bg-background" ? "text-font" : "text-background"}`}>
+                  {step.title}
+                </p>
+                {step.description && (
+                  <p className={`text-sm ${bgColor === "bg-background" ? "text-subfont" : "text-font"} mt-2`}>
+                    {step.description}
+                  </p>
+                )}
+              </div>
             </ScrollReveal>
           ))}
         </div>

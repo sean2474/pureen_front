@@ -83,18 +83,18 @@ export const Header = () => {
       title: t("header.menu.skin"),
       items: [
         {
-          name: t("header.submenu.rebelliteSi"),
-          href: "/program?type=skin&sub=rebellite-si",
+          name: t("header.submenu.revliteSi"),
+          href: "/program?type=skin&sub=revlite-si",
         },
         {
           name: t("header.submenu.gmax"),
-          href: "/program?type=skin&sub=gmax",
+          href: "/program?type=skin&sub=gmax-pro",
         },
         {
           name: t("header.submenu.picoway"),
           href: "/program?type=skin&sub=picoway",
         },
-        { name: t("header.submenu.gv"), href: "/program?type=skin&sub=gv" },
+        { name: t("header.submenu.gv"), href: "/program?type=skin&sub=gv-laser" },
         { name: t("header.submenu.ldm"), href: "/program?type=skin&sub=ldm" },
       ],
     },
@@ -136,7 +136,7 @@ export const Header = () => {
         },
         {
           name: t("header.submenu.gvg"),
-          href: "/program?type=acne&sub=gvg",
+          href: "/program?type=acne&sub=gv-genesis",
         },
         {
           name: t("header.submenu.agnes"),
@@ -162,7 +162,7 @@ export const Header = () => {
         },
         {
           name: t("header.submenu.juvelook"),
-          href: "/program?type=booster&sub=juvelook",
+          href: "/program?type=booster&sub=juve-look",
         },
       ],
     },

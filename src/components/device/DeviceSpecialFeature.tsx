@@ -2,14 +2,10 @@
 
 import Image from 'next/image';
 import ScrollReveal from '../ScrollReveal';
+import { SpecialFeatureSection } from '@/types/program';
 
-interface DeviceSpecialFeatureProps {
-  title: string;
-  subtitle?: string;
-  content: string;
-  imagePath?: string;
+type DeviceSpecialFeatureProps = Omit<SpecialFeatureSection, 'type'> & {
   imageAlt?: string;
-  imagePosition?: 'left' | 'right';
   bgColor?: string;
 }
 

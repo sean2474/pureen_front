@@ -1,17 +1,11 @@
 'use client';
 
-interface Feature {
-  title: string;
-  description?: string;
-  icon?: string;
-  imagePath?: string;
-}
+import ScrollReveal from '../ScrollReveal';
+import { Divider } from '../Divider';
+import { FeatureGridSection } from '@/types/program';
+import Image from 'next/image';
 
-interface DeviceFeatureGridProps {
-  title: string;
-  subtitle?: string;
-  features: Feature[];
-  columns?: 2 | 3 | 4;
+type DeviceFeatureGridProps = Omit<FeatureGridSection, 'type'> & {
   bgColor?: string;
 }
 
@@ -36,7 +30,7 @@ export const DeviceFeatureGrid: React.FC<DeviceFeatureGridProps> = ({
   subtitle,
   features,
   columns = 3,
-  bgColor = "bg-white"
+  bgColor = "bg-background"
 }) => {
   const getColumnClass = () => {
     switch (columns) {
@@ -49,47 +43,59 @@ export const DeviceFeatureGrid: React.FC<DeviceFeatureGridProps> = ({
 
   return (
     <section className={`py-16 ${bgColor}`}>
-      <div className="container mx-auto px-4 md:px-6 max-w-5xl">
-        <div className="text-center mb-12">
-          <h2 className="text-2xl md:text-3xl font-medium text-brown-800 mb-2">
+      <div className="max-w-5xl mx-auto px-4 md:px-6">
+        <div className="text-center mb-4">
+          <ScrollReveal side='left' className="text-2xl md:text-3xl font-medium text-font mb-2">
             {title}
-          </h2>
+          </ScrollReveal>
           {subtitle && (
-            <p className="text-lg text-brown-600">
+            <ScrollReveal side='left' delay='100ms' className="text-lg text-subfont">
               {subtitle}
-            </p>
+            </ScrollReveal>
           )}
+        </div>
+        
+        <div className="flex justify-center mb-8">
+          <Divider delay="200ms" />
         </div>
         
         <div className={`grid ${getColumnClass()} gap-6 md:gap-8`}>
           {features.map((feature, index) => (
-            <div 
+            <ScrollReveal 
               key={index} 
-              className="bg-beige-50 p-6 rounded-lg text-center flex flex-col items-center"
+              side='left'
+              delay={`${index * 100 + 300}ms`}
+              className={`p-6 rounded-lg text-center flex flex-col items-center ${bgColor === "bg-background" ? "bg-secondary text-font" : "bg-font text-background"}`}
             >
-              {feature.imagePath && (
+              {feature.image && (
                 <div className="w-16 h-16 mb-4">
                   <img 
-                    src={feature.imagePath} 
+                    src={feature.image} 
                     alt={feature.title} 
                     className="w-full h-full object-contain"
                   />
                 </div>
               )}
               {feature.icon && (
-                <div className="w-12 h-12 mb-4 text-brown-700">
-                  {feature.icon}
+                <div className="mb-4">
+                  <Image
+                    src={feature.icon}
+                    alt={feature.title}
+                    width={192}
+                    height={192}
+                    className="w-full h-full object-contain"
+                  />
                 </div>
               )}
-              <h3 className="text-lg md:text-xl font-medium text-brown-800 mb-2">
+              <h3 className="text-xl md:text-2xl font-medium mb-2">
                 {feature.title}
               </h3>
               {feature.description && (
-                <p className="text-sm md:text-base text-brown-600">
+                <p className="text-sm md:text-base">
                   {feature.description}
                 </p>
               )}
-            </div>
+            </ScrollReveal>
           ))}
         </div>
       </div>

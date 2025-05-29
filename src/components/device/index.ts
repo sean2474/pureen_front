@@ -9,3 +9,8 @@ export * from './DeviceFAQ';
 // New components
 export * from './DeviceKeyPoints';
 export * from './DeviceFeatureGrid';
+export * from './DeviceTreatmentSteps';
+export * from './DevicePrecautions';
+export * from './DeviceComparisonTable';
+export * from './DeviceBeforeAfter';
+export * from './DeviceImage';
