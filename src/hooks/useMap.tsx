@@ -18,10 +18,16 @@ const useMap = () => {
   }, []);
 
   const resetMapOptions = useCallback(() => {
-    map.morph(new naver.maps.LatLng(...INITIAL_CENTER), INITIAL_ZOOM);
+    if (map && window.naver) {
+      map.morph(new window.naver.maps.LatLng(...INITIAL_CENTER), INITIAL_ZOOM);
+    }
   }, [map]);
 
   const getMapOptions = useCallback(() => {
+    if (!map || !window.naver) {
+      return { center: INITIAL_CENTER, zoom: INITIAL_ZOOM };
+    }
+    
     const mapCenter = map.getCenter();
     const center: Coordinates = [mapCenter.lat(), mapCenter.lng()];
     const zoom = map.getZoom();

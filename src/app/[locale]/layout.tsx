@@ -3,6 +3,8 @@ import type { Metadata } from "next";
 
 import { NextIntlClientProvider } from 'next-intl';
 import { getMessages } from 'next-intl/server';
+import { Analytics } from '@vercel/analytics/react';
+import { SpeedInsights } from '@vercel/speed-insights/next';
 
 import { Header } from '@/widget/Header';
 import { SnsButtons } from '@/widget/SnsButtons';
@@ -27,6 +29,8 @@ export default async function LocaleLayout({ children, params }: { children: Rea
           {children}
           <SnsButtons />
           <Footer />
+          <Analytics />
+          <SpeedInsights />
         </NextIntlClientProvider>
       </body>
       </FirebaseProvider>
