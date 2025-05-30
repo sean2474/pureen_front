@@ -31,15 +31,6 @@ export const DeviceFeatureGrid: React.FC<DeviceFeatureGridProps> = ({
   columns = 3,
   bgColor = "bg-background"
 }) => {
-  const getColumnClass = () => {
-    switch (columns) {
-      case 2: return "grid-cols-2";
-      case 3: return "grid-cols-2 md:grid-cols-3";
-      case 4: return "grid-cols-3 md:grid-cols-4";
-      default: return "grid-cols-2 md:grid-cols-3";
-    }
-  };
-
   const getWidthClass = () => {
     switch (columns) {
       case 2: return "w-[40%]";
