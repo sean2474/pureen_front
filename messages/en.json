@@ -73,10 +73,9 @@
   },
   "mapPage": {
     "title": "Directions",
-    "desc1": "Pure Skin Dermatology is located on the 4th floor of Banpo Xi Plaza (Starbucks on the 1st floor), right in front of Exit 3 of Banpo Station (Line 7).",
-    "desc2": "There are multiple elevators in the building, so you can easily use the nearest one for a more convenient visit.",
+    "desc": "Pure Skin Dermatology is located on the 4th floor of Banpo Xi Plaza (Starbucks on the 1st floor), right in front of Exit 3 of Banpo Station (Line 7).",
     "parkingTitle": "Parking Information",
-    "parkingDesc": "Just before Banpo Xi Plaza, on the right side, is the entrance to Banpo Xi Apartment (GATE2).\nPlease enter through the underground parking entrance immediately to the left of GATE2.\nThe parking lot is located opposite the bus-only parking entrance of the Express Bus Terminal.\nAfter passing the airport bus stop, turn right to enter the underground parking.\nIf you pass the plaza, you will need to make a U-turn to come back.\n"
+    "parkingDesc": "Just before Banpo Xi Plaza, on the right side, is the entrance to Banpo Xi Apartment (GATE2).Please enter through the underground parking entrance immediately to the left of GATE2.The parking lot is located opposite the bus-only parking entrance of the Express Bus Terminal.After passing the airport bus stop, turn right to enter the underground parking.If you pass the plaza, you will need to make a U-turn to come back."
   },
   "header": {
     "menu": {

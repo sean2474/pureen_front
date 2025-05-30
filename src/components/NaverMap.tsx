@@ -35,9 +35,7 @@ export function NaverMap({
     // <script> 태그를 동적으로 생성
     const script = document.createElement("script");
     script.id = "naver-map-script";
-    // Make sure to use the client ID only if it's defined
-    const clientId = process.env.NEXT_PUBLIC_NAVER_CLIENT_ID || '';
-    script.src = `https://oapi.map.naver.com/openapi/v3/maps.js?ncpKeyId=${clientId}`;
+    script.src = `https://oapi.map.naver.com/openapi/v3/maps.js?ncpKeyId=${process.env.NEXT_PUBLIC_NAVER_CLIENT_ID}`;
     script.onload = () => {
       setScriptLoaded(true); // 스크립트 로딩 완료
     };
@@ -99,15 +97,7 @@ export function NaverMap({
   // -----------------------
   useEffect(() => {
     return () => {
-      try {
-        // Check if the map and window.naver still exist before destroying
-        if (mapRef.current && window.naver) {
-          mapRef.current.destroy();
-          mapRef.current = null;
-        }
-      } catch (error) {
-        console.error("Error destroying map:", error);
-      }
+      mapRef.current?.destroy();
     };
   }, []);
 

@@ -1,24 +1,10 @@
 import { NaverMap } from "@/components/NaverMap";
-import { getTranslations } from "next-intl/server";
-import { notFound } from "next/navigation";
+import { Language } from "@/i18n/languages";
+import { getTranslations, getLocale } from "next-intl/server";
 
-export default async function HomePage({
-  params
-}: {
-  params: Promise<{ locale: string }>;
-}) {
-  // locale 불러오기
-  const { locale } = await params;
-
-  let messages;
-  try {
-    messages = (await import(`/messages/${locale}.json`)).default;
-  } catch {
-    notFound();
-  }
-
-  // t() 생성
-  const t = await getTranslations({ locale, messages });
+export default async function HomePage() {
+  const t = await getTranslations();
+  const locale = await getLocale() as Language;
 
   return (
     <div className="pt-16 lg:pt-0 flex w-dvw flex-col lg:flex-row">
@@ -32,19 +18,15 @@ export default async function HomePage({
           <div className="text-3xl leading-tight">
             {t("mapPage.title")}
           </div>
-          <div className="text-lg mt-2 text-pretty">
-            {t("mapPage.desc1")}
-          </div>
           <div className="text-lg text-pretty">
-            {t("mapPage.desc2")}
+            {t("mapPage.desc")}
           </div>
 
           {/* 주차장 안내 */}
-          <div className="text-3xl leading-tight mt-8">
+          <div className="text-3xl leading-tight mt-4">
             {t("mapPage.parkingTitle")}
           </div>
-          <div className="text-lg text-balanced">
-            {/* 주차장 안내 문구(여러 줄) 처리 */}
+          <div className={`text-lg text-balanced ${locale === "jp" && "break-all"}`}>
             {t("mapPage.parkingDesc")
               .split("\n")
               .map((line, idx) => (
