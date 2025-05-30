@@ -1,5 +1,5 @@
 "use server";
 
-export const getUserRole = async (email: string) => {
+export const getUserRole = async () => {
   return "user";
 }

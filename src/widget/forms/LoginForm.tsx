@@ -7,11 +7,11 @@ import { useActionState } from 'react';
 
 export function LoginForm() {
   const t = useTranslations("login.form")
-  const [state, formAction] = useActionState(async (_: { error?: string } | null | undefined, formData: FormData) => {
+  const [state, formAction] = useActionState(async () => { // _: { error?: string } | null | undefined, _formData: FormData) => {
     // const email = formData.get('email') as string;
     // const password = formData.get('password') as string;
   
-    let result;
+    // let result;
     // try {
     //   result = await signIn('credentials', {
     //     email,
