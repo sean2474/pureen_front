@@ -41,7 +41,7 @@ export const DevicePrecautions: React.FC<DevicePrecautionsProps> = ({
           <Divider delay="200ms" />
         </div>
         
-        <div className={`rounded-lg p-6 md:p-8 ${bgColor === "bg-background" ? "bg-secondary" : "bg-light"}`}>
+        <div className={`rounded-lg p-6 md:p-8 ${bgColor === "bg-background" ? "bg-secondary" : "bg-background"}`}>
           <div className="space-y-4">
             {precautions.map((precaution, index) => (
               <ScrollReveal 
@@ -50,10 +50,10 @@ export const DevicePrecautions: React.FC<DevicePrecautionsProps> = ({
                 delay={`${index * 100 + 300}ms`}
                 className="flex gap-3 items-start"
               >
-                <div className={`w-8 h-8 flex-shrink-0 rounded-full ${bgColor === "bg-background" ? "bg-font text-background" : "bg-secondary text-font"} flex items-center justify-center font-medium text-lg`}>
+                <div className={`w-8 h-8 flex-shrink-0 rounded-full bg-font text-background flex items-center justify-center font-medium text-lg`}>
                   {index + 1}
                 </div>
-                <p className={`pt-1 ${bgColor === "bg-background" ? "text-font" : "text-background"}`}>{precaution.content}</p>
+                <p className={`pt-1 ${bgColor === "bg-background" ? "text-font" : "text-font"}`}>{precaution.content}</p>
               </ScrollReveal>
             ))}
           </div>

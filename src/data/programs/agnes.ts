@@ -59,6 +59,7 @@ export const agnesData: Program = {
         }
       ]
     },
+    // TODO: 이미지 추가하고 수정
     {
       type: "processSteps",
       title: "아그네스의 원리",

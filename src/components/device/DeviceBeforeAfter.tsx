@@ -1,24 +1,9 @@
-'use client';
-
 import Image from 'next/image';
 import ScrollReveal from '../ScrollReveal';
 import { Divider } from '../Divider';
+import { BeforeAfterSection } from '@/types/program';
 
-interface ComparisonPair {
-  before: {
-    image: string;
-    description?: string;
-  };
-  after: {
-    image: string;
-    description?: string;
-  };
-}
-
-interface DeviceBeforeAfterProps {
-  title: string;
-  subtitle?: string;
-  comparisons: ComparisonPair[];
+type DeviceBeforeAfterProps = Omit<BeforeAfterSection, 'type'> & {
   bgColor?: string;
 }
 
@@ -48,12 +33,12 @@ interface DeviceBeforeAfterProps {
 export const DeviceBeforeAfter: React.FC<DeviceBeforeAfterProps> = ({
   title,
   subtitle,
-  comparisons,
+  items,
   bgColor = "bg-background"
 }) => {
   return (
     <section className={`py-16 ${bgColor}`}>
-      <div className="max-w-5xl mx-auto px-4 md:px-6">
+      <div className="max-w-3xl mx-auto px-4 md:px-6">
         <div className="text-center mb-4">
           <ScrollReveal side='left' className="text-2xl md:text-3xl font-medium text-font mb-2">
             {title}
@@ -70,51 +55,33 @@ export const DeviceBeforeAfter: React.FC<DeviceBeforeAfterProps> = ({
         </div>
         
         <div className="space-y-12">
-          {comparisons.map((comparison, index) => (
+          {items.map((item, index) => (
             <div key={index} className="grid grid-cols-1 md:grid-cols-2 gap-8">
               {/* Before */}
               <ScrollReveal side='left' delay={`${index * 100 + 300}ms`}>
                 <div className="flex flex-col space-y-4">
-                  <div className="relative aspect-[4/3] w-full overflow-hidden rounded-lg shadow-md">
+                  <div className="relative aspect-square w-full overflow-hidden rounded-lg">
                     <Image
-                      src={comparison.before.image}
+                      src={item.before}
                       alt="Before treatment"
                       fill
-                      sizes="(max-width: 768px) 100vw, 50vw"
                       className="object-cover"
                     />
-                    <div className="absolute top-4 left-4 bg-font/80 text-background py-1 px-3 rounded-md text-sm font-medium">
-                      BEFORE
-                    </div>
                   </div>
-                  {comparison.before.description && (
-                    <p className="text-subfont text-center px-4">
-                      {comparison.before.description}
-                    </p>
-                  )}
                 </div>
               </ScrollReveal>
 
               {/* After */}
               <ScrollReveal side='right' delay={`${index * 100 + 400}ms`}>
                 <div className="flex flex-col space-y-4">
-                  <div className="relative aspect-[4/3] w-full overflow-hidden rounded-lg shadow-md">
+                  <div className="relative aspect-square w-full overflow-hidden rounded-lg">
                     <Image
-                      src={comparison.after.image}
+                      src={item.after}
                       alt="After treatment"
                       fill
-                      sizes="(max-width: 768px) 100vw, 50vw"
                       className="object-cover"
                     />
-                    <div className="absolute top-4 left-4 bg-secondary/80 text-background py-1 px-3 rounded-md text-sm font-medium">
-                      AFTER
-                    </div>
                   </div>
-                  {comparison.after.description && (
-                    <p className="text-subfont text-center px-4">
-                      {comparison.after.description}
-                    </p>
-                  )}
                 </div>
               </ScrollReveal>
             </div>

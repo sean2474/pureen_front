@@ -43,6 +43,7 @@ export type FeatureGridSection = {
   type: 'featureGrid';
   title: string;
   subtitle?: string;
+  content?: string;
   features: { title: string; description?: string; icon?: string; image?: string }[];
   columns?: number;
 };
@@ -55,8 +56,6 @@ export type ProcessStepsSection = {
     step?: number; 
     title: string; 
     description: string; 
-    image?: string;
-    imagePath?: string;
   }[];
 };
 
@@ -64,8 +63,9 @@ export type TreatmentStepsSection = {
   type: 'treatmentSteps';
   title: string;
   steps: { 
-    step: number; 
+    step?: number; 
     title: string; 
+    subtitle?: string;
     description: string; 
     image?: string;
     imagePath?: string;
@@ -85,14 +85,6 @@ export type SpecialFeatureSection = {
   content: string;
   imagePath?: string;
   imagePosition?: 'left' | 'right';
-};
-
-export type CertificationSection = {
-  type: 'certification';
-  title: string;
-  subtitle?: string;
-  content: string;
-  steps?: { step: number; title: string }[];
 };
 
 export type ComparisonTableSection = {
@@ -140,7 +132,6 @@ export type ProgramSection =
   | TreatmentStepsSection
   | TargetConditionsSection
   | SpecialFeatureSection
-  | CertificationSection
   | ComparisonTableSection
   | BeforeAfterSection
   | PrecautionsSection

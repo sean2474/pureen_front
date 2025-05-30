@@ -80,7 +80,7 @@ export const Header = () => {
       ],
     },
     {
-      title: t("header.menu.skin"),
+      title: t("header.menu.pigment"),
       items: [
         {
           name: t("header.submenu.revliteSi"),
@@ -92,7 +92,7 @@ export const Header = () => {
         },
         {
           name: t("header.submenu.picoway"),
-          href: "/program?type=skin&sub=picoway",
+          href: "/program?type=skin&sub=pico-way",
         },
         { name: t("header.submenu.gv"), href: "/program?type=skin&sub=gv-laser" },
         { name: t("header.submenu.ldm"), href: "/program?type=skin&sub=ldm" },
@@ -114,16 +114,8 @@ export const Header = () => {
           href: "/program?type=elastic&sub=eye-ulthera",
         },
         {
-          name: t("header.submenu.inmode"),
-          href: "/program?type=elastic&sub=inmode",
-        },
-        {
           name: t("header.submenu.potenza"),
           href: "/program?type=elastic&sub=potenza",
-        },
-        {
-          name: t("header.submenu.shurink"),
-          href: "/program?type=elastic&sub=shurink",
         },
       ],
     },
@@ -133,10 +125,6 @@ export const Header = () => {
         {
           name: t("header.submenu.clearToning"),
           href: "/program?type=acne&sub=clear-toning",
-        },
-        {
-          name: t("header.submenu.gvg"),
-          href: "/program?type=acne&sub=gv-genesis",
         },
         {
           name: t("header.submenu.agnes"),
@@ -150,15 +138,11 @@ export const Header = () => {
       items: [
         {
           name: t("header.submenu.skinBotox"),
-          href: "/program?type=booster&sub=skin-botox",
+          href: "/program?type=booster&sub=skinbotox",
         },
         {
           name: t("header.submenu.rejuran"),
           href: "/program?type=booster&sub=rejuran",
-        },
-        {
-          name: t("header.submenu.eyeRejuran"),
-          href: "/program?type=booster&sub=eye-rejuran",
         },
         {
           name: t("header.submenu.juvelook"),

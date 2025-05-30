@@ -81,7 +81,7 @@
   "header": {
     "menu": {
       "hospitalIntroduction": "About",
-      "skin": "Skin",
+      "pigment": "Pigment",
       "elastic": "Elastic",
       "acne": "Acne",
       "booster": "Booster",
@@ -109,13 +109,11 @@
       "shurink": "Shurink",
 
       "clearToning": "Clear Toning",
-      "gvg": "Gv_Genesis",
       "agnes": "Agnes",
       "drt": "Drt",
 
       "skinBotox": "Skin Botox",
       "rejuran": "Rejuran Healer",
-      "eyeRejuran": "Eye Rejuran",
       "juvelook": "Juvelook"
     },
     "login": "Login",

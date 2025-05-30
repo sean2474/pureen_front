@@ -72,7 +72,7 @@
   "header": {
     "menu": {
       "hospitalIntroduction": "病院紹介",
-      "skin": "スキン",
+      "pigment": "色素",
       "elastic": "弾力",
       "acne": "ニキビ",
       "booster": "ブースター",
@@ -97,12 +97,10 @@
       "potenza": "Potenza",
       "shurink": "Shurink",
       "clearToning": "クリアトーニング",
-      "gvg": "Gv_Genesis",
       "agnes": "Agnes",
       "drt": "Drt",
       "skinBotox": "スキンボトックス",
       "rejuran": "リジュランヒーラー",
-      "eyeRejuran": "アイリジュラン",
       "juvelook": "ジュヴェルック"
     },
     "login": "ログイン",

@@ -64,7 +64,7 @@ export default async function Page({
               key={`${section.type}-${index}`}
               title={keyPointsSection.title}
               points={keyPointsSection.points}
-              bulletStyle={(keyPointsSection.bulletStyle as "bullet" | "number" | "check" | "none") || "bullet"}
+              bulletStyle={(keyPointsSection.bulletStyle as "bullet" | "number" | "check" | "none" | undefined)}
               bgColor={bgColor}
             />
           );
@@ -93,9 +93,10 @@ export default async function Page({
         case 'treatmentSteps': {
           const treatmentStepsSection = section as any;
           // 트리트먼트 스텝 데이터 변환 - step 속성 추가
-          const treatmentSteps = treatmentStepsSection.steps.map((step: any, idx: number) => ({
-            step: step.step || idx + 1,
+          const treatmentSteps = treatmentStepsSection.steps.map((step: any) => ({
+            step: step.step,
             title: step.title,
+            subtitle: step.subtitle,
             description: step.description,
             imagePath: step.image || step.imagePath || ""
           }));
@@ -164,6 +165,7 @@ export default async function Page({
             <DeviceFeatureGrid
               key={`${section.type}-${index}`}
               title={effectsSection.title}
+              content={effectsSection.content}
               subtitle={effectsSection.subtitle}
               features={effectsSection.effects.map((effect: any) => ({
                 title: effect.title,
@@ -184,21 +186,21 @@ export default async function Page({
               key={`${section.type}-${index}`}
               title={featureGridSection.title}
               subtitle={featureGridSection.subtitle}
+              content={featureGridSection.content}
               features={featureGridSection.features}
               columns={featureGridSection.columns || 3}
               bgColor={bgColor}
             />
           );
         }
-          
-        case 'certification': {
-          const certificationSection = section as any;
+
+        case 'recommendations': {
+          const recommendationsSection = section as any;
           return (
-            <DeviceSpecialFeature
+            <DevicePrecautions
               key={`${section.type}-${index}`}
-              title={certificationSection.title}
-              subtitle={certificationSection.subtitle}
-              content={certificationSection.content}
+              title={recommendationsSection.title}
+              precautions={recommendationsSection.recommendations}
               bgColor={bgColor}
             />
           );
@@ -222,7 +224,7 @@ export default async function Page({
               key={`${section.type}-${index}`}
               title={beforeAfterSection.title}
               subtitle={beforeAfterSection.subtitle}
-              comparisons={beforeAfterSection.comparisons || beforeAfterSection.items}
+              items={beforeAfterSection.items}
               bgColor={bgColor}
             />
           );
@@ -259,7 +261,7 @@ export default async function Page({
   };
 
   return (
-    <div className="mt-20">
+    <div className="mt-20 break-keep text-balance">
       <DeviceHero
         title={programInfo.title}
         subTitle={programInfo.subtitle}

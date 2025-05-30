@@ -2,19 +2,35 @@ import { Program } from "@/types/program";
 
 export const potenzaData: Program = {
   id: "potenza",
-  title: "포텐자",
+  title: "포텐자 POTENZA",
   subtitle: "13종류의 다양한 팁, 고주파 RF 에너지, 통증최소화",
-  heroImage: "https://lh7-rt.googleusercontent.com/docsz/AD_4nXfhQ2ZdtN1T8s6zo-TwHfUpFTW_-V9stzbLWJmupWm6jY3iRuwUxvYxKopz35SFt7PZG_RCNogxLTzmnya-ng_b0oZOUimp6OB1O--2kZ_hMpwa9oBoBNdOMKxuYXLf0CUWT_uk?key=CQz3hROyl6yXJM-AEPEu-NdB",
+  heroImage: "/images/programs/potenza/hero.png",
   description: [
     "피부의 진피층에 마이크로 니들을 삽입해 피부 표피의 손상을 완화시키면서 진피층에 순간적인 고주파를 발생시켜 치료를 진행합니다.",
     "뿐만 아니라, 열 에너지를 받은 곳에 피부 세포의 응고 작용이 일어나 새로운 콜라겐 생성을 도와 피부 탄력에도 도움을 주는 레이저입니다."
   ],
+  // TODO: icon 추가하기
   sections: [
     {
-      type: "about",
+      type: "effects",
       title: "포텐자 레이저의 작용원리",
-      content: "포텐자 레이저는 피부의 진피층에 마이크로 니들을 삽입해 피부 표피의 손상을 완화시키면서 진피층에 순간적인 고주파를 발생시켜 치료를 진행합니다. 열 에너지를 받은 곳에 피부 세포의 응고 작용이 일어나 새로운 콜라겐 생성을 도와 피부 탄력에 도움을 줍니다. 작용원리는 다음과 같습니다: 1. 피부와 접촉 2. 고주파에너지 발생 3. 응고존 형성",
-      image: "/images/programs/아그네스/1.png"
+      effects: [
+        {
+          title: "STEP. 1",
+          description: "피부와 접촉",
+          icon: ""
+        },
+        {
+          title: "STEP. 2",
+          description: "고주파에너지 발생",
+          icon: ""
+        },
+        {
+          title: "STEP. 3",
+          description: "응고존 형성",
+          icon: ""
+        }
+      ]
     },
     {
       type: "recommendations",
@@ -26,16 +42,19 @@ export const potenzaData: Program = {
         { number: 4, content: "여드름, 흉터, 모공을 개선하고 싶으신 분" }
       ]
     },
+
     {
-      type: "keyPoints",
+      type: "featureGrid",
       title: "포텐자 레이저 효과",
-      points: [
-        { content: "간단한 크림마취로 통증 최소화" },
-        { content: "13종류의 일회용팁으로 안전한 개인맞춤 시술가능" },
-        { content: "타 시술과 병행 시 시너지 효과로 피부토탈 케어가능" },
-        { content: "시술 후 빠른 일상 복귀 가능" }
-      ]
+      features: [
+        { title: "", description: "간단한 크림마취로 통증 최소화", image: "/images/programs/potenza/3.png" },
+        { title: "", description: "13종류의 일회용팁으로 안전한 개인맞춤 시술가능", image: "https://lh7-rt.googleusercontent.com/docsz/AD_4nXcb2T4lWXDyblvRFANo0Gol1GflBPBhTo5C5W9ddZ9ZM6o55kgwgidfO-Ze4BZtKlIwaxGkcpc4bdXCZTifDMjWn2c3rZ4xLrV18r-m4BfyL1y9PNJmE_Nmf0AoC9b2KKS8KDMhHA?key=CQz3hROyl6yXJM-AEPEu-NdB" },
+        { title: "", description: "타 시술과 병행 시 시너지 효과로 피부토탈 케어가능", image: "/images/programs/potenza/4.png" },
+        { title: "", description: "시술 후 빠른 일상 복귀 가능", image: "/images/programs/potenza/5.png" }
+      ],
+      columns: 2
     },
+    // TODO: 수정하기
     {
       type: "featureGrid",
       title: "포텐자 레이저 시술 부위",
@@ -49,10 +68,11 @@ export const potenzaData: Program = {
     },
     {
       type: "specialFeature",
-      title: "일회용 TIP을 사용해 더욱 안전하게",
-      subtitle: "총 13가지의 TIP으로 고민별 맞춤 치료가능",
-      content: "포텐자는 다양한 일회용 팁을 사용하여 각각의 피부 고민에 맞는 맞춤 치료가 가능합니다. PI-08, A1-12, A1-15, C-9, C21-1, C21-2, C-21, I-16, 1-25, I-49, N-16, N-25, N-49 등 총 13가지의 팁을 활용하여 각 환자의 피부 상태와 원하는 효과에 따라 최적화된 치료를 제공합니다.",
-      imagePath: "/images/programs/potenza/tips.jpg"
+      subtitle: "일회용 TIP을 사용해 더욱 안전하게",
+      title: "총 13가지의 TIP으로 고민별 맞춤 치료가능",
+      content: "",
+      imagePath: "/images/programs/potenza/6.png",
+      imagePosition: "left"
     },
     {
       type: "faq",

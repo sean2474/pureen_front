@@ -3,8 +3,8 @@ import { Program } from '../../types/program';
 export const skinBotoxData: Program = {
   id: "skinbotox",
   title: "스킨 보톡스",
-  subtitle: "주름지고 처진 피부를 리프팅 한 듯 탄력있게 만들어주는",
-  heroImage: "/images/programs/skinbotox/hero.jpg",
+  subtitle: "주름지고 처진 피부를 \n리프팅 한 듯 탄력있게 만들어주는",
+  heroImage: "/images/programs/skinbotox/hero.png",
   description: [
     "스킨보톡스는 기존의 근육을 이완시켜 주름을 펴는데 쓰이는",
     "'보툴리눔톡신' 이라는 보톡스와는 달리 피부층에 가까운",
@@ -19,33 +19,22 @@ export const skinBotoxData: Program = {
       title: "스킨보톡스란?",
       subtitle: "Skin Botox",
       content: "스킨보톡스에 쓰이는 더마톡신(Derma toxin)은 피부를 뜻하는 'Derma'와 기존 보톡스에 쓰이는 'Botulinum toxin'의 합성어로 근육에 적용하는 보톡스 시술과 달리 진피층에 주입하여 얼굴 전체적인 미세주름과 피부탄력, 모공수축에 도움이 되는 시술입니다.",
-      image: "/images/programs/skinbotox/about.jpg"
     },
     {
-      type: "keyPoints",
-      title: "스킨 보톡스의 장점",
-      points: [
-        { content: "얼굴 전체의 피부 진피층에 광범위하게 주입" },
-        { content: "피부탄력, 잔주름 개선, 리프팅 효과" },
-        { content: "얼굴 전체 탄력 증대" },
-        { content: "매끈한 피부결 개선" }
-      ],
-      bulletStyle: "bullet"
-    },
-    {
-      type: "featureGrid",
-      title: "스킨보톡스 효과",
-      features: [
+      type: "treatmentSteps",
+      title: "스킨 보톡스의 차이점",
+      steps: [
         {
           title: "Skin Botox",
-          description: "스킨보톡스에 쓰이는 더마톡신(Derma toxin)은 피부를 뜻하는 'Derma'와 기존 보톡스에 쓰이는 'Botulinum toxin'의 합성어로 근육에 적용하는 보톡스 시술과 달리 진피층에 주입하여 얼굴 전체적인 미세주름과 피부탄력, 모공수축에 도움이 되는 시술입니다."
+          description: "- 얼굴 전체의 피부 진피층에 광범위하게 주입\n- 피부탄력 , 잔주름 개선 , 리프팅 효과\n- 얼굴 전체 탄력 증대\n- 매끈한 피부결 개선",
+          image: "/images/programs/skinbotox/1.png"
+        },
+        {
+          title: "Skin Botox",
+          description: "스킨보톡스는 근육층의 국소부위에 소량으로주입하여 근육을 퇴축시키는 기존 보톡스의 시술 방법과는 달리 메조 테라피 형식으로 피부층의 여러부위에 나눠서 소량씩 주입합니다.",
+          image: "/images/programs/skinbotox/2.jpg"
         }
       ]
-    },
-    {
-      type: "specialFeature",
-      title: "스킨 보톡스의 차이점",
-      content: "스킨보톡스는 근육층의 국소부위에 소량으로 주입하여 근육을 퇴축시키는 기존 보톡스의 시술 방법과는 달리 메조 테라피 형식으로 피부층의 여러부위에 나눠서 소량씩 주입합니다."
     },
     {
       type: "recommendations",
@@ -58,12 +47,13 @@ export const skinBotoxData: Program = {
         { number: 5, content: "칙칙하고 거뭇한 피부톤과 다크써클이 고민이신 분" }
       ]
     },
+    // TODO: 이미지 추가
     {
       type: "featureGrid",
       title: "탄력있는 피부 솔루션",
       subtitle: "Skin Botox",
       features: [
-        { title: "이마/미간", description: "주름개선" },
+        { title: "이마/미간", description: "주름개선"},
         { title: "눈가/입가", description: "주름개선" },
         { title: "사각턱", description: "근육퇴축" },
         { title: "승모근", description: "목주름 개선" }

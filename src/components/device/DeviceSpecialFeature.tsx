@@ -34,7 +34,7 @@ export const DeviceSpecialFeature: React.FC<DeviceSpecialFeatureProps> = ({
 }) => {
   const imageComponent = imagePath ? (
     <div className="md:w-1/2">
-      <ScrollReveal side={imagePosition} className="relative w-full h-64 md:h-80">
+      <ScrollReveal side={imagePosition} className="relative w-full h-96 md:h-[500px]">
         <Image 
           src={imagePath} 
           alt={imageAlt || `${title} image`}
@@ -55,8 +55,10 @@ export const DeviceSpecialFeature: React.FC<DeviceSpecialFeatureProps> = ({
       <ScrollReveal side={imagePosition === 'left' ? 'right' : 'left'} delay='100ms' className="text-2xl md:text-3xl font-medium text-font mb-6">
         {title}
       </ScrollReveal>
-      <ScrollReveal side={imagePosition === 'left' ? 'right' : 'left'} delay='200ms' className={`text-base md:text-lg leading-relaxed ${imagePosition === 'right' ? 'text-end' : 'text-start'}`}>
-        {content}
+      <ScrollReveal side={imagePosition === 'left' ? 'right' : 'left'} delay='200ms' className={`text-base md:text-lg flex flex-col gap-2 leading-relaxed ${imagePosition === 'right' ? 'text-end' : 'text-start'}`}>
+        {content.split("\n").map((line, index) => (
+          <span key={index}>{line}</span>
+        ))}
       </ScrollReveal>
     </div>
   );

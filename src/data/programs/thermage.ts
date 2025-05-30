@@ -3,8 +3,8 @@ import { Program } from '../../types/program';
 export const thermageData: Program = {
   id: "thermage",
   title: "써마지 FLX",
-  subtitle: "더 발전된 리프팅,\n미국 FDA승인",
-  heroImage: "/images/programs/thermage/hero.jpg",
+  subtitle: "더 발전된 리프팅, 미국 FDA승인",
+  heroImage: "/images/programs/thermage/hero.png",
   description: [
     "- 특허받은 고주파",
     "- 시술 부위에 최적화된 전용팁",
@@ -21,36 +21,30 @@ export const thermageData: Program = {
     },
     {
       type: "about",
-      title: "써마지 FLX 효과 및 개선 효과",
+      title: "써마지 FLX 효과",
       content: "써마지 FLX는 외과적 수술이나 주사 없이 표피를 냉각 시키고 진피 조직에 열을 가해 콜라겐 재생을 촉진시켜 눈가 및 안면상의 주름을 개선 시켜주는 고주파 치료입니다. \n시술 직후에도 즉각적인 변화를 확인할 수 있고 이후에도 피부 진피까지 전달된 열이 지속적으로 콜라겐이 생성해 평균 2-3년간 피부 탄력이 차오르는 느낌을 받을 수 있습니다. (개인차가 있을 수 있음) \n시술 직후엔 약간의 부기가 생길 수 있지만 몇 시간 안에 회복돼 당일 세안/화장을 할 수 있습니다.시술 후 1-2개월에 걸쳐 피부가 지속적으로 좋아지며, 평균 3-4개월 지났을 때 효과가 정점에 이릅니다.",
-      image: "/images/programs/thermage/3.png"
+      image: "/images/programs/thermage/3.png" // TODO: 다국화 지원할때 이미지 바뀌어야됨
     },
     {
       type: "image",
-      imagePath: "/images/programs/thermage/2.jpg"
+      imagePath: "/images/programs/thermage/2.jpg" // TODO: 다국화 지원할때 이미지 바뀌어야됨
     },
     {
-      type: "keyPoints",
+      type: "processSteps",
       title: "써마지 FLX 장점",
       subtitle: "비침습적 시술로 최소화된 통증+ 최대 2년동안 지속되는 콜라겐 재생성 효과",
-      points: [
-        { content: "써마지 FLX 시술은 기존 모델에 비해 통증이 줄어 마취 없이 시술 가능합니다." },
-        { content: "피부층이 얇고 혈관 분포가 적어 리프팅 시술이 어려웠던 눈가, 팔자, 손등의 주름에도 효과를 보여, 더욱 다양한 주름 관리가 가능합니다." },
-        { content: "얼굴 주름을 비롯해 바디 주름까지 써마지 FLX로 관리하는 것을 추천합니다." },
-        { content: "시술 직후에도 바로 세안, 샤워가 가능하여 일상생활에 바로 복귀가 가능합니다." }
+      steps: [
+        { step: 1, description: "", title: "써마지 FLX 시술은 기존 모델에 비해 통증이 줄어 마취 없이 시술 가능합니다." },
+        { step: 2, description: "", title: "피부층이 얇고 혈관 분포가 적어 리프팅 시술이 어려웠던 눈가, 팔자, 손등의 주름에도 효과를 보여, 더욱 다양한 주름 관리가 가능합니다." },
+        { step: 3, description: "", title: "얼굴 주름을 비롯해 바디 주름까지 써마지 FLX로 관리하는 것을 추천합니다." },
+        { step: 4, description: "", title: "시술 직후에도 바로 세안, 샤워가 가능하여 일상생활에 바로 복귀가 가능합니다." }
       ],
-      bulletStyle: "number"
     },
     {
-      type: "certification",
+      type: "about",
       title: "써마지 FLX 정품팁 인증",
       subtitle: "1인당 1개의 정품팁 사용을 원칙으로 합니다.",
       content: "써마지 FLX 시술에 사용되는 시술용팁은 소모품으로써 1인당 1개의 식품의약품안전처의 허가를 받은 정품팁을 사용합니다. 시술 시 정품 인증번호를 6자리를 통해 정품인증을 확인하세요.",
-      steps: [
-        { step: 1, title: "정품 인증 보호라벨의 인증번호 6자리 확인" },
-        { step: 2, title: "써마지 공식 홈페이지 정품인증번호 등록" },
-        { step: 3, title: "정품 인증서 수령" }
-      ]
     },
     {
       type: "precautions",

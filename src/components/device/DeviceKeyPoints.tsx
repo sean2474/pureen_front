@@ -28,7 +28,7 @@ export const DeviceKeyPoints: React.FC<DeviceKeyPointsProps> = ({
   title,
   subtitle,
   points,
-  bulletStyle = 'bullet',
+  bulletStyle,
   bgColor = "bg-background"
 }) => {
   const getBulletStyle = (index: number) => {
@@ -69,13 +69,13 @@ export const DeviceKeyPoints: React.FC<DeviceKeyPointsProps> = ({
         </div>
         <div className="space-y-4">
           {points.map((point, index) => (
-            <ScrollReveal side='left' delay={`${index * 100 + 200}ms`} key={index} className={`flex gap-4 items-start font-semibold rounded-lg p-4 text-background ${bgColor === "bg-background" ? "bg-secondary text-font" : "bg-light text-background"}`}>
-              {getBulletStyle(index)}
+            <ScrollReveal side='left' delay={`${index * 100 + 200}ms`} key={index} className={`flex gap-4 items-center font-semibold rounded-lg p-4 text-background ${bgColor === "bg-background" ? "bg-secondary text-font" : "bg-light text-background"}`}>
+              {(bulletStyle !== 'none' && bulletStyle !== undefined) && getBulletStyle(index)}
               <div>
                 {point.title && (
                   <h3 className="text-xl mb-1 font-bold">{point.title}</h3>
                 )}
-                <p className="text-base mt-[1px]">
+                <p className="text-base">
                   {point.content}
                 </p>
               </div>

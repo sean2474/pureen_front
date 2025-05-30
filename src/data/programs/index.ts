@@ -2,7 +2,6 @@ import { rejuranData } from './rejuran';
 import { skinBotoxData } from './skinbotox';
 import { thermageData } from './thermage';
 import { agnesData } from './agnes';
-import { eyeRejuranData } from './eye-rejuran';
 import { eyeUltheraData } from './eye-ulthera';
 import { ultheraData } from './ulthera';
 import { juveLookData } from './juve-look';
@@ -12,7 +11,6 @@ import { clearToningData } from './clear-toning';
 import { potenzaData } from './potenza';
 import { picoWayData } from './pico-way';
 import { drtData } from './drt';
-import { gvGenesisData } from './gv-genesis';
 import { ldmData } from './ldm';
 import { revliteSiData } from './revlite-si';
 import { Program, ProgramSection } from '../../types/program';
@@ -23,7 +21,6 @@ const programMap: Record<string, Program> = {
   skinbotox: skinBotoxData as Program,
   thermage: thermageData as Program,
   agnes: agnesData as Program,
-  'eye-rejuran': eyeRejuranData as Program,
   'eye-ulthera': eyeUltheraData as Program,
   ulthera: ultheraData as Program,
   'juve-look': juveLookData as Program,
@@ -33,7 +30,6 @@ const programMap: Record<string, Program> = {
   'potenza': potenzaData as Program,
   'pico-way': picoWayData as Program,
   'drt': drtData as Program,
-  'gv-genesis': gvGenesisData as Program,
   'ldm': ldmData as Program,
   'revlite-si': revliteSiData as Program,
 };

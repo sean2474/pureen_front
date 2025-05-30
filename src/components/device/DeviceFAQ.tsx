@@ -61,10 +61,10 @@ export const DeviceFAQ: React.FC<DeviceFAQProps> = ({
               className={`overflow-hidden`}
             >
               <button
-                className={`transition-all duration-300 rounded-t-lg w-full text-left p-5 flex justify-between items-center focus:outline-none border-b border-subfont ${openIndex === index ? (bgColor === "bg-background" ? "bg-secondary" : "bg-font") : (bgColor === "bg-background" ? "bg-background" : "bg-secondary")}`}
+                className={`transition-all duration-300 rounded-t-lg w-full text-left p-5 flex justify-between items-center focus:outline-none border-b border-subfont ${openIndex === index ? (bgColor === "bg-background" ? "bg-secondary" : "bg-background") : (bgColor === "bg-background" ? "bg-background" : "bg-secondary")}`}
                 onClick={() => toggleFAQ(index)}
               >
-                <span className={`text-lg font-medium ${openIndex === index ? "text-background" : "text-font"}`}>{faq.question}</span>
+                <span className={`text-lg font-medium text-font`}>{faq.question}</span>
                 <span className="text-subfont">
                   {openIndex === index ? (
                     <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -77,8 +77,10 @@ export const DeviceFAQ: React.FC<DeviceFAQProps> = ({
                   )}
                 </span>
               </button>
-              <div className='overflow-hidden'>
-                <div className={`p-5 border-t transition-all duration-300 ${bgColor === "bg-background" ? "bg-background border-secondary" : "bg-secondary border-light"} ${openIndex === index ? "translate-y-0 h-auto" : "-translate-y-[1000px] h-0"}`}>
+              <div 
+                className={`overflow-hidden transition-all border-t ${bgColor === "bg-background" ? "bg-background" : "bg-secondary"} ${openIndex === index ? "max-h-96 duration-700" : "max-h-0 duration-300 border-t-0"}`}
+              >
+                <div className="p-5">
                   <p className="text-base text-font">{faq.answer}</p>
                 </div>
               </div>

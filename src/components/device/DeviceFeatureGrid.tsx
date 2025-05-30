@@ -29,6 +29,7 @@ export const DeviceFeatureGrid: React.FC<DeviceFeatureGridProps> = ({
   title,
   subtitle,
   features,
+  content,
   columns = 3,
   bgColor = "bg-background"
 }) => {
@@ -45,19 +46,29 @@ export const DeviceFeatureGrid: React.FC<DeviceFeatureGridProps> = ({
     <section className={`py-16 ${bgColor}`}>
       <div className="max-w-5xl mx-auto px-4 md:px-6">
         <div className="text-center mb-4">
-          <ScrollReveal side='left' className="text-2xl md:text-3xl font-medium text-font mb-2">
-            {title}
-          </ScrollReveal>
           {subtitle && (
             <ScrollReveal side='left' delay='100ms' className="text-lg text-subfont">
               {subtitle}
             </ScrollReveal>
           )}
+          <ScrollReveal side='left' className="text-2xl md:text-3xl font-medium text-font mb-2">
+            {title}
+          </ScrollReveal>
         </div>
+
+        {content && (
+          <ScrollReveal side='left' delay='300ms' className="text-base md:text-lg flex flex-col gap-2 leading-relaxed text-center mb-4">
+            {content.split("\n").map((line, index) => (
+              <span key={index}>{line}</span>
+            ))}
+          </ScrollReveal>
+        )}
         
         <div className="flex justify-center mb-8">
           <Divider delay="200ms" />
         </div>
+
+        
         
         <div className={`grid ${getColumnClass()} gap-6 md:gap-8`}>
           {features.map((feature, index) => (
@@ -65,14 +76,15 @@ export const DeviceFeatureGrid: React.FC<DeviceFeatureGridProps> = ({
               key={index} 
               side='left'
               delay={`${index * 100 + 300}ms`}
-              className={`p-6 rounded-lg text-center flex flex-col items-center ${bgColor === "bg-background" ? "bg-secondary text-font" : "bg-font text-background"}`}
+              className={`p-6 rounded-lg text-center flex flex-col items-center text-font ${bgColor === "bg-background" ? "bg-secondary" : "border border-subfont/40"}`}
             >
               {feature.image && (
-                <div className="w-16 h-16 mb-4">
-                  <img 
+                <div className="w-48 h-48 mb-4 relative rounded-full overflow-hidden">
+                  <Image 
                     src={feature.image} 
                     alt={feature.title} 
-                    className="w-full h-full object-contain"
+                    fill
+                    className="object-cover aspect-square"
                   />
                 </div>
               )}

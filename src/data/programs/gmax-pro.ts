@@ -3,8 +3,8 @@ import { Program } from "@/types/program";
 export const gmaxProData: Program = {
   id: "gmax-pro",
   title: "G-MAX Pro",
-  subtitle: "기미&색소질환, 제모&혈관질환, 탄력",
-  heroImage: "/images/programs/gmax-pro/hero.jpg",
+  subtitle: "색소질환과 피부 탄력의\n 혁신적 개선",
+  heroImage: "/images/programs/지맥스프로/FINAL_GentleMaxPro_3_qtrleft_WithArm_45756_SHADOW_LOGO.png",
   description: [
     "Gentle MAX Pro는 혈관과 색소파장이 나오는 레이저이며, 특히 기미나 난치성 색소에 효과적입니다.",
     "피부표면을 안전하게 보호해주고 통증을 감소시켜 시술의 안전성을 극대화하고 불편함을 최소화 하였습니다."
@@ -14,24 +14,23 @@ export const gmaxProData: Program = {
       type: "about",
       title: "지맥스프로란?",
       content: "정확한 진단이 치료와 경과에 제일 중요한 요소이며, 색소의 깊이나 분포에 따라 다양한 치료합니다. Gentle MAX Pro는 혈관과 색소 파장이 나오는 레이저 장비로서 특히, 기미나 난치성 색소에 효과적입니다. 또한 피부색이 어두운 편에 속하는 분들께서도 안전하게 시술받으실 수 있습니다.",
-      image: "/images/programs/gmax-pro/about.jpg"
     },
     {
-      type: "effects",
+      type: "treatmentSteps",
       title: "지맥스프로의 효과",
-      effects: [
+      steps: [
         { 
           title: "미백효과", 
-          description: "맑고 깨끗하고 탱탱한 피부미인의 기본은 일단 점, 여드름 자국등 잡티 하나 없는 얼굴입니다. 안면에 침착된 색소를 옅게 하거나 효과적으로 제거하는 지맥스 레이저는 딱지가 생기지 않고 시술 후 바로 세안이 가능하여 일상생활에서도 전혀 지장을 주지 않습니다."
+          subtitle: "시술 즉시 환해지는",
+          description: "맑고 깨끗하고 탱탱한 피부미인의 기본은 일단 점, 여드름 자국등 잡티 하나 없는 얼굴입니다. 안면에 침착된 색소를 옅게 하거나 효과적으로 제거하는 지맥스 레이저는 딱지가 생기지 않고 시술 후 바로 세안이 가능하여 일상생활에서도 전혀 지장을 주지 않습니다.",
+          imagePath: "/images/programs/지맥스프로/1.png"
         },
         { 
-          title: "탄력 개선", 
-          description: "피부는 20대 후반부터 노화가 진행되어 30대 중반이면 눈가 주름이 생기고 피부의 탄력이 줄어들게 됩니다. 지맥스 레이저는 1회 시술만으로도 얼굴이 환해지고 피부가 탱탱해지는 리프팅 효과를 느낄 수 있으며, 시술 후 치료 속도가 매우 빨라 점심시간을 이용해서도 시술이 가능하기 때문에 바쁜 직장인, 학생들에게도 매우 인기가 좋습니다."
+          title: "탄력이 생기는 볼 살", 
+          subtitle: "단 1회 시술로도",
+          description: "피부는 20대 후반부터 노화가 진행되어 30대 중반이면 눈가 주름이 생기고 피부의 탄력이 줄어들게 됩니다. 지맥스 레이저는 1회 시술만으로도 얼굴이 환해지고 피부가 탱탱해지는 리프팅 효과를 느낄 수 있으며, 시술 후 치료 속도가 매우 빨라 점심시간을 이용해서도 시술이 가능하기 때문에 바쁜 직장인, 학생들에게도 매우 인기가 좋습니다.",
+          imagePath: "/images/programs/지맥스프로/2.png"
         },
-        { 
-          title: "기미 및 색소 질환 개선", 
-          description: "지맥스프로는 기미나 난치성 색소에 특히 효과적인 레이저 시술입니다."
-        }
       ]
     },
     {

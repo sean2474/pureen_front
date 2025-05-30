@@ -81,7 +81,7 @@
   "header": {
     "menu": {
       "hospitalIntroduction": "병원소개",
-      "skin": "피부",
+      "pigment": "색소",
       "elastic": "탄력",
       "acne": "여드름",
       "booster": "부스터",
@@ -109,13 +109,11 @@
       "shurink": "슈링크",
 
       "clearToning": "클리어토닝",
-      "gvg": "Gv_Genesis",
       "agnes": "아그네스",
       "drt": "Drt",
 
       "skinBotox": "스킨보톡스",
       "rejuran": "리쥬란힐러",
-      "eyeRejuran": "아이리쥬란",
       "juvelook": "쥬베룩"
     },
     "login": "로그인",

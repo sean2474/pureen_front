@@ -3,7 +3,7 @@ import { Program } from "@/types/program";
 export const juveLookData: Program = {
   id: "juve-look",
   title: "쥬베룩",
-  subtitle: "더 자연스럽고 더 오래가는 콜라겐 부스터",
+  subtitle: "더 자연스럽고 더 오래가는 \n콜라겐 부스터",
   heroImage: "/images/programs/쥬베룩/쥬베룩.png",
   description: [
     "쥬베룩은 피부세포의 근본적인 재생을 도와 피부속부터 건강하게 활성화를 유도해 젊고 건강한 피부로 되돌려주는 새로운 개념의 '콜라겐 부스터' 입니다."
@@ -12,39 +12,23 @@ export const juveLookData: Program = {
     {
       type: "about",
       title: "쥬베룩이란?",
-      content: "쥬베룩은 피부세포의 근본적인 재생을 도와 피부속부터 건강하게 활성화를 유도해 젊고 건강한 피부로 되돌려주는 새로운 개념의 '콜라겐 부스터' 입니다. 쥬베룩은 생분해성 고분자인 PLA(Poly D, L-lactide) 미세입자와 히알루론산을 결합한 자가 콜라겐 재생주사로 콜라겐 생성 촉진 기능이 뛰어나 잔주름과 모공 개선, 피부 보습 등 시간이 지날수록 오랫동안 자연스럽게 노화예방이 가능합니다.",
-      image: "/images/programs/쥬베룩/쥬베룩2.png"
+      subtitle: "Juve Look",
+      content: "쥬베룩은 피부세포의 근본적인 재생을 도와 피부속부터 건강하게 활성화를 유도해 젊고 건강한 피부로 되돌려주는 새로운 개념의 '콜라겐 부스터' 입니다. \n쥬베룩은 생분해성 고분자인 PLA(Poly D, L-lactide) 미세입자와 히알루론산을 결합한 자가 콜라겐 재생주사로 콜라겐 생성 촉진 기능이 뛰어나 잔주름과 모공 개선, 피부 보습 등 시간이 지날수록 오랫동안 자연스럽게 노화예방이 가능합니다.",
     },
+    {
+      type: "specialFeature",
+      title: "쥬베룩의 효과",
+      imagePath: "/images/programs/쥬베룩/쥬베룩2.png",
+      content: "1. 미국 FDA 정식승인 고분자 PLA+ 히알루론산\n2. 자가 콜라겐 재생 촉진으로 시간이 지날수록 자연스러운 효과\n3. 생분해성, 생체흡수성 성분으로 시간이 지나도 인체에 잔존물 제로\n4. 마이크로 입자로 시술 시 통증 및 주사자국 멍이 거의 남지않음"
+    },
+    // TODO: 이미지 추가
     {
       type: "effects",
-      title: "쥬베룩의 효과",
-      effects: [
-        { 
-          title: "FDA 승인 고분자", 
-          description: "미국 FDA 정식승인 고분자 PLA+ 히알루론산"
-        },
-        { 
-          title: "자연스러운 효과", 
-          description: "자가 콜라겐 재생 촉진으로 시간이 지날수록 자연스러운 효과"
-        },
-        { 
-          title: "안전한 성분", 
-          description: "생분해성, 생체흡수성 성분으로 시간이 지나도 인체에 잔존물 제로"
-        },
-        { 
-          title: "통증 최소화", 
-          description: "마이크로 입자로 시술 시 통증 및 주사자국 멍이 거의 남지않음"
-        }
-      ]
-    },
-    {
-      type: "keyPoints",
       title: "KEY POINT",
-      points: [
-        { content: "자연스럽게" },
-        { content: "오래가는 유지력" },
-        { content: "통증은 줄이고 일상복귀는 빠르게" },
-        { content: "한국 KFDA에서 허가된 안전성" }
+      effects: [
+        { title: "자연스럽게 오래가는 유지력", description: "" },
+        { title: "통증은 줄이고 일상복귀는 빠르게", description: "" },
+        { title: "한국 KFDA에서 허가된 안전성", description: "" }
       ]
     },
     {

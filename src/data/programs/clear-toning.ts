@@ -4,50 +4,59 @@ export const clearToningData: Program = {
   id: "clear-toning",
   title: "클리어토닝",
   subtitle: "13종류의 다양한 팁, 고주파 RF 에너지, 통증최소화",
-  heroImage: "/images/programs/클리어토닝/clear-toning.jpg",
+  heroImage: "https://lh7-rt.googleusercontent.com/docsz/AD_4nXfhE74NOy9AejMRxz7CRu_eA87qMKLRWMLfYV5tXpJ7nJbAUWfsftTEGVPzhSGiBro5jZlEyx5wCgI_C32RKopwDbwPOawW41GV1LTjJaWx3DwByYRfDsXimJ1R41BIbEufMKFF?key=CQz3hROyl6yXJM-AEPEu-NdB",
   description: [
     "피부에 직접 열 에너지를 전달하여 콜라겐과 엘라스틴의 생성을 증가시키는 A+LASER를 이용한 토닝 시술입니다.",
     "A+LASER는 주름 탄력 개선에 효과적인 1450nm 다이오드 레이저로 다른 정상 조직의 손상 없이 1~2회 치료만으로도 진행성 여드름(화농성)이 개선 되는 효과를 볼 수 있으며 여드름관리를 위한 피지 조절에도 효과적입니다."
   ],
   sections: [
     {
-      type: "keyPoints",
+      type: "specialFeature",
       title: "About Clear Toning",
-      points: [
-        { content: "아프지 않은 피부트러블 케어입니다." },
-        { content: "부작용 없이 피지조절이 가능합니다." },
-        { content: "화장이 잘 먹는 피부로 만들어줍니다." },
-        { content: "다운타임이 짧기 때문에 일상생활에 지장이 없습니다." }
+      content: "- 아프지 않은 피부트러블 케어입니다.\n- 부작용 없이 피지조절이 가능합니다.\n- 화장이 잘 먹는 피부로 만들어줍니다.\n- 다운타임이 짧기 때문에 일상생활에 지장이 없습니다.",
+      imagePath: "/images/programs/clear-toning/2.png",
+    },
+    {
+      type: "effects",
+      title: "클리어토닝의 작용 원리",
+      subtitle: "Clear Toning",
+      content: "수분과 유분의 흡수가 가능한 1450mm파장을 이용하여 여드름을 발생시키는 주된 요소인 피지선의 피지분비를 줄여주어 각종 피부 트러블을 개선시케 줍니다.",
+      effects: [
+        {
+          title: "STEP. 1",
+          description: "",
+          icon: "/images/programs/clear-toning/3-1.png"
+        },
+        {
+          title: "STEP. 2",
+          description: "",
+          icon: "/images/programs/clear-toning/3-2.png"
+        },
+        {
+          title: "STEP. 3",
+          description: "",
+          icon: "/images/programs/clear-toning/3-3.png"
+        }
       ]
     },
-
     {
-      type: "specialFeature",
-      title: "클리어토닝 레이저의 원리",
-      content: "수분과 유분의 흡수가 가능한 1450mm파장을 이용하여 여드름을 발생시키는 주된 요소인 피지선의 피지분비를 줄여주어 각종 피부 트러블을 개선시케 줍니다.",
-      imagePath: "/images/programs/clear-toning/principle.jpg"
-    },
-    {
-      type: "processSteps",
+      type: "effects",
       title: "비정상 피지선이 재배열 되는 과정",
-      steps: [
+      effects: [
         {
-          step: 1,
-          title: "치료 부위에 레이저를 조사",
-          description: "",
-          image: "/images/programs/clear-toning/step1.jpg"
+          title: "STEP. 1",
+          description: "치료 부위에 레이저를 조사",
+          icon: "https://lh7-rt.googleusercontent.com/docsz/AD_4nXfqsJR2d-5o3aRwfvVlbYsyIivS1IX59VcSML73ZBDUzGC8Pvg7QOUuiSnzNp_elwWkxyv87Ro2Hq6Dge06qqtMjdf7wt8LF0GmRHdpHBTdG7SGPvMYmNPl3dRRUkrgXI78i83ElA?key=CQz3hROyl6yXJM-AEPEu-NdB"
         },
         {
-          step: 2,
-          title: "손상된 피지선 복원 및 콜라겐 생성 촉진",
-          description: "",
-          image: "/images/programs/clear-toning/step2.jpg"
+          title: "STEP. 2",
+          description: "손상된 피지선 복원 및 콜라겐 생성 촉진",
+          icon: "https://lh7-rt.googleusercontent.com/docsz/AD_4nXc_RCksvdpmGoXJgUM5hOQDnIi0MoiMwRnNal2brF8YsP-5Yns0qawQeK_a_6oXZTXAJ6K97lDwYXROd02TJccHVYgeB6MUaZM4tjVXTOALmMCIEaeyd_jOObnlSH_bcMgarxgf?key=CQz3hROyl6yXJM-AEPEu-NdB"
         },
         {
-          step: 3,
-          title: "피지선 재배열",
-          description: "",
-          image: "/images/programs/clear-toning/step3.jpg"
+          title: "STEP. 3",
+          description: "피지선 재배열",
+          icon: "https://lh7-rt.googleusercontent.com/docsz/AD_4nXesZZ0WqwPWN3_HlzL5Ho0aMcTF__NMKP-RNfa3AKj_FNMQB5-NgVfNYTLK9Ss3YDZdB8lfexKDkrBbKZsNSb-mP4EWzxfQh-MhaVZnrfg1AaX24-o0QBTV4Qcb_nQ9Y4epEO3znA?key=CQz3hROyl6yXJM-AEPEu-NdB"
         }
       ]
     },

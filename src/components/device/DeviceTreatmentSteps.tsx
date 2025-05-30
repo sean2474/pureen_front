@@ -1,5 +1,3 @@
-'use client';
-
 import Image from 'next/image';
 import ScrollReveal from '../ScrollReveal';
 import { Divider } from '../Divider';
@@ -53,42 +51,51 @@ export const DeviceTreatmentSteps: React.FC<DeviceTreatmentStepsProps> = ({
         </div>
         
         <div className="space-y-16 md:space-y-24">
-          {steps.map((step) => (
+          {steps.map((step, index) => (
             <div 
-              key={step.step}
-              className={`flex flex-col ${step.step % 2 === 0 ? 'md:flex-row-reverse' : 'md:flex-row'} items-center gap-8 md:gap-12`}
+              key={index}
+              className={`flex flex-col ${index % 2 === 0 ? 'md:flex-row-reverse' : 'md:flex-row'} items-center gap-8 md:gap-12`}
             >
               <ScrollReveal 
-                side={step.step % 2 === 0 ? 'right' : 'left'} 
+                side={index % 2 === 0 ? 'right' : 'left'} 
                 delay={`${300}ms`}
                 className="w-full md:w-1/2"
               >
-                <div className="relative aspect-video w-full overflow-hidden">
+                <div className="relative aspect-square w-full overflow-hidden">
                   <Image
                     src={step.imagePath || step.image || ''}
                     alt={`Step ${step.step}: ${step.title}`}
                     fill
-                    className="object-contain border rounded-lg border-subfont"
+                    className="object-cover border rounded-lg border-subfont/30"
                   />
                 </div>
               </ScrollReveal>
               
               <ScrollReveal 
-                side={step.step % 2 === 0 ? 'left' : 'right'} 
+                side={index % 2 === 0 ? 'left' : 'right'} 
                 delay={`${300}ms`}
                 className="w-full md:w-1/2 flex flex-col"
               >
-                <div className={`flex items-center ${step.step % 2 === 0 ? 'justify-end' : 'justify-start'} mb-3`}>
-                  <span className={`px-4 py-1.5 rounded-full text-sm font-medium ${bgColor === "bg-background" ? "bg-font text-background" : "bg-secondary text-font"}`}>
-                    STEP {step.step}
-                  </span>
-                </div>
-                <h3 className={`text-xl md:text-2xl font-medium text-font mb-3 ${step.step % 2 === 0 ? 'text-right' : 'text-left'}`}>
+                {step.step && (
+                  <div className={`flex items-center ${index % 2 === 0 ? 'justify-end' : 'justify-start'} mb-3`}>
+                    <span className={`px-4 py-1.5 rounded-full text-sm font-medium ${bgColor === "bg-background" ? "bg-font text-background" : "bg-background text-font"}`}>
+                      STEP {step.step}
+                    </span>
+                  </div>
+                )}
+                {step.subtitle && (
+                  <h4 className={`text-2xl md:text-3xl font-medium text-font mb-2 ${index % 2 === 0 ? 'text-right' : 'text-left'}`}>
+                    {step.subtitle}
+                  </h4>
+                )}
+                <h3 className={`text-4xl md:text-5xl font-bold text-font mb-6 ${index % 2 === 0 ? 'text-right' : 'text-left'}`}>
                   {step.title}
                 </h3>
                 {step.description && (
-                  <p className={`text-subfont ${step.step % 2 === 0 ? 'text-right' : 'text-left'}`}>
-                    {step.description}
+                  <p className={`flex flex-col gap-2 text-lg md:text-xl text-subfont ${index % 2 === 0 ? 'text-right' : 'text-left'}`}>
+                    {step.description.split("\n").map((line, index) => (
+                      <span key={index}>{line}</span>
+                    ))}
                   </p>
                 )}
               </ScrollReveal>

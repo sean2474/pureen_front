@@ -22,7 +22,7 @@ export default function ScrollReveal({
   side = "bottom",
   className,
   delay = "0ms",
-  revealHeight = "-30%",
+  revealHeight = "-10%",
   children,
 }: PropsWithChildren<ScrollRevealProps>) {
   const ref = useRef<HTMLDivElement>(null);

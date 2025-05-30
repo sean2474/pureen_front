@@ -2,7 +2,7 @@ import { Program } from "@/types/program";
 
 export const gvLaserData: Program = {
   id: "gv-laser",
-  title: "지브이",
+  title: "지브이 레이저",
   subtitle: "독일 명품레이저의 결정체",
   heroImage: "https://lh7-rt.googleusercontent.com/docsz/AD_4nXfhQ2ZdtN1T8s6zo-TwHfUpFTW_-V9stzbLWJmupWm6jY3iRuwUxvYxKopz35SFt7PZG_RCNogxLTzmnya-ng_b0oZOUimp6OB1O--2kZ_hMpwa9oBoBNdOMKxuYXLf0CUWT_uk?key=CQz3hROyl6yXJM-AEPEu-NdB",
   description: [
@@ -12,8 +12,8 @@ export const gvLaserData: Program = {
     {
       type: "about",
       title: "GV 레이저란?",
+      subtitle: "GV Laser",
       content: "GV레이저는 색소 뿐만 아니라 혈관, 모공, 탄력 효과까지 동시에 개선 가능한 레이저 시술입니다. 4가지 모드를 가지고 있어 혈관, 색소, 모공, 탄력 등 피부 전반에 걸친 다양한 고민에 맞춰 개선할 수 있도록 도움을 주는 토탈 솔루션 레이저입니다.",
-      image: "/images/programs/지맥스프로/CK_tai00010000457.png"
     },
     {
       type: "featureGrid",
@@ -49,11 +49,16 @@ export const gvLaserData: Program = {
       ]
     },
     {
-      type: "specialFeature",
+      type: "keyPoints",
       title: "지브이 레이저의 장점",
       subtitle: "혈관, 색소, 모공, 탄력의 토탈 솔루션",
-      content: "다양한 병변 적용 범위: 혈관, 색소 뿐 아니라 콜라겐에도 모두 효과적으로 작용하므로 복합적인 병변을 동시 치료 가능\n\n제네시스 1064nm+ 제네시스 532nm= 지브이의 제네시스 듀얼 프로그램: 532cm GENESIS Mode는 전세계 오직 지브이에서만 가능하며, 임상효과가 뛰어납니다.\n\n통증, 부작용, 다운타임 최소화: 통증, 부작용, 다운타임이 거의 없기 때문에 일상생활이 바로 가능한 간편한 레이저 시술입니다.\n\n강력한 사파이어 컨텍 쿨링 시스템: 통증이나 화상(burn)과 같은 레이저로과 인한 피부손상을 최소화할 수 있습니다.\n\n짧은 시술 시간: 10~20분 이내의 부담없이 간편한 시술을 받으실 수 있습니다.",
-      imagePath: "/images/programs/gv-laser/feature.jpg"
+      points: [
+        { title: "다양한 병변 적용 범위", content: "혈관, 색소 뿐 아니라 콜라겐에도 모두 효과적으로 작용하므로 복합적인 병변을 동시 치료 가능" },
+        { title: "제네시스 1064nm+ 제네시스 532nm= 지브이의 제네시스 듀얼 프로그램", content: "532cm GENESIS Mode는 전세계 오직 지브이에서만 가능하며, 임상효과가 뛰어납니다." },
+        { title: "통증, 부작용, 다운타임 최소화", content: "통증, 부작용, 다운타임이 거의 없기 때문에 일상생활이 바로 가능한 간편한 레이저 시술입니다." },
+        { title: "강력한 사파이어 컨텍 쿨링 시스템", content: "통증이나 화상(burn)과 같은 레이저로과 인한 피부손상을 최소화할 수 있습니다." },
+        { title: "짧은 시술 시간", content: "10~20분 이내의 부담없이 간편한 시술을 받으실 수 있습니다." }
+      ]
     },
     {
       type: "faq",

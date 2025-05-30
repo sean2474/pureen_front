@@ -96,7 +96,8 @@ export const revliteSiData: Program = {
     },
     {
       type: "about",
-      title: "퓨린 SPECIAL",
+      subtitle: "퓨린 SPECIAL",
+      title: "퓨린피부과에서는",
       content: "퓨린피부과에서는 기미치료를 위하여 엔디야그레이저(ND:YAG) 중 가장 고가의 장비인 Revlite SI 레이저를 사용합니다. \n레블라이트 SI (Revlite SI) 레이저는 1992년 의료용 ND:YAG레이저를 최초로 개발한 미국 Cob-Bio사의 제품으로 효과와 안전성이 전세계적으로 입증된 장비로 흐릿하게 남아있는 색소도 깔끔하게 제거함과 동시에 건강한 피부조직을 보존할 수 있습니다."
     },
     {
