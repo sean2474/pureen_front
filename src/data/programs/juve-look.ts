@@ -21,14 +21,14 @@ export const juveLookData: Program = {
       imagePath: "/images/programs/juve-look/2.png",
       content: "1. 미국 FDA 정식승인 고분자 PLA+ 히알루론산\n2. 자가 콜라겐 재생 촉진으로 시간이 지날수록 자연스러운 효과\n3. 생분해성, 생체흡수성 성분으로 시간이 지나도 인체에 잔존물 제로\n4. 마이크로 입자로 시술 시 통증 및 주사자국 멍이 거의 남지않음"
     },
-    // TODO: 이미지 추가
     {
-      type: "featureGrid",
+      type: "keyPoints",
       title: "KEY POINT",
-      features: [
-        { title: "자연스럽게 오래가는 유지력", description: "" },
-        { title: "통증은 줄이고 일상복귀는 빠르게", description: "" },
-        { title: "한국 KFDA에서 허가된 안전성", description: "" }
+      bulletStyle: "check",
+      points: [
+        { title: "자연스럽게 오래가는 유지력", content: "" },
+        { title: "통증은 줄이고 일상복귀는 빠르게", content: "" },
+        { title: "한국 KFDA에서 허가된 안전성", content: "" }
       ]
     },
     {

@@ -13,7 +13,7 @@ import { picoWayData } from './pico-way';
 import { drtData } from './drt';
 import { ldmData } from './ldm';
 import { revliteSiData } from './revlite-si';
-import { Program, ProgramSection } from '../../types/program';
+import { Program, ProgramSection } from '@/types/program';
 
 // 프로그램 데이터 맵핑
 const programMap: Record<string, Program> = {

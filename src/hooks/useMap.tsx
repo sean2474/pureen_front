@@ -2,8 +2,8 @@
 
 import { useCallback } from 'react';
 import useSWR, { mutate } from 'swr';
-import type { Coordinates } from '../types/store';
-import type { MapNaver } from '../types/map';
+import type { Coordinates } from '@/types/store';
+import type { MapNaver } from '@/types/map';
 
 export const INITIAL_CENTER: Coordinates = [37.5071156980651, 127.009873208557];
 export const INITIAL_ZOOM = 17;

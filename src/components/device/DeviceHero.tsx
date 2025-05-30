@@ -1,9 +1,9 @@
 import Image from 'next/image';
-import { Divider } from '../Divider';
-import ScrollReveal from '../ScrollReveal';
-import { DeviceHeroData } from '@/types/device';
+import { Divider } from '@/components/Divider';
+import ScrollReveal from '@/components/ScrollReveal';
+import { HeroSection } from '@/types/program';
 
-interface DeviceHeroProps extends Omit<DeviceHeroData, 'type'> {
+interface DeviceHeroProps extends Omit<HeroSection, 'type'> {
   bgColor?: string;
 }
 

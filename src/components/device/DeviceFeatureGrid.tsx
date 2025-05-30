@@ -1,5 +1,5 @@
-import ScrollReveal from '../ScrollReveal';
-import { Divider } from '../Divider';
+import ScrollReveal from '@/components/ScrollReveal';
+import { Divider } from '@/components/Divider';
 import { FeatureGridSection } from '@/types/program';
 import Image from 'next/image';
 
@@ -49,8 +49,10 @@ export const DeviceFeatureGrid: React.FC<DeviceFeatureGridProps> = ({
               {subtitle}
             </ScrollReveal>
           )}
-          <ScrollReveal side='left' className="text-2xl md:text-3xl font-medium text-font mb-2">
-            {title}
+          <ScrollReveal side='left' className="text-2xl md:text-3xl font-medium text-font mb-2 flex flex-col gap-2">
+            {title.split("\n").map((line, index) => (
+              <span key={index}>{line}</span>
+            ))}
           </ScrollReveal>
         </div>
 

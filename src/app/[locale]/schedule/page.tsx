@@ -1,4 +1,4 @@
-import ScrollReveal from "@/components/ScrollReveal";
+import ScrollReveal from '@/components/ScrollReveal';
 import { getLocale } from "next-intl/server";
 import Image from "next/image";
 

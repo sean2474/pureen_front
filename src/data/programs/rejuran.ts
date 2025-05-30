@@ -1,4 +1,4 @@
-import { Program } from '../../types/program';
+import { Program } from '@/types/program';
 
 export const rejuranData: Program = {
   id: "rejuran",
@@ -59,7 +59,6 @@ export const rejuranData: Program = {
         { content: "얼굴 전체의 탄력 증대를 원하시는 분" }
       ]
     },
-    // TODO: 이미지 추가
     {
       type: "featureGrid",
       title: "리쥬란의 피부 솔루션",

@@ -1,5 +1,5 @@
-import ScrollReveal from '../ScrollReveal';
-import { Divider } from '../Divider';
+import ScrollReveal from '@/components/ScrollReveal';
+import { Divider } from '@/components/Divider';
 import { ComparisonTableSection } from '@/types/program';
 
 interface DeviceComparisonTableProps extends Omit<ComparisonTableSection, 'type'> {

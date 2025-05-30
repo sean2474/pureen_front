@@ -1,4 +1,4 @@
-import { Program } from '../../types/program';
+import { Program } from '@/types/program';
 
 export const agnesData: Program = {
   id: "agnes",
@@ -59,20 +59,20 @@ export const agnesData: Program = {
         }
       ]
     },
-    // TODO: 이미지 추가하고 수정
     {
-      type: "processSteps",
+      type: "featureGrid",
       title: "아그네스의 원리",
-      steps: [
+      columns: 2,
+      features: [
         {
-          step: 1,
           title: "아크네 핸드피스",
-          description: "아크네 핸드피스의 미세절연침을 주입하여 고주파(RF) 에너지를 이용하여\n염증이 반복되는 특정 피지선만 선택적으로 제거합니다."
+          description: "아크네 핸드피스의 미세절연침을 주입하여 고주파(RF) 에너지를 이용하여\n염증이 반복되는 특정 피지선만 선택적으로 제거합니다.",
+          icon: "/images/programs/agnes/principle-1-kr.png" // 다국어 지원 형식: principle-1-kr.png, principle-1-en.png, principle-1-jp.png
         },
         {
-          step: 2,
           title: "절연된 니들",
-          description: "절연된 니들을 사용하여 표피의 자극이나 화상 등의 피부 손상을 방지하며\n안전하고 효과적으로 치료가 가능합니다."
+          description: "절연된 니들을 사용하여 표피의 자극이나 화상 등의 피부 손상을 방지하며\n안전하고 효과적으로 치료가 가능합니다.",
+          icon: "/images/programs/agnes/principle-2-kr.png" // 다국어 지원 형식: principle-2-kr.png, principle-2-en.png, principle-2-jp.png
         }
       ]
     },

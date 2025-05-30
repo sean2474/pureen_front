@@ -1,6 +1,6 @@
 import Image from 'next/image';
-import ScrollReveal from "../ScrollReveal";
-import { ImageSection } from "@/types/program";
+import ScrollReveal from '@/components/ScrollReveal';
+import { ImageSection } from '@/types/program';
 
 type DeviceImageProps = Omit<ImageSection, 'type'> & {
   bgColor?: string;

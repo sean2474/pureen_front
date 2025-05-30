@@ -1,4 +1,4 @@
-import { Program } from '../../types/program';
+import { Program } from '@/types/program';
 
 export const skinBotoxData: Program = {
   id: "skinbotox",
@@ -47,7 +47,6 @@ export const skinBotoxData: Program = {
         { content: "칙칙하고 거뭇한 피부톤과 다크써클이 고민이신 분" }
       ]
     },
-    // TODO: 이미지 추가
     {
       type: "featureGrid",
       title: "탄력있는 피부 솔루션",

@@ -9,7 +9,6 @@ export const potenzaData: Program = {
     "피부의 진피층에 마이크로 니들을 삽입해 피부 표피의 손상을 완화시키면서 진피층에 순간적인 고주파를 발생시켜 치료를 진행합니다.",
     "뿐만 아니라, 열 에너지를 받은 곳에 피부 세포의 응고 작용이 일어나 새로운 콜라겐 생성을 도와 피부 탄력에도 도움을 주는 레이저입니다."
   ],
-  // TODO: icon 추가하기
   sections: [
     {
       type: "featureGrid",
@@ -18,17 +17,17 @@ export const potenzaData: Program = {
         {
           title: "STEP. 1",
           description: "피부와 접촉",
-          icon: ""
+          icon: "/images/programs/potenza/step-1.png"
         },
         {
           title: "STEP. 2",
           description: "고주파에너지 발생",
-          icon: ""
+          icon: "/images/programs/potenza/step-2.png"
         },
         {
           title: "STEP. 3",
           description: "응고존 형성",
-          icon: ""
+          icon: "/images/programs/potenza/step-3.png"
         }
       ]
     },
@@ -47,14 +46,13 @@ export const potenzaData: Program = {
       type: "featureGrid",
       title: "포텐자 레이저 효과",
       features: [
-        { title: "", description: "간단한 크림마취로 통증 최소화", image: "/images/programs/potenza/3.png" },
-        { title: "", description: "13종류의 일회용팁으로 안전한 개인맞춤 시술가능", image: "https://lh7-rt.googleusercontent.com/docsz/AD_4nXcb2T4lWXDyblvRFANo0Gol1GflBPBhTo5C5W9ddZ9ZM6o55kgwgidfO-Ze4BZtKlIwaxGkcpc4bdXCZTifDMjWn2c3rZ4xLrV18r-m4BfyL1y9PNJmE_Nmf0AoC9b2KKS8KDMhHA?key=CQz3hROyl6yXJM-AEPEu-NdB" },
-        { title: "", description: "타 시술과 병행 시 시너지 효과로 피부토탈 케어가능", image: "/images/programs/potenza/4.png" },
-        { title: "", description: "시술 후 빠른 일상 복귀 가능", image: "/images/programs/potenza/5.png" }
+        { title: "", description: "간단한 크림마취로 통증 최소화", image: "/images/programs/potenza/effect-1.png" },
+        { title: "", description: "13종류의 일회용팁으로 안전한 개인맞춤 시술가능", image: "/images/programs/potenza/effect-2.png" },
+        { title: "", description: "타 시술과 병행 시 시너지 효과로 피부토탈 케어가능", image: "/images/programs/potenza/effect-3.png" },
+        { title: "", description: "시술 후 빠른 일상 복귀 가능", image: "/images/programs/potenza/effect-4.png" }
       ],
       columns: 2
     },
-    // TODO: 수정하기
     {
       type: "featureGrid",
       title: "포텐자 레이저 시술 부위",
@@ -64,14 +62,14 @@ export const potenzaData: Program = {
         { title: "목", description: "" },
         { title: "눈 주변", description: "" }
       ],
-      columns: 2
+      columns: 4
     },
     {
       type: "specialFeature",
       subtitle: "일회용 TIP을 사용해 더욱 안전하게",
       title: "총 13가지의 TIP으로 고민별 맞춤 치료가능",
       content: "",
-      imagePath: "/images/programs/potenza/6.png",
+      imagePath: "/images/programs/potenza/feature.png",
       imagePosition: "left"
     },
     {

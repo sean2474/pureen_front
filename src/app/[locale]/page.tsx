@@ -1,7 +1,7 @@
 import { Divider } from "@/components/Divider";
 import { LocationIcon } from "@/components/Icons";
 import { NaverMap } from "@/components/NaverMap";
-import ScrollReveal from "@/components/ScrollReveal";
+import ScrollReveal from '@/components/ScrollReveal';
 import HeroSlider from "@/widget/HeroSlider";
 import Image from "next/image";
 

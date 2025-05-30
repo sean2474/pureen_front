@@ -1,6 +1,6 @@
-import { Divider } from "../Divider";
-import ScrollReveal from "../ScrollReveal";
-import { KeyPointsSection } from "@/types/program";
+import { Divider } from '@/components/Divider';
+import ScrollReveal from '@/components/ScrollReveal';
+import { KeyPointsSection } from '@/types/program';
 
 type DeviceKeyPointsProps = Omit<KeyPointsSection, 'type'> & {
   bgColor?: string;

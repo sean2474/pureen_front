@@ -42,20 +42,19 @@ export const ldmData: Program = {
         { step: 5, description: "", title: "다른 시술 (레이저, RF, 필러, 수술 등)과 복합 시술 시 효과는 UP. 부작용은 DOWN" }
       ]
     },
-    // TODO: 다국화 지원할때 이미지 바뀌어야됨
     {
       type: "beforeAfter",
       title: "LDM 시술전/후 피부",
       items: [
         {
           title: "피부 산성막 및 수분 개선",
-          before: "/images/programs/ldm/before1-ko.jpg", // 형식 : before1-ko.jpg, before1-en.jpg, before1-jp.jpg
-          after: "/images/programs/ldm/after1-ko.jpg", // 형식 : after1-ko.jpg, after1-en.jpg, after1-jp.jpg
+          before: "/images/programs/ldm/before1-ko.jpg", // 다국화 지원 형식 : before1-ko.jpg, before1-en.jpg, before1-jp.jpg
+          after: "/images/programs/ldm/after1-ko.jpg", // 다국화 지원 형식 : after1-ko.jpg, after1-en.jpg, after1-jp.jpg
         },
         {
           title: "피부 표면 탄력 개선",
-          before: "/images/programs/ldm/before2-ko.jpg", // 형식 : before2-ko.jpg, before2-en.jpg, before2-jp.jpg
-          after: "/images/programs/ldm/after2-ko.jpg" // 형식 : after2-ko.jpg, after2-en.jpg, after2-jp.jpg
+          before: "/images/programs/ldm/before2-ko.jpg", // 다국화 지원 형식 : before2-ko.jpg, before2-en.jpg, before2-jp.jpg
+          after: "/images/programs/ldm/after2-ko.jpg" // 다국화 지원 형식 : after2-ko.jpg, after2-en.jpg, after2-jp.jpg
         }
       ]
     },

@@ -1,7 +1,7 @@
 // app/about/intro.tsx
 
 import { Divider } from "@/components/Divider";
-import ScrollReveal from "@/components/ScrollReveal";
+import ScrollReveal from '@/components/ScrollReveal';
 import { getTranslations } from "next-intl/server";
 import Image from "next/image";
 import { notFound } from "next/navigation";

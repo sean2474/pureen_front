@@ -1,4 +1,4 @@
-import { Program } from '../../types/program';
+import { Program } from '@/types/program';
 
 export const thermageData: Program = {
   id: "thermage",

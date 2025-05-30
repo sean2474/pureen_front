@@ -1,5 +1,5 @@
-import ScrollReveal from "../ScrollReveal";
-import { Divider } from "../Divider";
+import ScrollReveal from '@/components/ScrollReveal';
+import { Divider } from '@/components/Divider';
 import { ProcessStepsSection } from "@/types/program";
 
 type DeviceProcessStepsProps = Omit<ProcessStepsSection, 'type'> & {
