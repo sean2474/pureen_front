@@ -17,11 +17,11 @@ export const clearToningData: Program = {
       imagePath: "/images/programs/clear-toning/2.png",
     },
     {
-      type: "effects",
+      type: "featureGrid",
       title: "클리어토닝의 작용 원리",
       subtitle: "Clear Toning",
       content: "수분과 유분의 흡수가 가능한 1450mm파장을 이용하여 여드름을 발생시키는 주된 요소인 피지선의 피지분비를 줄여주어 각종 피부 트러블을 개선시케 줍니다.",
-      effects: [
+      features: [
         {
           title: "STEP. 1",
           description: "",
@@ -40,9 +40,9 @@ export const clearToningData: Program = {
       ]
     },
     {
-      type: "effects",
+      type: "featureGrid",
       title: "비정상 피지선이 재배열 되는 과정",
-      effects: [
+      features: [
         {
           title: "STEP. 1",
           description: "치료 부위에 레이저를 조사",
@@ -61,13 +61,13 @@ export const clearToningData: Program = {
       ]
     },
     {
-      type: "recommendations",
+      type: "precautions",
       title: "이런 분들에게 추천합니다.",
-      recommendations: [
-        { number: 1, content: "뾰루지가 자주 생기는 분" },
-        { number: 2, content: "피부결이 울퉁불퉁한 분" },
-        { number: 3, content: "모공 속 검은 피지가 고민인 분" },
-        { number: 4, content: "붉은기가 사라지지 않아 고민인 분" }
+      precautions: [
+        { content: "뾰루지가 자주 생기는 분" },
+        { content: "피부결이 울퉁불퉁한 분" },
+        { content: "모공 속 검은 피지가 고민인 분" },
+        { content: "붉은기가 사라지지 않아 고민인 분" }
       ]
     },
     {

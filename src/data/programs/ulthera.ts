@@ -17,19 +17,19 @@ export const ultheraData: Program = {
       content: "함께 장착된 영상 장치로 피부 타깃층을 볼 수 있습니다. 피부로부터 3-4.5mm 깊이로 초점을 맞추어 쏘게 되면 Connective Tissue라고 불리는 결합조직(SMAS+Dermis+Facia)에 하이프 나이프가 맞게 되며 이 부위에 일련의 열 응고 부위가 만들어집니다. \n만들어진 열 응고 부위에서는 열 반응으로 인해 즉각적인 타이트닝이 일어남과 동시에 상처 치유 과정이 시작됩니다. 상처 치유 과정에서는 사이토킨이라는 물질이 나오게 되는데 이 물질은 결합조직 형성세포(Fibro Blast)를 자격하여 콜라겐을 합성하고 새로운 콜라겐을 만들어냅니다. \n이러한 콜라겐 재생 과정은 주름, 흉터, 리프팅 등의 Skin Rejuvenetion에서 중요한 과정입니다.",
     },
     {
-      type: "recommendations",
+      type: "precautions",
       title: "이런 분들에게 추천합니다.",
-      recommendations: [
-        { number: 1, content: "절개하는 수술 없이 리프팅을 원하시는 분" },
-        { number: 2, content: "턱선의 경계가 처지고 무너지신 분" },
-        { number: 3, content: "피부탄력과 주름이 고민이신 분" },
-        { number: 4, content: "즉각적인 효과와 빠른 일상생활을 원하시는 분" }
+      precautions: [
+        { content: "절개하는 수술 없이 리프팅을 원하시는 분" },
+        { content: "턱선의 경계가 처지고 무너지신 분" },
+        { content: "피부탄력과 주름이 고민이신 분" },
+        { content: "즉각적인 효과와 빠른 일상생활을 원하시는 분" }
       ]
     },
     {
-      type: "effects",
+      type: "featureGrid",
       title: "울쎄라의 작용 원리",
-      effects: [
+      features: [
         {
           title: "STEP. 1",
           description: "피부조직의 변화는 시간이 지나면서 주름과 피부 쳐짐을 일으킵니다.",

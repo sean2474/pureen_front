@@ -12,9 +12,9 @@ export const potenzaData: Program = {
   // TODO: icon 추가하기
   sections: [
     {
-      type: "effects",
+      type: "featureGrid",
       title: "포텐자 레이저의 작용원리",
-      effects: [
+      features: [
         {
           title: "STEP. 1",
           description: "피부와 접촉",
@@ -33,13 +33,13 @@ export const potenzaData: Program = {
       ]
     },
     {
-      type: "recommendations",
+      type: "precautions",
       title: "이런 분들에게 추천합니다.",
-      recommendations: [
-        { number: 1, content: "잔주름이 있어서 고민이신 분" },
-        { number: 2, content: "주름없고 탄력있는 피부를 원하시는 분" },
-        { number: 3, content: "기미 또는 색소 질환을 개선하고 싶으신 분" },
-        { number: 4, content: "여드름, 흉터, 모공을 개선하고 싶으신 분" }
+      precautions: [
+        { content: "잔주름이 있어서 고민이신 분" },
+        { content: "주름없고 탄력있는 피부를 원하시는 분" },
+        { content: "기미 또는 색소 질환을 개선하고 싶으신 분" },
+        { content: "여드름, 흉터, 모공을 개선하고 싶으신 분" }
       ]
     },
 

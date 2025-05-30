@@ -4,7 +4,7 @@ export const agnesData: Program = {
   id: "agnes",
   title: "아그네스",
   subtitle: "트러블의 근본적인 원인,\n피지선을 완벽하게 파괴",
-  heroImage: "/images/programs/아그네스/hero.png",
+  heroImage: "/images/programs/agnes/hero.png",
   description: [
     "아그네스는 미세절연침과 고주파에너지를 이용하는",
     "의료기기로 피지선의 깊이만큼 선택적으로 열을 전달하여",
@@ -49,13 +49,13 @@ export const agnesData: Program = {
           step: 1,
           title: "아크네 핸드피스",
           description: "특수 고안된 미세 절연침으로 피부에 주입하여 피지선만을 선택적으로 제거",
-          image: "/images/programs/아그네스/1.png"
+          image: "/images/programs/agnes/1.png"
         },
         {
           step: 2,
           title: "메티 핸드피스",
           description: "시술 후 남은 잔존물을 효율적으로 압출하도록 고주파로 부드럽게 풀어주는 효과",
-          image: "/images/programs/아그네스/2.png"
+          image: "/images/programs/agnes/2.png"
         }
       ]
     },

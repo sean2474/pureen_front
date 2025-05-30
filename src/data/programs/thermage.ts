@@ -23,11 +23,11 @@ export const thermageData: Program = {
       type: "about",
       title: "써마지 FLX 효과",
       content: "써마지 FLX는 외과적 수술이나 주사 없이 표피를 냉각 시키고 진피 조직에 열을 가해 콜라겐 재생을 촉진시켜 눈가 및 안면상의 주름을 개선 시켜주는 고주파 치료입니다. \n시술 직후에도 즉각적인 변화를 확인할 수 있고 이후에도 피부 진피까지 전달된 열이 지속적으로 콜라겐이 생성해 평균 2-3년간 피부 탄력이 차오르는 느낌을 받을 수 있습니다. (개인차가 있을 수 있음) \n시술 직후엔 약간의 부기가 생길 수 있지만 몇 시간 안에 회복돼 당일 세안/화장을 할 수 있습니다.시술 후 1-2개월에 걸쳐 피부가 지속적으로 좋아지며, 평균 3-4개월 지났을 때 효과가 정점에 이릅니다.",
-      image: "/images/programs/thermage/3.png" // TODO: 다국화 지원할때 이미지 바뀌어야됨
+      image: "/images/programs/thermage/3-kr.png" // 다국화 지원 형식: 3-kr.png, 3-en.png, 3-jp.png
     },
     {
       type: "image",
-      imagePath: "/images/programs/thermage/2.jpg" // TODO: 다국화 지원할때 이미지 바뀌어야됨
+      imagePath: "/images/programs/thermage/2-kr.png" // 다국화 지원 형식: 2-kr.png, 2-en.png, 2-jp.png
     },
     {
       type: "processSteps",

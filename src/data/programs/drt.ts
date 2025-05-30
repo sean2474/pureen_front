@@ -26,10 +26,10 @@ export const drtData: Program = {
       ]
     },
     {
-      type: "effects",
+      type: "featureGrid",
       title: "DRT 레이저의 적용원리",
       subtitle: "Super Fractional",
-      effects: [
+      features: [
         {
           title: "STEP. 1",
           description: "Thermal damage로 콜라겐을 리모델링",

@@ -1,6 +1,3 @@
-// 프로그램 섹션 타입 정의
-
-// 기본 정보 타입
 export interface ProgramInfo {
   id: string;
   title: string;
@@ -9,7 +6,14 @@ export interface ProgramInfo {
   description: string[];
 }
 
-// 각 섹션 타입 정의
+export type HeroSection = {
+  type: 'hero';
+  title: string;
+  subTitle?: string;
+  description: string[] | string;
+  imagePath?: string;
+};
+
 export type AboutSection = {
   type: 'about';
   title: string;
@@ -29,14 +33,6 @@ export type KeyPointsSection = {
   subtitle?: string;
   points: { title?: string; content: string }[];
   bulletStyle?: 'bullet' | 'number' | 'check' | 'none';
-};
-
-export type EffectsSection = {
-  type: 'effects';
-  title: string;
-  subtitle?: string;
-  effects: { title: string; description: string; icon?: string }[];
-  content?: string;
 };
 
 export type FeatureGridSection = {
@@ -114,19 +110,12 @@ export type FaqSection = {
   faqs: { question: string; answer: string }[];
 };
 
-export type RecommendationsSection = {
-  type: 'recommendations';
-  title: string;
-  recommendations: { number?: number; content: string }[];
-  cards?: { id: string; title: string; image: string }[];
-};
-
 // 프로그램 섹션 Union 타입
 export type ProgramSection = 
+  | HeroSection
   | AboutSection
   | ImageSection
   | KeyPointsSection
-  | EffectsSection
   | FeatureGridSection
   | ProcessStepsSection
   | TreatmentStepsSection
@@ -135,8 +124,7 @@ export type ProgramSection =
   | ComparisonTableSection
   | BeforeAfterSection
   | PrecautionsSection
-  | FaqSection
-  | RecommendationsSection;
+  | FaqSection;
 
 // 프로그램 데이터 타입 (기본 정보 + 섹션 리스트)
 export type Program = ProgramInfo & {

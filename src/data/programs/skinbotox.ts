@@ -37,14 +37,14 @@ export const skinBotoxData: Program = {
       ]
     },
     {
-      type: "recommendations",
+      type: "precautions",
       title: "이런 분들에게 추천합니다.",
-      recommendations: [
-        { number: 1, content: "이마, 눈가, 미간에 생긴 잔주름이 고민이신 분" },
-        { number: 2, content: "탄력이 떨어지고, 처지는 피부가 고민이신 분" },
-        { number: 3, content: "넓은 모공과 거친 피부결을 개선하고 싶으신 분" },
-        { number: 4, content: "사각턱과 늘어지고 처진피부가 고민이신 분" },
-        { number: 5, content: "칙칙하고 거뭇한 피부톤과 다크써클이 고민이신 분" }
+      precautions: [
+        { content: "이마, 눈가, 미간에 생긴 잔주름이 고민이신 분" },
+        { content: "탄력이 떨어지고, 처지는 피부가 고민이신 분" },
+        { content: "넓은 모공과 거친 피부결을 개선하고 싶으신 분" },
+        { content: "사각턱과 늘어지고 처진피부가 고민이신 분" },
+        { content: "칙칙하고 거뭇한 피부톤과 다크써클이 고민이신 분" }
       ]
     },
     // TODO: 이미지 추가

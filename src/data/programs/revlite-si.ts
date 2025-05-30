@@ -4,7 +4,7 @@ export const revliteSiData: Program = {
   id: "revlite-si",
   title: "레블라이트SI",
   subtitle: "기미, 잡티, 색소질환을 한 번에 치료하는 멀티 레이저",
-  heroImage: "/images/programs/레블라이트-si/Revlite_Device_New_GUI.png",
+  heroImage: "/images/programs/revlite-si/Revlite_Device_New_GUI.png",
   description: [
     "레블라이트SI 레이저토닝은 기미, 잡티, 색소질환 등을 한 번에 치료 할 수 있는 멀티 레이저 입니다.",
     "레이저 빛이 피부조직에 노출되는 시간을 짧게 만들어 피부조직의 손상을 줄이고 일상생활에 지장을 주지 않는 레이저이며,",
@@ -17,23 +17,23 @@ export const revliteSiData: Program = {
       content: "레블라이트SI 레이저 토닝은 기존 레블라이트 레이저 토닝의 업그레이드 버전으로 기미, 잡티, 색소질환, 문신 등을 한번에 치료할 수 있는 신개념 멀티 시술입니다. \n레이저 빛이 피부 조직에 노출되는 시간을 아주 짧게 만들어 피부 조직의 손상을 최소화하여 부작용이 없고 생활에 지장을 주지 않는 안전한 시술입니다.",
     },
     {
-      type: "effects",
+      type: "featureGrid",
       title: "레블라이트SI 원리",
-      effects: [
+      features: [
         {
           title: "STEP. 1",
           description: "레블라이트 SI 레이저로 피부 깊숙한 곳까지 조사합니다.",
-          icon: "/images/programs/레블라이트-si/1.png"
+          icon: "/images/programs/revlite-si/1.png"
         },
         {
           title: "STEP. 2",
           description: "멜라닌을 타겟해 피부 표피층과 진피층 깊숙한 곳의 색소까지 짧은시간에 고에너지로 잘게 부숩니다.",
-          icon: "/images/programs/레블라이트-si/2.png"
+          icon: "/images/programs/revlite-si/2.png"
         },
         {
           title: "STEP. 3",
           description: "잘게 부수어진 색소는 몸 속에서 흡수 및 배출되어 없어지게 됩니다.",
-          icon: "/images/programs/레블라이트-si/3.png"
+          icon: "/images/programs/revlite-si/3.png"
         }
       ]
     },
@@ -66,7 +66,7 @@ export const revliteSiData: Program = {
       title: "레블라이트 SI 인피니트 핸드피스",
       subtitle: "따라 올 수 없는 정교함",
       content: "레블라이트 SI에 새롭게 장착된 스마트 인피니트 핸드피스는\n0.1mm 단위로 레이저 빔 스팟 크기를 조절 할 수 있습니다. 더욱 스마트해지고 정교해진 핸드피스로\n보다 더 확실하고 정교한 시술을 가능하게 합니다.",
-      imagePath: "/images/programs/레블라이트-si/핸드피스.png"
+      imagePath: "/images/programs/revlite-si/핸드피스.png"
     },
     {
       type: "faq",

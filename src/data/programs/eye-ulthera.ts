@@ -17,27 +17,30 @@ export const eyeUltheraData: Program = {
     },
     // TODO: 이미지 추가
     {
-      type: "effects",
+      type: "featureGrid",
       title: "아이울쎄라 3가지 효과",
-      effects: [
+      features: [
         { 
           title: "01 비수술 눈 밑 지방제거", 
-          description: ""
+          description: "",
+          icon: ""
         },
         { 
           title: "02 눈썹 리프팅 효과", 
-          description: ""
+          description: "",
+          icon: ""
         },
         { 
           title: "03 눈가 주름 개선", 
-          description: ""
+          description: "",
+          icon: ""
         }
       ]
     },
     {
-      type: "effects",
+      type: "featureGrid",
       title: "울쎄라의 작용 원리",
-      effects: [
+      features: [
         {
           title: "STEP. 1",
           description: "피부조직의 변화는 시간이 지나면서 주름과 피부 쳐짐을 일으킵니다.",
@@ -56,15 +59,15 @@ export const eyeUltheraData: Program = {
       ]
     },
     {
-      type: "recommendations",
+      type: "precautions",
       title: "이런 분들에게 추천합니다.",
-      recommendations: [
-        { number: 1, content: "눈가에 주름이 많아 고민이신 분들" },
-        { number: 2, content: "눈밑 지방이 많아 다크써클이 심하신 분들" },
-        { number: 3, content: "눈꺼풀이 얇아 잔주름이 있어서 고민이신 분들" },
-        { number: 4, content: "눈꺼풀에 힘이 없어서 쳐지신 분들" },
-        { number: 5, content: "수술 없이 간편하게 어려보이고 싶으신 분들" },
-        { number: 6, content: "탄력없는 눈가가 고민이신 분들" }
+      precautions: [
+        { content: "눈가에 주름이 많아 고민이신 분들" },
+        { content: "눈밑 지방이 많아 다크써클이 심하신 분들" },
+        { content: "눈꺼풀이 얇아 잔주름이 있어서 고민이신 분들" },
+        { content: "눈꺼풀에 힘이 없어서 쳐지신 분들" },
+        { content: "수술 없이 간편하게 어려보이고 싶으신 분들" },
+        { content: "탄력없는 눈가가 고민이신 분들" }
       ]
     },
     {

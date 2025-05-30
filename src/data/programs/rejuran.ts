@@ -49,14 +49,14 @@ export const rejuranData: Program = {
       ]
     },
     {
-      type: "recommendations",
+      type: "precautions",
       title: "이런 분들에게 추천합니다.",
-      recommendations: [
-        { number: 1, content: "노화로 감소된 피부탄력을 되찾고 싶으신 분" },
-        { number: 2, content: "피지분비 감소, 안면 홍조 개선이 필요하신 분" },
-        { number: 3, content: "보톡스나 필러로도 해결이 어려운 피부 문제의 개선을 원하시는 분" },
-        { number: 4, content: "레이저 시술이 부담스러우신 분" },
-        { number: 5, content: "얼굴 전체의 탄력 증대를 원하시는 분" }
+      precautions: [
+        { content: "노화로 감소된 피부탄력을 되찾고 싶으신 분" },
+        { content: "피지분비 감소, 안면 홍조 개선이 필요하신 분" },
+        { content: "보톡스나 필러로도 해결이 어려운 피부 문제의 개선을 원하시는 분" },
+        { content: "레이저 시술이 부담스러우신 분" },
+        { content: "얼굴 전체의 탄력 증대를 원하시는 분" }
       ]
     },
     // TODO: 이미지 추가

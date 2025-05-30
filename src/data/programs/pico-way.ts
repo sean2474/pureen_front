@@ -20,9 +20,9 @@ export const picoWayData: Program = {
       ]
     },
     {
-      type: "effects",
+      type: "featureGrid",
       title: "문신제거 시술 방식",
-      effects: [
+      features: [
         {
           title: "STEP. 1",
           description: "시술 전 문신 잉크를 확인 후 시술 부위에 연고 마취 크림을 도포 후 약 20~30분 대기합니다.",

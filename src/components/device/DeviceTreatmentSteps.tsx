@@ -66,7 +66,7 @@ export const DeviceTreatmentSteps: React.FC<DeviceTreatmentStepsProps> = ({
                     src={step.imagePath || step.image || ''}
                     alt={`Step ${step.step}: ${step.title}`}
                     fill
-                    className="object-cover border rounded-lg border-subfont/30"
+                    className="object-contain border rounded-lg border-subfont/30"
                   />
                 </div>
               </ScrollReveal>
