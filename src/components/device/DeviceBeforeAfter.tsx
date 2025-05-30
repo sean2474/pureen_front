@@ -56,7 +56,7 @@ export const DeviceBeforeAfter: React.FC<DeviceBeforeAfterProps> = ({
         
         <div className="space-y-12">
           {items.map((item, index) => (
-            <div key={index} className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div key={index} className="grid grid-cols-2 gap-8">
               {/* Before */}
               <ScrollReveal side='left' delay={`${index * 100 + 300}ms`}>
                 <div className="flex flex-col space-y-4">

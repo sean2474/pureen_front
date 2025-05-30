@@ -12,7 +12,7 @@ export default async function HomePage() {
         <NaverMap />
       </div>
 
-      <div className="w-full mx-2 mb-14 lg:mx-0 lg:mb-0 pt-16 lg:pt-44 lg:w-1/2 h-full flex flex-col px-10 items-center justify-center break-keep">
+      <div className="w-full mx-2 mb-14 lg:mx-0 lg:mb-0 pt-16 lg:pt-44 lg:w-1/2 h-full flex flex-col px-10 items-center justify-center">
         <section className="w-3/4 min-w-96 h-full flex flex-col justify-center gap-3">
           {/* 오시는 길 */}
           <div className="text-3xl leading-tight">

@@ -127,7 +127,7 @@ export default function HeroSlider() {
           <div
             key={index}
             className={`
-              absolute w-full h-full top-0 left-0 break-keep text-balance
+              absolute w-full h-full top-0 left-0a text-balance
               transition-opacity duration-700 bg-cover bg-no-repeat bg-center lg:bg-right
               ${isActive ? "opacity-100 z-10" : "opacity-0 z-0"}
             `}

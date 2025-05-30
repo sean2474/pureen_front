@@ -247,7 +247,7 @@ export const Header = () => {
         </div>
 
         {/* 우측: 언어 스위치 + 로그인 */}
-        <div className="hidden lg:flex items-center justify-end gap-4">
+        <div className="fixed right-[90px] top-2 lg:static flex items-center justify-end">
           <LanguageBtn />
           {/* <UserBtn /> */}
         </div>

@@ -48,11 +48,11 @@ body {
 }
 
 .paragraph {
-  @apply leading-snug break-keep text-base text-balance
+  @apply leading-snug text-base text-balance
 }
 
 .paragraph-sm {
-  @apply leading-snug break-keep text-xs lg:text-sm text-balance
+  @apply leading-snug text-xs lg:text-sm text-balance
 }
 
 @layer components {

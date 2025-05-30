@@ -37,7 +37,7 @@ export default async function Page({
   };
 
   return (
-    <div className={`mt-20 text-balance ${locale !== "jp" && "break-keep"}`}>
+    <div className={`mt-20 text-balance`}>
       <DeviceHero
         title={programInfo.title}
         subTitle={programInfo.subtitle}

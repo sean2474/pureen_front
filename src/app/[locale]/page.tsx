@@ -52,7 +52,7 @@ export default async function HomePage() {
                   <div className="text-3xl">
                     {t("home.banner1Title")}
                   </div>
-                  <div className="text-sm text-balance text-center leading-snug break-keep w-11/12">
+                  <div className="text-sm text-balance text-center leading-snug w-11/12">
                     {t("home.banner1Description")}
                   </div>
                   <div className="border border-white rounded px-3 py-1 mt-3 group-hover:bg-white group-hover:text-font transition-all duration-500">
@@ -79,7 +79,7 @@ export default async function HomePage() {
                   <div className="text-3xl">
                     {t("home.banner2Title")}
                   </div>
-                  <div className="text-sm text-balance text-center leading-snug break-keep w-11/12">
+                  <div className="text-sm text-balance text-center leading-snug w-11/12">
                     {t("home.banner2Description")}
                   </div>
                   <div className="border border-white rounded px-3 py-1 mt-3 group-hover:bg-white group-hover:text-font transition-all duration-500">
@@ -159,7 +159,7 @@ export default async function HomePage() {
           <NaverMap />
         </div>
         <div className="w-full lg:w-1/2 h-full flex flex-col px-10 items-center justify-center">
-          <section className="w-1/2 min-w-96 h-full flex flex-col justify-center gap-1 p-2 px-4 break-keep">
+          <section className="w-1/2 min-w-96 h-full flex flex-col justify-center gap-1 p-2 px-4">
             <div className="text-lg lg:text-xl mt-10">
               {t("home.pureSkinGreen")}
             </div>

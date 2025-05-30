@@ -31,8 +31,8 @@ export const DeviceSpecialFeature: React.FC<DeviceSpecialFeatureProps> = ({
   bgColor = "bg-beige-50"
 }) => {
   const imageComponent = imagePath ? (
-    <div className="md:w-1/2">
-      <ScrollReveal side={imagePosition} className="relative w-full h-96 md:h-[500px]">
+    <div className="w-full md:w-1/2">
+      <ScrollReveal side={imagePosition} className="relative w-full h-[500px] md:h-[500px]">
         <Image 
           src={imagePath} 
           alt={imageAlt || `${title} image`}

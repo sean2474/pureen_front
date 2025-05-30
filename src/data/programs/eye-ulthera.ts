@@ -110,7 +110,7 @@ export const eyeUltheraDataEN: Program = {
     },
     {
       type: "featureGrid",
-      title: "Ulthera Action Principles",
+      title: "Ulthera Treatment Steps",
       features: [
         {
           title: "STEP. 1",

@@ -28,7 +28,7 @@ export default async function HomePage({
   return (
     <main>
       {/* Banner */}
-      <section className="bg-white relative break-keep text-balance w-full h-svh overflow-hidden">
+      <section className="bg-white relative text-balance w-full h-svh overflow-hidden">
         <div className="bg-[url('/intro/banner-1-mb.jpg')] md:bg-[url('/intro/banner.jpg')] bg-cover bg-no-repeat bg-left md:bg-right absolute w-full h-full top-8 left-0">
           <div className="ml-10 lg:ml-40 h-full max-w-72 w-1/2 lg:w-auto flex flex-col items-start justify-center gap-2 lg:gap-4">
             <ScrollReveal side="right" className="subtitle">

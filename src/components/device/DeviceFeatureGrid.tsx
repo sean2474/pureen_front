@@ -33,10 +33,19 @@ export const DeviceFeatureGrid: React.FC<DeviceFeatureGridProps> = ({
 }) => {
   const getColumnClass = () => {
     switch (columns) {
-      case 2: return "grid-cols-1 sm:grid-cols-2";
-      case 3: return "grid-cols-1 sm:grid-cols-2 md:grid-cols-3";
-      case 4: return "grid-cols-1 sm:grid-cols-2 md:grid-cols-4";
-      default: return "grid-cols-1 sm:grid-cols-2 md:grid-cols-3";
+      case 2: return "grid-cols-2";
+      case 3: return "grid-cols-2 md:grid-cols-3";
+      case 4: return "grid-cols-3 md:grid-cols-4";
+      default: return "grid-cols-2 md:grid-cols-3";
+    }
+  };
+
+  const getWidthClass = () => {
+    switch (columns) {
+      case 2: return "w-[40%]";
+      case 3: return "w-[40%] lg:w-[30%]";
+      case 4: return "md:w-[40%] lg:w-[24%]";
+      default: return "md:w-[40%] lg:w-[32%]";
     }
   };
 
@@ -68,15 +77,13 @@ export const DeviceFeatureGrid: React.FC<DeviceFeatureGridProps> = ({
           <Divider delay="200ms" />
         </div>
 
-        
-        
-        <div className={`grid ${getColumnClass()} gap-6 md:gap-8`}>
+        <div className={`flex flex-wrap justify-center gap-6 md:gap-8`}>
           {features.map((feature, index) => (
-            <ScrollReveal 
-              key={index} 
-              side='left'
+            <ScrollReveal
+              key={index}
+              side="left"
               delay={`${index * 100 + 300}ms`}
-              className={`p-6 rounded-lg text-center flex flex-col items-center text-font ${bgColor === "bg-background" ? "bg-secondary" : "border border-subfont/40"}`}
+              className={`${getWidthClass()} p-6 rounded-lg text-center flex flex-col items-center text-font ${bgColor === "bg-background" ? "bg-secondary" : "border border-subfont/40"}`}
             >
               {feature.image && (
                 <div className="w-48 h-48 mb-4 relative rounded-full overflow-hidden">

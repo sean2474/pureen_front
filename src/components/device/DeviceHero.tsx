@@ -59,7 +59,7 @@ export const DeviceHero: React.FC<DeviceHeroProps> = ({
         </div>
         {imagePath && (
           <div className="md:w-1/2 flex justify-center md:justify-start">
-            <ScrollReveal className="relative h-[500px] md:w-96 md:h-96">
+            <ScrollReveal className="relative h-[300px] w-[300px] md:w-96 md:h-96">
               <Image 
                 src={imagePath} 
                 alt={`${title} Device`}

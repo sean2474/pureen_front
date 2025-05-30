@@ -23,7 +23,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
   return (
     <html lang={locale}>
       <FirebaseProvider>
-      <body className="antialiased">
+      <body className={`antialiased ${locale !== "jp" ? "break-keep" : "break-all"}`}>
         <NextIntlClientProvider messages={messages}>
           <Header /> 
           {children}
