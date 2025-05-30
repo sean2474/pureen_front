@@ -1,6 +1,6 @@
-import { Program } from "@/types/program";
+import { Program, ProgramWithLanguage } from "@/types/program";
 
-export const picoWayData: Program = {
+export const picoWayDataKR: Program = {
   id: "pico-way",
   title: "피코웨이 PicoWay",
   subtitle: "미국 FDA 승인 차세대 레이저 문신 제거 솔루션",
@@ -53,3 +53,153 @@ export const picoWayData: Program = {
     }
   ]
 };
+
+export const picoWayDataEN: Program = {
+  id: "pico-way",
+  title: "PicoWay",
+  subtitle: "Next-Generation FDA-Approved Laser Tattoo Removal",
+  heroImage: "https://lh7-rt.googleusercontent.com/docsz/AD_4nXcfaJhBdakTCTmK7HAVvdvbynakDJqcwR5G72g0cKBEqJplFUxvS3uCO9nwSajBCnz7Ly0gY0TrPVvvQkFZkstWeeDp8OTThRZJeKHxRukIHeVnn4uh4CTfecepcOIpFTMVpOuYxA?key=CQz3hROyl6yXJM-AEPEu-NdB",
+  description: [
+    "PicoWay is the next-generation laser tattoo removal system approved by the U.S. FDA. It delivers energy in ultra-short picosecond pulses to the targeted ink particles, shattering them into tiny fragments that the body can naturally clear."
+  ],
+  sections: [
+    {
+      type: "keyPoints",
+      title: "Why PicoWay Is Different",
+      points: [
+        {
+          title: "Fewer Sessions",
+          content: "FDA-approved for a wide range of tattoo inks, PicoWay achieves excellent clearance in fewer treatments."
+        },
+        {
+          title: "Fast Results",
+          content: "High-energy picosecond pulses fragment ink into microscopic particles for quicker removal by the lymphatic system."
+        },
+        {
+          title: "Minimized Risk",
+          content: "Ultra-short pulses optimize energy delivery to ink while reducing thermal damage to surrounding skin."
+        },
+        {
+          title: "Enhanced Comfort",
+          content: "Picosecond pulse duration significantly reduces treatment discomfort."
+        }
+      ]
+    },
+    {
+      type: "featureGrid",
+      title: "Tattoo Removal Procedure",
+      features: [
+        {
+          title: "STEP. 1",
+          description:
+            "Clean and assess the tattoo, then apply topical anesthetic cream for 20–30 minutes before treatment.",
+          icon:
+            "https://lh7-rt.googleusercontent.com/docsz/AD_4nXcwZKcon_AVS4gI6N592h-sQ2WlrS4VYTMb8d0H49YmoIjuHdrDqy7z7EuacfFuuLAmx2_ipEOP_1y7pru5Rcdv95-e-IBTi4USJq2JgXHPLqDFViKQO9od6RsSGPZ-AJepCykP8Q?key=CQz3hROyl6yXJM-AEPEu-NdB"
+        },
+        {
+          title: "STEP. 2",
+          description:
+            "The handpiece delivers high-precision, high-energy picosecond pulses to the ink particles, producing a photoacoustic effect.",
+          icon:
+            "https://lh7-rt.googleusercontent.com/docsz/AD_4nXeFz3HeEZbVAIjCbs4uRa6sK4XM_Or_uGdH2EQWJV_BcHwpsvgQS140zlH3HBcA28eiSVOcIt5MVxYKM3hnTEfXD3dZ3IFy6w8tGWLH2lz440Xy1-FYQr-xxmLH-rxjM8G-MZE9Qg?key=CQz3hROyl6yXJM-AEPEu-NdB"
+        },
+        {
+          title: "STEP. 3",
+          description:
+            "Pulsed energy shatters ink into tiny fragments that the body gradually clears through natural processes.",
+          icon:
+            "https://lh7-rt.googleusercontent.com/docsz/AD_4nXc4y0DJ5PkLQYgSHcFedSK_aYuGMX9hvBMyGwQHAZtGLlbYHhsW-toOKd0AqUN8nxLoyYsMxqqgBmBI1zX7tr7udb9JmiEhIscONDtEE1osWXHZdLi9rqDy81ACxvArsardWzc6zA?key=CQz3hROyl6yXJM-AEPEu-NdB"
+        }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "Post-Treatment Care",
+      precautions: [
+        { content: "Keep the treated area clean and avoid irritation." },
+        { content: "Protect it from friction and allow it to rest." },
+        { content: "Avoid direct sun exposure for 2 weeks; apply broad-spectrum SPF diligently." },
+        { content: "If prescribed medications, follow your physician’s instructions." },
+        { content: "Contact your clinic if redness, swelling, or itching worsens or persists." }
+      ]
+    }
+  ]
+};
+
+export const picoWayDataJP: Program = {
+  id: "pico-way",
+  title: "ピコウェイ",
+  subtitle: "FDA承認の次世代レーザータトゥー除去ソリューション",
+  heroImage: "https://lh7-rt.googleusercontent.com/docsz/AD_4nXcfaJhBdakTCTmK7HAVvdvbynakDJqcwR5G72g0cKBEqJplFUxvS3uCO9nwSajBCnz7Ly0gY0TrPVvvQkFZkstWeeDp8OTThRZJeKHxRukIHeVnn4uh4CTfecepcOIpFTMVpOuYxA?key=CQz3hROyl6yXJM-AEPEu-NdB",
+  description: [
+    "ピコウェイは米国FDA承認の次世代タトゥー除去レーザーです。ピコ秒（1兆分の1秒）という極短パルスでインク粒子にエネルギーを届け、微細化した粒子を体が自然に排出します。"
+  ],
+  sections: [
+    {
+      type: "keyPoints",
+      title: "ピコウェイの特長",
+      points: [
+        {
+          title: "施術回数の減少",
+          content: "さまざまなタトゥーインクにFDA承認を取得し、少ない回数で効果的に除去できます。"
+        },
+        {
+          title: "迅速な効果",
+          content: "高出力のピコ秒パルスがインクを細かく破砕し、リンパ系による排出を促進します。"
+        },
+        {
+          title: "リスク最小化",
+          content: "超短パルスが皮膚への熱ダメージを抑えつつ、インクへのエネルギー伝達を最適化します。"
+        },
+        {
+          title: "痛みの軽減",
+          content: "ピコ秒パルスにより施術中の不快感が大幅に低減されます。"
+        }
+      ]
+    },
+    {
+      type: "featureGrid",
+      title: "タトゥー除去手順",
+      features: [
+        {
+          title: "STEP. 1",
+          description:
+            "施術前にタトゥー部位を清潔にし、局所麻酔クリームを20〜30分塗布します。",
+          icon:
+            "https://lh7-rt.googleusercontent.com/docsz/AD_4nXcwZKcon_AVS4gI6N592h-sQ2WlrS4VYTMb8d0H49YmoIjuHdrDqy7z7EuacfFuuLAmx2_ipEOP_1y7pru5Rcdv95-e-IBTi4USJq2JgXHPLqDFViKQO9od6RsSGPZ-AJepCykP8Q?key=CQz3hROyl6yXJM-AEPEu-NdB"
+        },
+        {
+          title: "STEP. 2",
+          description:
+            "ハンドピースが高精度かつ高エネルギーピコ秒パルスを照射し、インク粒子を破砕します。",
+          icon:
+            "https://lh7-rt.googleusercontent.com/docsz/AD_4nXeFz3HeEZbVAIjCbs4uRa6sK4XM_Or_uGdH2EQWJV_BcHwpsvgQS140zlH3HBcA28eiSVOcIt5MVxYKM3hnTEfXD3dZ3IFy6w8tGWLH2lz440Xy1-FYQr-xxmLH-rxjM8G-MZE9Qg?key=CQz3hROyl6yXJM-AEPEu-NdB"
+        },
+        {
+          title: "STEP. 3",
+          description:
+            "破砕されたインク粒子は微細化され、体の自然なプロセスで徐々に排出されます。",
+          icon:
+            "https://lh7-rt.googleusercontent.com/docsz/AD_4nXc4y0DJ5PkLQYgSHcFedSK_aYuGMX9hvBMyGwQHAZtGLlbYHhsW-toOKd0AqUN8nxLoyYsMxqqgBmBI1zX7tr7udb9JmiEhIscONDtEE1osWXHZdLi9rqDy81ACxvArsardWzc6zA?key=CQz3hROyl6yXJM-AEPEu-NdB"
+        }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "施術後のケア",
+      precautions: [
+        { content: "治療部位を清潔に保ち、刺激を避けてください。" },
+        { content: "摩擦を避け、安静に過ごしてください。" },
+        { content: "2週間は直射日光を避け、SPF入り日焼け止めをしっかり塗布してください。" },
+        { content: "処方薬があれば医師の指示に従ってください。" },
+        { content: "発赤、腫れ、かゆみが悪化する場合はクリニックへご連絡ください。" }
+      ]
+    }
+  ]
+};
+
+export const picoWayData: ProgramWithLanguage = new Map([
+  ["kr", picoWayDataKR],
+  ["en", picoWayDataEN],
+  ["jp", picoWayDataJP],
+]);

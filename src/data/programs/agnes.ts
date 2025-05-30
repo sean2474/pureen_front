@@ -1,6 +1,6 @@
-import { Program } from '@/types/program';
+import { Program, ProgramWithLanguage } from '@/types/program';
 
-export const agnesData: Program = {
+export const agnesDataKR: Program = {
   id: "agnes",
   title: "아그네스",
   subtitle: "트러블의 근본적인 원인,\n피지선을 완벽하게 파괴",
@@ -112,3 +112,261 @@ export const agnesData: Program = {
     }
   ]
 };
+
+export const agnesDataEN: Program = {
+  id: "agnes",
+  title: "Agnes",
+  subtitle: "Completely destroy sebaceous glands",
+  heroImage: "/images/programs/agnes/hero.png",
+  description: [
+    "Agnes is a state-of-the-art medical device that uses insulated micro-needles and radiofrequency energy to deliver heat selectively to the depth of the sebaceous glands,",
+    "sparing almost all of the surrounding normal tissue (epidermis), and permanently destroying only the problematic glands.",
+  ],
+  sections: [
+    {
+      type: "about",
+      title: "What Is Agnes?",
+      subtitle: "AGNES Laser",
+      content:
+        "Approved by the Korean Food & Drug Administration (KFDA), Agnes has proven safety and efficacy.\n" +
+        "It protects the skin surface while selectively targeting and destroying only the problematic sebaceous glands,\n" +
+        "reducing the number of sessions needed and enhancing patient-centered outcomes.\n" +
+        "There is minimal post-treatment dryness or sensitivity, so side effects are virtually nonexistent."
+    },
+    {
+      type: "keyPoints",
+      title: "Fundamental Acne Treatment",
+      points: [
+        {
+          title: "Low Recurrence Rate",
+          content:
+            "A specially designed insulated micro-needle is inserted into the skin to selectively remove only the targeted glands."
+        },
+        {
+          title: "Proven Safety",
+          content: "Equipment is KFDA-approved and CE-certified in Europe."
+        },
+        {
+          title: "Time & Cost Savings",
+          content:
+            "Satisfactory results can often be achieved in just 1-3 sessions, dramatically reducing both time and cost by lowering recurrence."
+        },
+        {
+          title: "Minimal Discomfort",
+          content:
+            "Because there is almost no dryness or sensitivity immediately post-treatment, patients can return to daily life with no downtime."
+        }
+      ],
+      bulletStyle: "none"
+    },
+    {
+      type: "treatmentSteps",
+      title: "Dual Handpieces for Precision",
+      steps: [
+        {
+          step: 1,
+          title: "Acne Handpiece",
+          description:
+            "Delivers RF energy via an insulated micro-needle to selectively ablate targeted sebaceous glands.",
+          image: "/images/programs/agnes/1.png"
+        },
+        {
+          step: 2,
+          title: "Medi Handpiece",
+          description:
+            "Uses radiofrequency to gently loosen and express any residual debris after the initial ablation.",
+          image: "/images/programs/agnes/2.png"
+        }
+      ]
+    },
+    {
+      type: "featureGrid",
+      title: "How Agnes Works",
+      columns: 2,
+      features: [
+        {
+          title: "Acne Handpiece",
+          description:
+            "An insulated micro-needle delivers radiofrequency (RF) energy to selectively eliminate specific sebaceous glands prone to inflammation.",
+          icon: "/images/programs/agnes/principle-1-en.png"
+        },
+        {
+          title: "Insulated Needle",
+          description:
+            "The insulated needle prevents epidermal irritation or burns, ensuring a safe and effective treatment.",
+          icon: "/images/programs/agnes/principle-2-en.png"
+        }
+      ]
+    },
+    {
+      type: "faq",
+      title: "Agnes Q&A",
+      faqs: [
+        {
+          question: "How many sessions are needed?",
+          answer:
+            "Typically, a second treatment follows 1-2 months after the first. If acne recurs after several months, a third session may be recommended."
+        },
+        {
+          question: "How much pain can I expect?",
+          answer:
+            "Pain tolerance varies, but with topical anesthesia applied beforehand, you should feel only a mild stinging. Redness and warmth may occur immediately after."
+        },
+        {
+          question: "Will destroying glands dry out my skin?",
+          answer:
+            "The face has tens of thousands of glands; targeting only a few hundred problematic ones won’t cause dryness. Normal oil regulation remains intact, and you may even see improved skin texture and elasticity from collagen regeneration."
+        },
+        {
+          question: "Is acne truly non-recurring?",
+          answer:
+            "Redness and warmth subside within about a week, and you can assess results after one month. Acne outside the treated area can still occur, so follow-up treatments every 1–2 months are advised. On average, three sessions effectively control acne and recurrence."
+        }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "Post-Treatment Precautions",
+      precautions: [
+        { content: "Expect some swelling and redness for 2-3 days post-treatment." },
+        { content: "Avoid saunas, steam rooms, and strenuous exercise for about a week." },
+        { content: "Apply ample moisturizer if you experience tightness or dryness." },
+        { content: "Protect from UV exposure and apply sunscreen diligently." },
+        { content: "Do not use scrubs or exfoliants on the treated area." }
+      ]
+    }
+  ]
+};
+
+export const agnesDataJP: Program = {
+  id: "agnes",
+  title: "アグネス",
+  subtitle: "トラブルの根本原因にアプローチし、\n皮脂腺を完全に破壊",
+  heroImage: "/images/programs/agnes/hero.png",
+  description: [
+    "アグネスは絶縁マイクロニードルと高周波エネルギーを使用する",
+    "最先端の医療機器で、皮脂腺の深部に選択的に熱を届け、",
+    "ほとんどの正常組織（表皮層）を傷つけることなく、",
+    "問題のある皮脂腺のみを永久に破壊します。"
+  ],
+  sections: [
+    {
+      type: "about",
+      title: "アグネスとは？",
+      subtitle: "AGNESレーザー",
+      content:
+        "韓国食品医薬品安全処（KFDA）承認の機器で、安全性と効果が実証されています。\n" +
+        "皮膚表面を保護しながら、トラブルの原因となる皮脂腺のみを選択的に破壊し、\n" +
+        "施術回数を減らして効果を高める患者中心の施術です。\n" +
+        "施術後の乾燥や敏感症はほとんど現れず、副作用もほぼありません。"
+    },
+    {
+      type: "keyPoints",
+      title: "根本的なにきび治療",
+      points: [
+        {
+          title: "再発率の低い治療",
+          content:
+            "特殊設計の絶縁マイクロニードルを皮膚に挿入し、特定の皮脂腺のみを選択的に除去します。"
+        },
+        {
+          title: "安全性実証済み",
+          content: "KFDA承認およびヨーロッパCE認証を取得した機器です。"
+        },
+        {
+          title: "時間とコストの節約",
+          content:
+            "平均1～3回の施術で満足できる効果が得られ、再発が大幅に減るため、時間と費用を節約できます。"
+        },
+        {
+          title: "負担感が少ない",
+          content:
+            "施術直後の乾燥や敏感感がほとんどないため、ダウンタイムなく日常生活に戻れます。"
+        }
+      ],
+      bulletStyle: "none"
+    },
+    {
+      type: "treatmentSteps",
+      title: "2つのハンドピースで確実に",
+      steps: [
+        {
+          step: 1,
+          title: "アクネハンドピース",
+          description:
+            "絶縁マイクロニードルを用いてRFエネルギーをターゲット皮脂腺に選択的に照射します。",
+          image: "/images/programs/agnes/1.png"
+        },
+        {
+          step: 2,
+          title: "メディハンドピース",
+          description:
+            "初期破壊後の残留物を高周波で優しく緩め、効率的に除去します。",
+          image: "/images/programs/agnes/2.png"
+        }
+      ]
+    },
+    {
+      type: "featureGrid",
+      title: "アグネスの原理",
+      columns: 2,
+      features: [
+        {
+          title: "アクネハンドピース",
+          description:
+            "絶縁マイクロニードルを注入し、高周波（RF）エネルギーで炎症を繰り返す特定の皮脂腺のみを選択的に破壊します。",
+          icon: "/images/programs/agnes/principle-1-jp.png"
+        },
+        {
+          title: "絶縁ニードル",
+          description:
+            "絶縁ニードルにより表皮への刺激や火傷を防ぎ、安全かつ効果的に治療できます。",
+          icon: "/images/programs/agnes/principle-2-jp.png"
+        }
+      ]
+    },
+    {
+      type: "faq",
+      title: "アグネス Q&A",
+      faqs: [
+        {
+          question: "施術は何回くらい必要ですか？",
+          answer:
+            "通常、1回目の施術から1～2ヶ月後に2回目を行います。数ヶ月後に再発した場合は3回目をおすすめします。"
+        },
+        {
+          question: "痛みはどの程度ですか？",
+          answer:
+            "個人差はありますが、麻酔クリームを塗布してから施術するため、軽いチクチク感程度です。施術直後は赤みや熱感が生じることがあります。"
+        },
+        {
+          question: "皮脂腺を破壊すると肌が乾燥しませんか？",
+          answer:
+            "顔には何万もの皮脂腺があるため、数百個を治療しても乾燥しません。正常な皮脂調整は保たれ、コラーゲン再生により肌質や弾力が改善されます。"
+        },
+        {
+          question: "本当に再発しなくなりますか？",
+          answer:
+            "施術後1週間ほどで赤みや熱感は消え、1ヶ月程度で効果を実感できます。施術部位以外ににきびができることもあるため、1～2ヶ月間隔で継続的な施術をおすすめします。平均3回の施術で効果的に再発を抑制します。"
+        }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "施術後の注意事項",
+      precautions: [
+        { content: "施術後2～3日程度は腫れや赤みが出る場合があります。" },
+        { content: "施術後1週間程度はサウナ・蒸し風呂・激しい運動を避けてください。" },
+        { content: "肌のつっぱりや乾燥を感じたら、十分に保湿クリームを塗ってください。" },
+        { content: "紫外線はできるだけ避け、日焼け止めをしっかり塗ってください。" },
+        { content: "施術部位へのスクラブやピーリングは避けてください。" }
+      ]
+    }
+  ]
+};
+
+export const agnesData: ProgramWithLanguage = new Map([
+  ["kr", agnesDataKR],
+  ["en", agnesDataEN],
+  ["jp", agnesDataJP],
+]);

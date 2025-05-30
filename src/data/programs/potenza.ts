@@ -1,6 +1,6 @@
-import { Program } from "@/types/program";
+import { Program, ProgramWithLanguage } from "@/types/program";
 
-export const potenzaData: Program = {
+export const potenzaDataKR: Program = {
   id: "potenza",
   title: "포텐자 POTENZA",
   subtitle: "13종류의 다양한 팁, 고주파 RF 에너지, 통증최소화",
@@ -100,3 +100,245 @@ export const potenzaData: Program = {
     }
   ]
 };
+
+export const potenzaDataEN: Program = {
+  id: "potenza",
+  title: "Potenza",
+  subtitle: "13 Tip Options, RF Energy, Minimal Pain",
+  heroImage: "/images/programs/potenza/hero.png",
+  description: [
+    "Micro-needles are inserted into the dermis to deliver RF energy while minimizing epidermal damage.",
+    "The thermal effect induces coagulation in targeted cells, stimulating new collagen production and improving skin elasticity."
+  ],
+  sections: [
+    {
+      type: "featureGrid",
+      title: "How Potenza Laser Works",
+      features: [
+        {
+          title: "STEP. 1",
+          description: "Needle contact with skin",
+          icon: "/images/programs/potenza/step-1.png"
+        },
+        {
+          title: "STEP. 2",
+          description: "Generation of RF energy",
+          icon: "/images/programs/potenza/step-2.png"
+        },
+        {
+          title: "STEP. 3",
+          description: "Formation of coagulation zones",
+          icon: "/images/programs/potenza/step-3.png"
+        }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "Recommended For",
+      precautions: [
+        { content: "Those concerned about fine lines" },
+        { content: "Those wanting firmer, more elastic skin" },
+        { content: "Those looking to improve melasma or pigmentation" },
+        { content: "Those seeking to treat acne, scars, or enlarged pores" }
+      ]
+    },
+    {
+      type: "featureGrid",
+      title: "Potenza Laser Effects",
+      columns: 2,
+      features: [
+        {
+          title: "",
+          description: "Minimized pain with simple topical anesthesia",
+          image: "/images/programs/potenza/effect-1.png"
+        },
+        {
+          title: "",
+          description: "13 disposable tips for safe, personalized treatment",
+          image: "/images/programs/potenza/effect-2.png"
+        },
+        {
+          title: "",
+          description: "Synergistic results when combined with other treatments",
+          image: "/images/programs/potenza/effect-3.png"
+        },
+        {
+          title: "",
+          description: "Quick return to daily activities post-treatment",
+          image: "/images/programs/potenza/effect-4.png"
+        }
+      ]
+    },
+    {
+      type: "featureGrid",
+      title: "Potenza Treatment Areas",
+      columns: 4,
+      features: [
+        { title: "Cheeks & Jawline", description: "" },
+        { title: "Forehead", description: "" },
+        { title: "Neck", description: "" },
+        { title: "Eye Area", description: "" }
+      ]
+    },
+    {
+      type: "specialFeature",
+      subtitle: "Safer with Disposable Tips",
+      title: "13 Tip Options for Customized Care",
+      content: "",
+      imagePath: "/images/programs/potenza/feature.png",
+      imagePosition: "left"
+    },
+    {
+      type: "faq",
+      title: "Potenza Laser Q&A",
+      faqs: [
+        {
+          question: "Who is this treatment for?",
+          answer:
+            "Recommended for those wanting to improve acne, acne scars, pores, fine lines, skin elasticity, melasma, or pigmentation."
+        },
+        {
+          question: "What is the recovery like?",
+          answer:
+            "There is minimal redness or swelling, allowing immediate return to daily life. Any redness typically subsides within 2–3 hours."
+        }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "Post-Treatment Precautions",
+      precautions: [
+        { content: "Expect some swelling and redness for 2–3 days post-treatment." },
+        { content: "Use ice packs if redness or warmth is uncomfortable." },
+        { content: "Avoid saunas, steam rooms, and strenuous exercise for about a week." },
+        { content: "Apply moisturizer if you experience tightness or dryness." },
+        { content: "Protect skin from UV exposure with sunscreen." },
+        { content: "Avoid scrubs or exfoliants on treated areas." }
+      ]
+    }
+  ]
+};
+
+export const potenzaDataJP: Program = {
+  id: "potenza",
+  title: "ポテンザ POTENZA",
+  subtitle: "13種類のチップ、高周波RFエネルギー、痛み最小化",
+  heroImage: "/images/programs/potenza/hero.png",
+  description: [
+    "微細なマイクロニードルを真皮に挿入し、表皮へのダメージを軽減しながら高周波エネルギーを瞬間的に照射します。",
+    "照射部位の細胞凝固を誘導し、新たなコラーゲン生成を促進、肌の弾力とハリを改善します。"
+  ],
+  sections: [
+    {
+      type: "featureGrid",
+      title: "ポテンザレーザーの作用原理",
+      features: [
+        {
+          title: "STEP. 1",
+          description: "ニードルが皮膚に接触",
+          icon: "/images/programs/potenza/step-1.png"
+        },
+        {
+          title: "STEP. 2",
+          description: "高周波エネルギー発生",
+          icon: "/images/programs/potenza/step-2.png"
+        },
+        {
+          title: "STEP. 3",
+          description: "凝固ゾーン形成",
+          icon: "/images/programs/potenza/step-3.png"
+        }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "こんな方におすすめ",
+      precautions: [
+        { content: "小ジワが気になる方" },
+        { content: "ハリ・弾力のある肌を求める方" },
+        { content: "肝斑や色素疾患を改善したい方" },
+        { content: "ニキビ、傷跡、毛穴を改善したい方" }
+      ]
+    },
+    {
+      type: "featureGrid",
+      title: "ポテンザレーザーの効果",
+      columns: 2,
+      features: [
+        {
+          title: "",
+          description: "簡単なクリーム麻酔で痛みを最小化",
+          image: "/images/programs/potenza/effect-1.png"
+        },
+        {
+          title: "",
+          description: "13種類の使い捨てチップで安心のパーソナライズ施術",
+          image: "/images/programs/potenza/effect-2.png"
+        },
+        {
+          title: "",
+          description: "他施術との併用で相乗効果",
+          image: "/images/programs/potenza/effect-3.png"
+        },
+        {
+          title: "",
+          description: "施術後すぐに日常生活に復帰可能",
+          image: "/images/programs/potenza/effect-4.png"
+        }
+      ]
+    },
+    {
+      type: "featureGrid",
+      title: "施術部位",
+      columns: 4,
+      features: [
+        { title: "頬・あごライン", description: "" },
+        { title: "額", description: "" },
+        { title: "首", description: "" },
+        { title: "目元", description: "" }
+      ]
+    },
+    {
+      type: "specialFeature",
+      subtitle: "使い捨てチップでさらに安全に",
+      title: "13種類のチップで悩みに合わせた治療が可能",
+      content: "",
+      imagePath: "/images/programs/potenza/feature.png",
+      imagePosition: "left"
+    },
+    {
+      type: "faq",
+      title: "ポテンザレーザー Q&A",
+      faqs: [
+        {
+          question: "どんな人におすすめですか？",
+          answer:
+            "ニキビ・ニキビ跡・毛穴・小ジワを改善したい方、ハリのある肌や肝斑・色素疾患を改善したい方におすすめです。"
+        },
+        {
+          question: "ダウンタイムや回復は？",
+          answer:
+            "ほとんど赤みや腫れがなく、施術後すぐに日常生活が可能です。赤みは通常2～3時間で収まります。"
+        }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "施術後の注意事項",
+      precautions: [
+        { content: "施術後2～3日程度は腫れや赤みが出る場合があります。" },
+        { content: "赤みや熱感がある場合はアイスパックをおすすめします。" },
+        { content: "施術後1週間はサウナ・蒸し風呂・激しい運動を避けてください。" },
+        { content: "つっぱりや乾燥を感じたら保湿クリームを十分に塗布してください。" },
+        { content: "紫外線を避け、日焼け止めをしっかり塗ってください。" },
+        { content: "スクラブやピーリングは控えてください。" }
+      ]
+    }
+  ]
+};
+
+export const potenzaData: ProgramWithLanguage = new Map([
+  ["kr", potenzaDataKR],
+  ["en", potenzaDataEN],
+  ["jp", potenzaDataJP],
+]);

@@ -1,6 +1,6 @@
-import { Program } from '@/types/program';
+import { Program, ProgramWithLanguage } from '@/types/program';
 
-export const skinBotoxData: Program = {
+export const skinBotoxDataKR: Program = {
   id: "skinbotox",
   title: "스킨 보톡스",
   subtitle: "주름지고 처진 피부를 \n리프팅 한 듯 탄력있게 만들어주는",
@@ -70,3 +70,159 @@ export const skinBotoxData: Program = {
     }
   ]
 };
+
+export const skinBotoxDataEN: Program = {
+  id: "skinbotox",
+  title: "Skin Botox",
+  subtitle: "Lifts and Firms Sagging, Wrinkled Skin",
+  heroImage: "/images/programs/skinbotox/hero.png",
+  description: [
+    "Unlike traditional botulinum toxin (Botox) treatments that target muscles to relax wrinkles, Skin Botox is administered into superficial skin layers, hence its name ‘Skin Botox’.",
+    "Derma toxin used in Skin Botox injects small amounts of botulinum toxin not into muscles but across multiple areas of the dermis, effectively lifting fine wrinkles and sagging skin across the entire face."
+  ],
+  sections: [
+    {
+      type: "about",
+      title: "What Is Skin Botox?",
+      subtitle: "Skin Botox",
+      content:
+        "Derma toxin combines ‘Derma’ (skin) and ‘Botulinum toxin’. " +
+        "Unlike conventional Botox injections applied to muscles, it is injected into the dermis to improve fine lines, skin elasticity, and pore tightening across the entire face."
+    },
+    {
+      type: "treatmentSteps",
+      title: "How Skin Botox Differs",
+      steps: [
+        {
+          title: "Skin Botox",
+          description:
+            "- Broad injections across the dermis layer\n" +
+            "- Improves skin elasticity, fine lines, and lifting effect\n" +
+            "- Increases firmness across the entire face\n" +
+            "- Enhances overall skin texture",
+          image: "/images/programs/skinbotox/1.png"
+        },
+        {
+          title: "Traditional Botox",
+          description:
+            "- Targets localized muscle areas with small doses to relax muscles\n" +
+            "- Uses mesotherapy technique to distribute small amounts across multiple dermal sites",
+          image: "/images/programs/skinbotox/2.jpg"
+        }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "Recommended For",
+      precautions: [
+        { content: "Those concerned about fine lines on the forehead, around the eyes, or between the brows" },
+        { content: "Those bothered by sagging, less elastic skin" },
+        { content: "Those wanting to improve enlarged pores and rough texture" },
+        { content: "Those concerned about a square jaw and drooping skin" },
+        { content: "Those troubled by dull, uneven skin tone and dark circles" }
+      ]
+    },
+    {
+      type: "featureGrid",
+      title: "Firm, Elastic Skin Solutions",
+      subtitle: "Skin Botox",
+      columns: 4,
+      features: [
+        { title: "Forehead & Glabella", description: "Wrinkle improvement" },
+        { title: "Eye & Perioral Area", description: "Wrinkle improvement" },
+        { title: "Masseter", description: "Muscle relaxation" },
+        { title: "Trapezius", description: "Neck line improvement" }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "Post-Treatment Precautions",
+      precautions: [
+        { content: "Some soreness, mild swelling, and bruising may occur but will subside naturally over time." },
+        { content: "Avoid lying down for 3–5 hours post-treatment to prevent migration of the toxin to surrounding muscles." },
+        { content: "You may wash your face and shower from the day of treatment, but avoid saunas, steam rooms, and strenuous exercise." }
+      ]
+    }
+  ]
+};
+
+export const skinBotoxDataJP: Program = {
+  id: "skinbotox",
+  title: "スキンボトックス",
+  subtitle: "リフトアップしたような弾力のある肌へ",
+  heroImage: "/images/programs/skinbotox/hero.png",
+  description: [
+    "スキンボトックスは、従来の筋肉を弛緩させてシワを伸ばすボトックスとは異なり、皮膚に近い層に施術するためこの名称が使われます。",
+    "使用するダーマトキシンは少量のボツリヌストキシンを筋肉ではなく真皮層の複数箇所に分散注入し、顔全体の細かいシワやたるみをリフトアップします。"
+  ],
+  sections: [
+    {
+      type: "about",
+      title: "スキンボトックスとは？",
+      subtitle: "Skin Botox",
+      content:
+        "ダーマトキシン（Derma toxin）は「皮膚」を意味するDermaと「ボツリヌストキシン」を組み合わせた造語です。 " +
+        "従来の筋肉に施術するボトックスとは異なり、真皮層に注入することで顔全体の細かいシワや肌の弾力、毛穴の引き締めに効果的です。"
+    },
+    {
+      type: "treatmentSteps",
+      title: "スキンボトックスの違い",
+      steps: [
+        {
+          title: "スキンボトックス",
+          description:
+            "- 真皮層全体に広く注入\n" +
+            "- 肌の弾力、小ジワの改善、リフティング効果\n" +
+            "- 顔全体のハリ感アップ\n" +
+            "- 滑らかな肌質改善",
+          image: "/images/programs/skinbotox/1.png"
+        },
+        {
+          title: "従来のボトックス",
+          description:
+            "- 筋肉層の局所部位に少量注入し筋肉を弛緩させる\n" +
+            "- メソセラピー形式で複数箇所に分散注入",
+          image: "/images/programs/skinbotox/2.jpg"
+        }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "こんな方におすすめ",
+      precautions: [
+        { content: "額、目元、眉間の小ジワが気になる方" },
+        { content: "弾力が低下し、たるみが気になる方" },
+        { content: "毛穴の開きや肌質の粗さを改善したい方" },
+        { content: "エラ張りやたるみ肌が気になる方" },
+        { content: "くすみや暗い肌トーン、クマが気になる方" }
+      ]
+    },
+    {
+      type: "featureGrid",
+      title: "ハリのある肌ソリューション",
+      subtitle: "Skin Botox",
+      columns: 4,
+      features: [
+        { title: "額・眉間", description: "シワ改善" },
+        { title: "目元・口元", description: "シワ改善" },
+        { title: "咬筋", description: "筋肉弛緩" },
+        { title: "僧帽筋", description: "首のシワ改善" }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "施術後の注意事項",
+      precautions: [
+        { content: "施術後、鈍い痛みや軽度の腫れ、内出血が現れることがありますが、時間とともに自然に治まります。" },
+        { content: "施術後3～5時間は薬剤が周囲の筋肉に広がらないよう仰向けにならないでください。" },
+        { content: "施術当日から洗顔やシャワーは可能ですが、サウナや蒸し風呂、激しい運動は避けてください。" }
+      ]
+    }
+  ]
+};
+
+export const skinBotoxData: ProgramWithLanguage = new Map([
+  ["kr", skinBotoxDataKR],
+  ["en", skinBotoxDataEN],
+  ["jp", skinBotoxDataJP],
+]);

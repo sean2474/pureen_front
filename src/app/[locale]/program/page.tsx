@@ -4,6 +4,8 @@ import React from "react";
 import { getProgramById } from "@/data/programs";
 import { DeviceSection } from "@/components/device";
 import { DeviceHero } from "@/components/device/DeviceHero";
+import { getLocale } from "next-intl/server";
+import { Language } from "@/i18n/languages";
 
 export default async function Page({
   searchParams
@@ -12,8 +14,9 @@ export default async function Page({
 }) {
   const params = await searchParams;
   const subType = params.sub as string || "";
+  const locale = await getLocale() as Language;
   
-  const programInfo = getProgramById(subType);
+  const programInfo = getProgramById(subType, locale);
 
   if (!programInfo) notFound();
   
@@ -34,7 +37,7 @@ export default async function Page({
   };
 
   return (
-    <div className="mt-20 break-keep text-balance">
+    <div className={`mt-20 text-balance ${locale !== "jp" && "break-keep"}`}>
       <DeviceHero
         title={programInfo.title}
         subTitle={programInfo.subtitle}

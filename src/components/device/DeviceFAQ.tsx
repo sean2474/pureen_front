@@ -61,7 +61,7 @@ export const DeviceFAQ: React.FC<DeviceFAQProps> = ({
               className={`overflow-hidden`}
             >
               <button
-                className={`transition-all duration-300 rounded-t-lg w-full text-left p-5 flex justify-between items-center focus:outline-none border-b border-subfont ${openIndex === index ? (bgColor === "bg-background" ? "bg-secondary" : "bg-background") : (bgColor === "bg-background" ? "bg-background" : "bg-secondary")}`}
+                className={`transition-all duration-300 rounded-t-lg w-full text-left p-5 flex justify-between items-center border-b border-subfont ${openIndex === index ? (bgColor === "bg-background" ? "bg-secondary" : "bg-background") : (bgColor === "bg-background" ? "bg-background" : "bg-secondary")}`}
                 onClick={() => toggleFAQ(index)}
               >
                 <span className={`text-lg font-medium text-font`}>{faq.question}</span>

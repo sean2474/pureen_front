@@ -1,6 +1,6 @@
-import { Program } from "@/types/program";
+import { Program, ProgramWithLanguage } from "@/types/program";
 
-export const ultheraData: Program = {
+export const ultheraDataKR: Program = {
   id: "ulthera",
   title: "울쎄라 Ulthera",
   subtitle: "절개없는 초음파 이미징 장치로 안전하게 시술하는 안면 성형술 시스템",
@@ -33,17 +33,17 @@ export const ultheraData: Program = {
         {
           title: "STEP. 1",
           description: "피부조직의 변화는 시간이 지나면서 주름과 피부 쳐짐을 일으킵니다.",
-          icon: "https://lh7-rt.googleusercontent.com/docsz/AD_4nXfKKIvOwIl-N-UkD6V7__DCJA8v0Sy68hSaidj5zrlcY_hHZZDlUSr0MtTs9jlAbAkjmp7pZhVuPs4fiw8fyATH4oqPvZ3csFCMhFWICjXoFBIiNicmdu7IrREQKAllfXpX33ZT7w?key=CQz3hROyl6yXJM-AEPEu-NdB"
+          icon: "/images/programs/ulthera/step-1.jpg"
         },
         {
           title: "STEP. 2",
           description: "수술이 아닌 초음파 에너지 전달 시술로 콜라겐 재생을 촉진시킵니다.",
-          icon: "https://lh7-rt.googleusercontent.com/docsz/AD_4nXcl6bgq-YmMhzmUsq7vMKFBCMl2rWElBfxFj-EPKtllrS7-EyHWXF9SStpzAN7AMGnza99Ze5PJ3Mhb1eAgHH22mRW5Mt2JDHEj6aYodmRhxeG4fsunN56_pzmnUzYz9eztDnBC6g?key=CQz3hROyl6yXJM-AEPEu-NdB"
+          icon: "/images/programs/ulthera/step-2.jpg"
         },
         {
           title: "STEP. 3",
           description: "결과는 점차적으로 나타나며, 시술 후 수개월 동안 지속됩니다.",
-          icon: "https://lh7-rt.googleusercontent.com/docsz/AD_4nXdlX89HZq7TE2sIY4peUNcRgVrXujlUPuiqJlNOCEILkK6YKXl1VXyGNRqywqvoV55X8LNuffqCtyTAmMC5rIaJ1F7_hHDZ0TK808vmxZ0fyFu2u2atRs3_XzAt3Tdp94UFNrfR?key=CQz3hROyl6yXJM-AEPEu-NdB"
+          icon: "/images/programs/ulthera/step-3.jpg"
         }
       ]
     },
@@ -59,3 +59,136 @@ export const ultheraData: Program = {
     }
   ]
 };
+
+
+export const ultheraDataEN: Program = {
+  id: "ulthera",
+  title: "Ulthera",
+  subtitle: "Non-Surgical Facial Lift System with Ultrasound Imaging",
+  heroImage: "/images/programs/ulthera/hero.png",
+  description: [
+    "Ulthera is the first HIFU-Knife device utilizing High-Intensity Focused Ultrasound for non-invasive facial lifting.",
+    "Its integrated ultrasound imaging lets practitioners visualize and target the treatment layer without any incisions, ensuring a safe and precise procedure."
+  ],
+  sections: [
+    {
+      type: "about",
+      title: "How Ulthera Works",
+      subtitle: "Ulthera",
+      content:
+        "Using its built-in imaging, Ulthera focuses ultrasound energy at depths of 3–4.5 mm into the connective tissue (SMAS + Dermis + Fascia). " +
+        "This creates localized zones of thermal coagulation, triggering immediate tissue tightening and initiating the wound-healing cascade. " +
+        "Cytokine release then activates fibroblasts to synthesize new collagen. Collagen remodeling is key for reducing wrinkles, scars, and achieving skin rejuvenation."
+    },
+    {
+      type: "precautions",
+      title: "Recommended For",
+      precautions: [
+        { content: "Anyone seeking a lift without surgical incisions" },
+        { content: "Those with sagging or undefined jawline" },
+        { content: "Those concerned about skin laxity and wrinkles" },
+        { content: "Anyone wanting immediate results with minimal downtime" }
+      ]
+    },
+    {
+      type: "featureGrid",
+      title: "Ulthera Treatment Steps",
+      features: [
+        {
+          title: "STEP. 1",
+          description: "Age-related tissue changes lead to wrinkles and sagging over time.",
+          icon: "/images/programs/ulthera/step-1.jpg"
+        },
+        {
+          title: "STEP. 2",
+          description: "Non-surgical ultrasound energy is delivered to stimulate collagen regeneration.",
+          icon: "/images/programs/ulthera/step-2.jpg"
+        },
+        {
+          title: "STEP. 3",
+          description: "Results appear gradually and continue improving for several months post-treatment.",
+          icon: "/images/programs/ulthera/step-3.jpg"
+        }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "Post-Treatment Care",
+      precautions: [
+        { content: "Mild bruising and swelling may occur for about 1 week but resolve naturally." },
+        { content: "Avoid rubbing or applying pressure on the treated area." },
+        { content: "Avoid saunas, vigorous exercise, facial massage, or steam rooms for 1 week." },
+        { content: "Refrain from alcohol and smoking for about 1 week after treatment." }
+      ]
+    }
+  ]
+};
+
+export const ultheraDataJP: Program = {
+  id: "ulthera",
+  title: "ウルセラ Ulthera",
+  subtitle: "超音波イメージングによる切開不要のフェイスリフトシステム",
+  heroImage: "/images/programs/ulthera/hero.png",
+  description: [
+    "ウルセラは高密度集束超音波（HIFU-Knife）を用いた、切開不要の初めての美容機器です。",
+    "超音波イメージング機能により治療層をリアルタイムで可視化し、安全かつ精密な施術を実現します。"
+  ],
+  sections: [
+    {
+      type: "about",
+      title: "ウルセラの原理",
+      subtitle: "Ulthera",
+      content:
+        "内蔵のイメージングでターゲットを確認し、表皮から3～4.5 mmの深度にある結合組織（SMAS＋真皮＋筋膜）に超音波を照射。 " +
+        "熱凝固ゾーンを形成し、即時的なタイトニングと創傷治癒プロセスを開始します。 " +
+        "サイトカインの働きで線維芽細胞が活性化し、新しいコラーゲンを生成。しわやたるみの改善、肌再生に重要な役割を果たします。"
+    },
+    {
+      type: "precautions",
+      title: "こんな方におすすめ",
+      precautions: [
+        { content: "切開なしでリフトアップしたい方" },
+        { content: "フェイスラインのたるみが気になる方" },
+        { content: "肌のハリ低下やしわが気になる方" },
+        { content: "即効性と短いダウンタイムを希望される方" }
+      ]
+    },
+    {
+      type: "featureGrid",
+      title: "ウルセラ施術の流れ",
+      features: [
+        {
+          title: "STEP. 1",
+          description: "加齢による組織変化がしわやたるみを引き起こします。",
+          icon: "/images/programs/ulthera/step-1.jpg"
+        },
+        {
+          title: "STEP. 2",
+          description: "超音波エネルギーを非侵襲的に照射し、コラーゲン再生を促進します。",
+          icon: "/images/programs/ulthera/step-2.jpg"
+        },
+        {
+          title: "STEP. 3",
+          description: "結果は徐々に現れ、数ヶ月にわたり持続します。",
+          icon: "/images/programs/ulthera/step-3.jpg"
+        }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "施術後の注意事項",
+      precautions: [
+        { content: "1週間ほど内出血や腫れが出る場合がありますが、自然に改善します。" },
+        { content: "施術部位をこすったり圧迫したりしないでください。" },
+        { content: "1週間はサウナ、激しい運動、マッサージ、蒸し風呂を避けてください。" },
+        { content: "アルコールや喫煙は1週間ほど控えてください。" }
+      ]
+    }
+  ]
+};
+
+export const ultheraData: ProgramWithLanguage = new Map([
+  ["kr", ultheraDataKR],
+  ["en", ultheraDataEN],
+  ["jp", ultheraDataJP],
+]);

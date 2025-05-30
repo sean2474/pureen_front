@@ -42,7 +42,7 @@ export const DeviceHero: React.FC<DeviceHeroProps> = ({
                 ))}
               </ScrollReveal>
             )}
-            <ScrollReveal side='left' delay='100ms' className="text-4xl md:text-5xl font-bold text-center md:text-left text-font">
+            <ScrollReveal side='left' delay='100ms' className="text-4xl md:text-5xl font-bold text-center md:text-end text-font">
               {title}
             </ScrollReveal>
           </div>

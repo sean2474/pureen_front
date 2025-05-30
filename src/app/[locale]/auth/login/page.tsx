@@ -1,11 +1,9 @@
-import { auth } from '@/lib/auth';
 import { Link } from '@/i18n/navigation';
 import Image from 'next/image';
 import { LoginBtn } from '@/components/Buttons';
-import { getLocale, getTranslations } from 'next-intl/server';
+import { getTranslations } from 'next-intl/server';
 import { LoginForm } from '@/widget/forms/LoginForm';
 import { Metadata } from 'next';
-import { redirect } from 'next/navigation';
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations();
@@ -16,9 +14,6 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function LoginPage() {
-  const session = await auth();
-  if (session) redirect(`/${await getLocale()}/`)
-
   const t = await getTranslations();
 
   return ( 

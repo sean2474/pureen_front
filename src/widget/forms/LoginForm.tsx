@@ -2,30 +2,29 @@
 
 import { EmailInput, PasswordInput } from '@/components/Input';
 import { Link } from '@/i18n/navigation';
-import { signIn } from 'next-auth/react';
 import { useTranslations } from 'next-intl';
 import { useActionState } from 'react';
 
 export function LoginForm() {
   const t = useTranslations("login.form")
   const [state, formAction] = useActionState(async (_: { error?: string } | null | undefined, formData: FormData) => {
-    const email = formData.get('email') as string;
-    const password = formData.get('password') as string;
+    // const email = formData.get('email') as string;
+    // const password = formData.get('password') as string;
   
     let result;
-    try {
-      result = await signIn('credentials', {
-        email,
-        password,
-        redirect: false,
-      });
-    } catch {
-      // 로그인 성공시 TypeError: Failed to construct 'URL': Invalid URL 생김
-      // 로그인은 성공적으로 되니, 임시방편으로 페이지 refresh해서 메인페이지로 이동하게함
-      window.location.reload();
-    }
-    if (result?.error) return { error: t("invalid") };
-    return null;
+    // try {
+    //   result = await signIn('credentials', {
+    //     email,
+    //     password,
+    //     redirect: false,
+    //   });
+    // } catch {
+    //   // 로그인 성공시 TypeError: Failed to construct 'URL': Invalid URL 생김
+    //   // 로그인은 성공적으로 되니, 임시방편으로 페이지 refresh해서 메인페이지로 이동하게함
+    //   window.location.reload();
+    // }
+    // if (result?.error) return { error: t("invalid") };
+    return { error: "" };
   }, null);
 
   return (

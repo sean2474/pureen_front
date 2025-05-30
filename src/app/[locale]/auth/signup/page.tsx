@@ -1,4 +1,3 @@
-import { auth } from '@/lib/auth';
 import { Link } from '@/i18n/navigation';
 import Image from 'next/image';
 import { LoginBtn } from '@/components/Buttons';
@@ -7,16 +6,10 @@ import { EmailInput } from '@/components/Input';
 import { redirect } from 'next/navigation';
 
 export default async function LoginPage({ searchParams } : { searchParams: Promise<{ state?: string }> }) {
-  const session = await auth();
   const locale = await getLocale();
 
-  // 이미 세션이 있다면 메인 페이지로 리다이렉트
-  if (session) redirect(`/${locale}/`);
-
-  // "signup" 네임스페이스의 번역 키를 가져옵니다
   const t = await getTranslations("signup");
 
-  // 쿼리 파라미터(state)에 담긴 이메일(인코딩된 값)을 복호화
   const encodedEmail = (await searchParams).state;
   const email = encodedEmail ? atob(decodeURIComponent(encodedEmail)) : ''; 
 

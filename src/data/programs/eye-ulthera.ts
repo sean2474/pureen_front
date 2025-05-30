@@ -1,6 +1,6 @@
-import { Program } from "@/types/program";
+import { Program, ProgramWithLanguage } from "@/types/program";
 
-export const eyeUltheraData: Program = {
+export const eyeUltheraDataKR: Program = {
   id: "eye-ulthera",
   title: "아이울쎼라",
   subtitle: "수술없이 탄력있는 눈가 만들기",
@@ -21,18 +21,15 @@ export const eyeUltheraData: Program = {
       features: [
         { 
           title: "01 비수술 눈 밑 지방제거", 
-          description: "",
-          icon: "/images/programs/eye-ulthera/effect-1.png"
+          description: ""
         },
         { 
           title: "02 눈썹 리프팅 효과", 
-          description: "",
-          icon: "/images/programs/eye-ulthera/effect-2.png"
+          description: ""
         },
         { 
           title: "03 눈가 주름 개선", 
-          description: "",
-          icon: "/images/programs/eye-ulthera/effect-3.png"
+          description: ""
         }
       ]
     },
@@ -81,3 +78,155 @@ export const eyeUltheraData: Program = {
     }
   ]
 };
+
+export const eyeUltheraDataEN: Program = {
+  id: "eye-ulthera",
+  title: "Eye Ulthera",
+  subtitle: "Firm the eye area without surgery",
+  heroImage: "/images/programs/eye-ulthera/hero.png",
+  description: [
+    "Eye Ulthera is a non-surgical high-intensity ultrasound treatment that uses depth-specific tips from the dermis down to the SMAS layer to deliver customized energy and create a firmer, more youthful eye contour."
+  ],
+  sections: [
+    {
+      type: "about",
+      title: "How Ulthera Works",
+      subtitle: "Eye Ulthera",
+      content:
+        "Equipped with an integrated imaging system, Eye Ulthera lets you visualize the target tissue layers. " +
+        "When focused at depths of 3–4.5 mm beneath the skin, the ultrasound energy precisely reaches the connective tissue (SMAS, dermis, and fascia), creating zones of thermal coagulation. " +
+        "These coagulation zones produce immediate tightening while initiating the wound-healing cascade. " +
+        "During healing, cytokines activate fibroblasts to synthesize new collagen. " +
+        "This collagen remodeling is key for skin rejuvenation, including wrinkle reduction, scar improvement, and lifting effects."
+    },
+    {
+      type: "featureGrid",
+      title: "3 Key Effects of Eye Ulthera",
+      features: [
+        { title: "01 Non-surgical under-eye fat reduction", description: "" },
+        { title: "02 Brow lifting effect", description: "" },
+        { title: "03 Improvement of eye-area wrinkles", description: "" }
+      ]
+    },
+    {
+      type: "featureGrid",
+      title: "Ulthera Action Principles",
+      features: [
+        {
+          title: "STEP. 1",
+          description: "Changes in skin tissue over time lead to wrinkles and sagging.",
+          icon: "https://lh7-rt.googleusercontent.com/docsz/AD_4nXfKKIvOwIl-N-UkD6V7__DCJA8v0Sy68hSaidj5zrlcY_hHZZDlUSr0MtTs9jlAbAkjmp7pZhVuPs4fiw8fyATH4oqPvZ3csFCMhFWICjXoFBIiNicmdu7IrREQKAllfXpX33ZT7w?key=CQz3hROyl6yXJM-AEPEu-NdB"
+        },
+        {
+          title: "STEP. 2",
+          description: "Non-surgical ultrasound energy delivery stimulates collagen regeneration.",
+          icon: "https://lh7-rt.googleusercontent.com/docsz/AD_4nXcl6bgq-YmMhzmUsq7vMKFBCMl2rWElBfxFj-EPKtllrS7-EyHWXF9SStpzAN7AMGnza99Ze5PJ3Mhb1eAgHH22mRW5Mt2JDHEj6aYodmRhxeG4fsunN56_pzmnUzYz9eztDnBC6g?key=CQz3hROyl6yXJM-AEPEu-NdB"
+        },
+        {
+          title: "STEP. 3",
+          description: "Results appear gradually and continue for several months after treatment.",
+          icon: "https://lh7-rt.googleusercontent.com/docsz/AD_4nXdlX89HZq7TE2sIY4peUNcRgVrXujlUPuiqJlNOCEILkK6YKXl1VXyGNRqywqvoV55X8LNuffqCtyTAmMC5rIaJ1F7_hHDZ0TK808vmxZ0fyFu2u2atRs3_XzAt3Tdp94UFNrfR?key=CQz3hROyl6yXJM-AEPEu-NdB"
+        }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "Recommended Candidates",
+      precautions: [
+        { content: "Those concerned about wrinkles around the eyes" },
+        { content: "Those with under-eye fat or severe dark circles" },
+        { content: "Those with thin eyelids and fine lines" },
+        { content: "Those experiencing sagging eyelids due to lack of firmness" },
+        { content: "Those seeking a quick, non-surgical way to look younger" },
+        { content: "Those concerned about a lack of elasticity around the eyes" }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "Post-Treatment Precautions",
+      precautions: [
+        { content: "Bruising and swelling may occur for about one week but will subside naturally." },
+        { content: "Avoid rubbing or irritating the treated area." },
+        { content: "Avoid saunas, vigorous exercise, facial massages, or steam rooms for about one week." },
+        { content: "Refrain from alcohol and smoking for about one week after treatment." }
+      ]
+    }
+  ]
+};
+
+export const eyeUltheraDataJP: Program = {
+  id: "eye-ulthera",
+  title: "アイウルセラ",
+  subtitle: "手術なしでハリのある目元に",
+  heroImage: "/images/programs/eye-ulthera/hero.png",
+  description: [
+    "アイウルセラ（Eye Ulthera）は、手術を伴わない高強度超音波で、真皮層からSMAS層まで多様な深度のチップを使ってカスタマイズされたターゲティングを行い、ハリのある目元を作り出して若々しい印象を与えます。"
+  ],
+  sections: [
+    {
+      type: "about",
+      title: "ウルセラの原理",
+      subtitle: "Eye Ulthera",
+      content:
+        "内蔵された画像システムによりターゲットとなる皮膚層をリアルタイムに可視化できます。皮膚の3〜4.5mmの深さに焦点を合わせて照射すると、SMAS、真皮、筋膜からなる結合組織に高密度の超音波エネルギーが到達し、熱凝固領域が形成されます。この領域で即時的な引き締めが起こると同時に創傷治癒プロセスが開始され、サイトカインが線維芽細胞を活性化して新たなコラーゲンを合成します。このコラーゲン再生プロセスは、しわ改善、瘢痕治療、リフティングなどのスキンリジュベネーションにおいて重要です。"
+    },
+    {
+      type: "featureGrid",
+      title: "アイウルセラの3つの効果",
+      features: [
+        { title: "01 非手術的な目元の脂肪除去", description: "" },
+        { title: "02 眉リフティング効果", description: "" },
+        { title: "03 目元のしわ改善", description: "" }
+      ]
+    },
+    {
+      type: "featureGrid",
+      title: "ウルセラの作用原理",
+      features: [
+        {
+          title: "STEP. 1",
+          description: "皮膚組織は時間とともに変化し、しわやたるみを引き起こします。",
+          icon: "https://lh7-rt.googleusercontent.com/docsz/AD_4nXfKKIvOwIl-N-UkD6V7__DCJA8v0Sy68hSaidj5zrlcY_hHZZDlUSr0MtTs9jlAbAkjmp7pZhVuPs4fiw8fyATH4oqPvZ3csFCMhFWICjXoFBIiNicmdu7IrREQKAllfXpX33ZT7w?key=CQz3hROyl6yXJM-AEPEu-NdB"
+        },
+        {
+          title: "STEP. 2",
+          description: "外科手術を伴わない超音波エネルギー照射でコラーゲン再生を促進します。",
+          icon: "https://lh7-rt.googleusercontent.com/docsz/AD_4nXcl6bgq-YmMhzmUsq7vMKFBCMl2rWElBfxFj-EPKtllrS7-EyHWXF9SStpzAN7AMGnza99Ze5PJ3Mhb1eAgHH22mRW5Mt2JDHEj6aYodmRhxeG4fsunN56_pzmnUzYz9eztDnBC6g?key=CQz3hROyl6yXJM-AEPEu-NdB"
+        },
+        {
+          title: "STEP. 3",
+          description: "結果は徐々に現れ、施術後数か月間持続します。",
+          icon: "https://lh7-rt.googleusercontent.com/docsz/AD_4nXdlX89HZq7TE2sIY4peUNcRgVrXujlUPuiqJlNOCEILkK6YKXl1VXyGNRqywqvoV55X8LNuffqCtyTAmMC5rIaJ1F7_hHDZ0TK808vmxZ0fyFu2u2atRs3_XzAt3Tdp94UFNrfR?key=CQz3hROyl6yXJM-AEPEu-NdB"
+        }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "こんな方におすすめ",
+      precautions: [
+        { content: "目元にしわが多くお悩みの方" },
+        { content: "目の下の脂肪が多く、クマが気になる方" },
+        { content: "まぶたが薄く細かいしわにお悩みの方" },
+        { content: "まぶたがたるんでお悩みの方" },
+        { content: "手術なしで簡単に若々しく見せたい方" },
+        { content: "ハリのない目元にお悩みの方" }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "施術後の注意事項",
+      precautions: [
+        { content: "施術後約1週間は内出血や腫れが生じる場合がありますが、自然に収まります。" },
+        { content: "施術後は施術部位をこすったり刺激を与えたりしないでください。" },
+        { content: "施術後約1週間はサウナ、激しい運動、フェイシャルマッサージ、蒸し風呂を避けてください。" },
+        { content: "施術後約1週間は飲酒や喫煙をお控えください。" }
+      ]
+    }
+  ]
+};
+
+export const eyeUltheraData: ProgramWithLanguage = new Map([
+  ["kr", eyeUltheraDataKR],
+  ["en", eyeUltheraDataEN],
+  ["jp", eyeUltheraDataJP],
+]);

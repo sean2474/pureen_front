@@ -1,6 +1,6 @@
-import { Program } from "@/types/program";
+import { Program, ProgramWithLanguage } from '@/types/program';
 
-export const gvLaserData: Program = {
+export const gvLaserDataKR: Program = {
   id: "gv-laser",
   title: "지브이 레이저",
   subtitle: "독일 명품레이저의 결정체",
@@ -98,3 +98,251 @@ export const gvLaserData: Program = {
     }
   ]
 };
+
+export const gvLaserDataEN: Program = {
+  id: "gv-laser",
+  title: "GV Laser",
+  subtitle: "The Pinnacle of German Premium Lasers",
+  heroImage: "https://lh7-rt.googleusercontent.com/docsz/AD_4nXfhQ2ZdtN1T8s6zo-TwHfUpFTW_-V9stzbLWJmupWm6jY3iRuwUxvYxKopz35SFt7PZG_RCNogxLTzmnya-ng_b0oZOUimp6OB1O--2kZ_hMpwa9oBoBNdOMKxuYXLf0CUWT_uk?key=CQz3hROyl6yXJM-AEPEu-NdB",
+  description: [
+    "Developed by HLS using cutting-edge German optics, GV Laser combines a 1064 nm Nd:YAG laser and a 532 nm KTP laser in one device. It simultaneously and optimally treats vascular lesions, pigmentation, pores, and skin laxity, and is CE- and KFDA-certified for safety."
+  ],
+  sections: [
+    {
+      type: "about",
+      title: "What Is GV Laser?",
+      subtitle: "GV Laser",
+      content:
+        "GV Laser is a total-solution laser that treats not only pigmentation but also vascular lesions, pores, and skin elasticity in one session. " +
+        "With four customizable modes, it delivers targeted improvement across a broad spectrum of concerns: vessels, pigmentation, pores, and firmness."
+    },
+    {
+      type: "featureGrid",
+      title: "Four Customizable Modes",
+      columns: 2,
+      features: [
+        {
+          title: "532 nm",
+          description:
+            "Effectively improves superficial vessels, pigmentation, and acne marks. " +
+            "With ~8× higher hemoglobin absorption, it excels at diffuse erythema and individual vessel treatment."
+        },
+        {
+          title: "1064 nm",
+          description:
+            "Penetrates deeper to improve vascular lesions and pigmentation. " +
+            "High pigment absorption yields excellent results on blemishes, freckles, and deeper/darker lesions."
+        },
+        {
+          title: "532 Genesis",
+          description:
+            "Delivers powerful energy with short pulses for minimal downtime and discomfort, improving redness, pigmentation, and overall tone."
+        },
+        {
+          title: "1064 Genesis",
+          description:
+            "High-energy, short-pulse treatment tightens texture, reduces pores, and stimulates collagen with minimal pain or downtime."
+        }
+      ]
+    },
+    {
+      type: "keyPoints",
+      title: "Four Keywords",
+      points: [
+        { content: "532 nm – Superficial vessel, pigment, acne mark improvement; ideal for diffuse erythema and individual vessels." },
+        { content: "1064 nm – Deep vessel and pigment remodeling; excels on blemishes, freckles, and dark lesions." },
+        { content: "532 Genesis – Redness reduction, pigment improvement, brightening." },
+        { content: "1064 Genesis – Texture refinement, pore reduction, collagen regeneration." }
+      ]
+    },
+    {
+      type: "keyPoints",
+      title: "Advantages of GV Laser",
+      subtitle: "Total Solution for Vessels, Pigment, Pores & Elasticity",
+      points: [
+        {
+          title: "Broad Treatment Scope",
+          content: "Effectively targets vessels, pigment, and collagen to treat multiple concerns simultaneously."
+        },
+        {
+          title: "Genesis Dual Program",
+          content: "Exclusive 532 nm and 1064 nm Genesis modes only at GV deliver superior clinical outcomes."
+        },
+        {
+          title: "Minimal Pain & Downtime",
+          content: "Virtually painless with almost no side effects or downtime, allowing immediate return to daily life."
+        },
+        {
+          title: "Advanced Sapphire Cooling",
+          content: "Reduces pain and prevents burns, ensuring a safe and comfortable experience."
+        },
+        {
+          title: "Short Treatment Time",
+          content: "Quick sessions—typically 10–20 minutes—provide effective results without major scheduling impact."
+        }
+      ]
+    },
+    {
+      type: "faq",
+      title: "GV Laser Q&A",
+      faqs: [
+        {
+          question: "What results can I expect?",
+          answer: "You can expect simultaneous, optimized improvement in vascular lesions, pigmentation, pores, and skin elasticity—all in one treatment."
+        },
+        {
+          question: "How long does the treatment take and how painful is it?",
+          answer: "Most sessions last 10–20 minutes. Thanks to the advanced cooling system and short pulse width, discomfort is minimal."
+        },
+        {
+          question: "What is the recommended treatment interval?",
+          answer: "We generally recommend 4–6 weeks between sessions, depending on your skin’s condition and treatment goals."
+        },
+        {
+          question: "Are there any side effects?",
+          answer: "Side effects are rare and mild—typically slight redness or warmth that subsides within a few hours."
+        },
+        {
+          question: "How should I care for my skin afterward?",
+          answer: "Keep the area moisturized, apply broad-spectrum SPF daily, and avoid saunas or strenuous exercise for 2–3 days."
+        }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "Post-Treatment Precautions",
+      precautions: [
+        { content: "You may experience mild redness or a warm sensation that will quickly subside." },
+        { content: "Occasionally small crusts may form—do not pick; they will flake off naturally." },
+        { content: "Keep your skin hydrated with moisturizer and use sunscreen when outdoors." },
+        { content: "Avoid saunas, steam rooms, and vigorous exercise for at least 2–3 days post-treatment." }
+      ]
+    }
+  ]
+};
+
+export const gvLaserDataJP: Program = {
+  id: "gv-laser",
+  title: "GVレーザー",
+  subtitle: "ドイツ製プレミアムレーザーの結晶",
+  heroImage: "https://lh7-rt.googleusercontent.com/docsz/AD_4nXfhQ2ZdtN1T8s6zo-TwHfUpFTW_-V9stzbLWJmupWm6jY3iRuwUxvYxKopz35SFt7PZG_RCNogxLTzmnya-ng_b0oZOUimp6OB1O--2kZ_hMpwa9oBoBNdOMKxuYXLf0CUWT_uk?key=CQz3hROyl6yXJM-AEPEu-NdB",
+  description: [
+    "HLS社の最先端ドイツ光学技術を集結した最新皮膚レーザーで、1064 nmのNd:YAGレーザーと532 nmのKTPレーザーを一台に搭載。血管、色素、毛穴、肌の弾力を同時に最適改善し、CEおよびKFDA認証取得済みの安全性を誇ります。"
+  ],
+  sections: [
+    {
+      type: "about",
+      title: "GVレーザーとは？",
+      subtitle: "GV Laser",
+      content:
+        "GVレーザーは、色素だけでなく血管、毛穴、肌の弾力まで一度に改善できるトータルソリューションレーザーです。 " +
+        "4つのモードを切り替え、血管・色素・毛穴・ハリなど、さまざまな悩みに合わせた施術が可能です。"
+    },
+    {
+      type: "featureGrid",
+      title: "4つのカスタムモード",
+      columns: 2,
+      features: [
+        {
+          title: "532 nm",
+          description:
+            "表皮近くの血管、色素、ニキビ跡を改善。ヘモグロビン吸収率が約8倍の高出力で、拡張性血管や単一血管にも優れた効果を発揮します。"
+        },
+        {
+          title: "1064 nm",
+          description:
+            "深部の血管・色素改善に効果的。高い色素吸収力で、シミやそばかす、深く暗い病変までしっかりケアします。"
+        },
+        {
+          title: "532 Genesis",
+          description:
+            "高出力・短パルスでダウンタイムと痛みを抑えつつ、赤み・色素・肌トーンを改善します。"
+        },
+        {
+          title: "1064 Genesis",
+          description:
+            "高出力・短パルスで肌理を整え、毛穴引き締めやコラーゲン再生を促進。"
+        }
+      ]
+    },
+    {
+      type: "keyPoints",
+      title: "4つのキーワード",
+      points: [
+        { content: "532 nm – 表皮血管・色素・ニキビ跡改善、拡張性血管にも効果" },
+        { content: "1064 nm – 深部血管・色素改善、シミ・そばかすまでケア" },
+        { content: "532 Genesis – 赤み・色素改善、美白効果" },
+        { content: "1064 Genesis – 肌理、毛穴引き締め、コラーゲン再生" }
+      ]
+    },
+    {
+      type: "keyPoints",
+      title: "GVレーザーのメリット",
+      subtitle: "血管・色素・毛穴・ハリのトータルソリューション",
+      points: [
+        {
+          title: "幅広い適応",
+          content: "血管・色素だけでなくコラーゲンにも作用し、複合的な症状を同時にケアできます。"
+        },
+        {
+          title: "Genesisデュアルプログラム",
+          content: "532 nmと1064 nmのGenesisモードはGVだけの独自プログラムで、優れた臨床効果を発揮します。"
+        },
+        {
+          title: "最小限の痛みとダウンタイム",
+          content: "ほとんど痛みがなく、副作用やダウンタイムもほぼありません。"
+        },
+        {
+          title: "サファイア冷却システム",
+          content: "痛みや火傷リスクを軽減し、安全性を高めます。"
+        },
+        {
+          title: "短時間施術",
+          content: "通常10～20分で完了し、忙しい方にも最適です。"
+        }
+      ]
+    },
+    {
+      type: "faq",
+      title: "GVレーザー Q&A",
+      faqs: [
+        {
+          question: "どのような効果が期待できますか？",
+          answer: "血管、色素、毛穴、ハリなど、肌全体の悩みを同時に最適に改善できます。"
+        },
+        {
+          question: "施術時間と痛みはどの程度ですか？",
+          answer: "1回あたり10～20分の施術で、先進の冷却システムにより痛みはほとんど感じません。"
+        },
+        {
+          question: "施術の間隔は？",
+          answer: "肌状態や目的により異なりますが、4～6週間間隔での施術をおすすめします。"
+        },
+        {
+          question: "副作用はありますか？",
+          answer: "副作用は稀で、軽度の赤みや熱感が数時間で収まります。"
+        },
+        {
+          question: "アフターケアは？",
+          answer: "保湿と日焼け止めの使用を怠らず、施術後2～3日はサウナや激しい運動を避けてください。"
+        }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "施術後の注意事項",
+      precautions: [
+        { content: "軽い赤みやほてりが生じる場合がありますが、すぐに収まります。" },
+        { content: "稀にかさぶたが形成されることがありますが、自然に剥がれるまで触れないでください。" },
+        { content: "保湿剤をこまめに使用し、外出時は日焼け止めを必ず塗ってください。" },
+        { content: "施術後2～3日間はサウナ・蒸し風呂・激しい運動を避けてください。" }
+      ]
+    }
+  ]
+};
+
+export const gvLaserData: ProgramWithLanguage = new Map([
+  ["kr", gvLaserDataKR],
+  ["en", gvLaserDataEN],
+  ["jp", gvLaserDataJP],
+]);

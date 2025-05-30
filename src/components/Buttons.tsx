@@ -1,20 +1,16 @@
 "use client";
 
 import { Link, usePathname } from "@/i18n/navigation";
-import { signIn, signOut, useSession } from "next-auth/react";
 import { useLocale, useTranslations } from "next-intl";
 import Image from "next/image";
 import { useSearchParams } from "next/navigation";
 import { DownArrowIcon, GlobeIcon } from "./Icons";
-import { AdminIcon, LogoutIcon, MyInfoIcon, UserIcon } from "@/components/Icons";
-import { useEffect, useState } from "react";
-import { getUserRole } from "@/actions/getUserRole";
 
 export const LoginBtn = ({ type }: { type: "naver" | "google" | "kakao" }) => {
   const t = useTranslations();
 
   const handleLogin = async () => {
-    await signIn(type, {callbackUrl: '/'});
+    console.log("login");
   }
 
   let buttonStyle;
@@ -85,65 +81,65 @@ export const LanguageBtn = () => {
   );
 };
 
-export const UserBtn = () => {
-  const { data: session, status } = useSession();
-  const t = useTranslations();
+// export const UserBtn = () => {
+//   const { data: session, status } = useSession();
+//   const t = useTranslations();
 
-  const [ role, setRole ] = useState<"USER" | "ADMIN" | undefined>();
+//   const [ role, setRole ] = useState<"USER" | "ADMIN" | undefined>();
   
-  useEffect(() => {
-    if (session) {
-      getUserRole(session.user.email || "")
-      .then((role) => {
-        setRole(role);
-      });
-    }
-  }, [session]);
+//   useEffect(() => {
+//     if (session) {
+//       getUserRole(session.user.email || "")
+//       .then((role) => {
+//         setRole(role);
+//       });
+//     }
+//   }, [session]);
 
-  switch (status) {
-    case "loading":
-      return (<div className="skeleton w-24 h-8 opacity-20" />);
-    case "authenticated":
-      return (
-        <div className="relative w-10 h-10 cursor-pointer group ml-6"> 
-          <UserIcon />
-          <div className="absolute right-0 top-full bg-font divide-y px-3 py-2 divide-white/15 w-40
-                  shadow-lg z-50 break-keep
-                  invisible opacity-0 group-hover:visible group-hover:opacity-100
-                  transition-all duration-200">
-            <Link href={"/myInfo"} className="flex items-center gap-3 px-4 py-2 text-sm text-center text-background hover:font-extrabold"> 
-              <div className="relative w-6 h-6">
-                <MyInfoIcon /> 
-              </div>
-              {t("header.myInfo").replaceAll(" ", "\u00A0")} 
-            </Link>
-            { role === "ADMIN" && 
-              <Link className="flex items-center gap-3 px-4 py-2 text-sm text-center text-background hover:font-extrabold" href={"/admin"}>
-                <div className="relative w-6 h-6">
-                  <AdminIcon /> 
-                </div>
-                어드민
-              </Link>
-            }
-            <div className="flex items-center gap-3 px-4 py-2 text-sm text-center text-background hover:font-extrabold" onClick={() => signOut()}>
-              <div className="relative w-6 h-6">
-                <LogoutIcon /> 
-              </div>
-              {t("header.logout").replaceAll(" ", "\u00A0")}
-            </div>
-          </div>
-        </div>
-      );
-    case "unauthenticated":
-      return (
-        <Link
-          href={"/auth/login"}
-          className="min-w-24 w-24 text-center p-3 bg-font border border-font text-background hover:bg-opacity-0 hover:font-bold hover:text-font transition-all duration-300"
-        >
-          {t("header.login")}
-        </Link>
-      );
-    default:
-      throw new Error("wrong status");
-  }
-}
+//   switch (status) {
+//     case "loading":
+//       return (<div className="skeleton w-24 h-8 opacity-20" />);
+//     case "authenticated":
+//       return (
+//         <div className="relative w-10 h-10 cursor-pointer group ml-6"> 
+//           <UserIcon />
+//           <div className="absolute right-0 top-full bg-font divide-y px-3 py-2 divide-white/15 w-40
+//                   shadow-lg z-50 break-keep
+//                   invisible opacity-0 group-hover:visible group-hover:opacity-100
+//                   transition-all duration-200">
+//             <Link href={"/myInfo"} className="flex items-center gap-3 px-4 py-2 text-sm text-center text-background hover:font-extrabold"> 
+//               <div className="relative w-6 h-6">
+//                 <MyInfoIcon /> 
+//               </div>
+//               {t("header.myInfo").replaceAll(" ", "\u00A0")} 
+//             </Link>
+//             { role === "ADMIN" && 
+//               <Link className="flex items-center gap-3 px-4 py-2 text-sm text-center text-background hover:font-extrabold" href={"/admin"}>
+//                 <div className="relative w-6 h-6">
+//                   <AdminIcon /> 
+//                 </div>
+//                 어드민
+//               </Link>
+//             }
+//             <div className="flex items-center gap-3 px-4 py-2 text-sm text-center text-background hover:font-extrabold" onClick={() => signOut()}>
+//               <div className="relative w-6 h-6">
+//                 <LogoutIcon /> 
+//               </div>
+//               {t("header.logout").replaceAll(" ", "\u00A0")}
+//             </div>
+//           </div>
+//         </div>
+//       );
+//     case "unauthenticated":
+//       return (
+//         <Link
+//           href={"/auth/login"}
+//           className="min-w-24 w-24 text-center p-3 bg-font border border-font text-background hover:bg-opacity-0 hover:font-bold hover:text-font transition-all duration-300"
+//         >
+//           {t("header.login")}
+//         </Link>
+//       );
+//     default:
+//       throw new Error("wrong status");
+//   }
+// }

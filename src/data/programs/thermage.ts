@@ -1,6 +1,6 @@
-import { Program } from '@/types/program';
+import { Program, ProgramWithLanguage } from '@/types/program';
 
-export const thermageData: Program = {
+export const thermageDataKR: Program = {
   id: "thermage",
   title: "써마지 FLX",
   subtitle: "더 발전된 리프팅, 미국 FDA승인",
@@ -56,3 +56,186 @@ export const thermageData: Program = {
     }
   ]
 };
+
+export const thermageDataEN: Program = {
+  id: "thermage",
+  title: "Thermage FLX",
+  subtitle: "Advanced Lifting, U.S. FDA Approved",
+  heroImage: "/images/programs/thermage/hero.png",
+  description: [
+    "Patented radiofrequency technology",
+    "Customized treatment tips optimized for each area",
+    "Collagen regeneration in superficial layers",
+    "Stable firming and wrinkle improvement",
+    "Lifts and tightens the skin"
+  ],
+  sections: [
+    {
+      type: "about",
+      title: "What Is Thermage FLX?",
+      subtitle: "Thermage FLX",
+      content:
+        "Thermage FLX is the latest advancement in Thermage treatments. Thermage delivers brief pulses of high-frequency energy beneath the skin to break down and stimulate regeneration of the collagen pillars that support the dermis. " +
+        "Following the original model, ‘Thermage NXT’ introduced upgrades, and ‘Thermage CPT’ added vibration to reduce discomfort. Compared to 3rd-gen CPT, FLX’s larger tip and enhanced vibration shorten procedure time by 25%. " +
+        "Without surgery or injections, FLX visibly improves wrinkles by denaturing collagen in the dermis immediately upon treatment."
+    },
+    {
+      type: "about",
+      title: "Thermage FLX Effects",
+      content:
+        "Thermage FLX is a non-invasive RF treatment that cools the epidermis while heating the dermis to promote collagen production, improving wrinkles around the eyes and face. " +
+        "You’ll notice immediate tightening post-treatment, and heat retained in the dermis continues to stimulate collagen for up to 2–3 years (results vary). " +
+        "Mild swelling may occur but resolves within hours, allowing cleansing and makeup the same day. Skin continues to improve over 1–2 months, peaking at 3–4 months.",
+      image: "/images/programs/thermage/3-en.png"
+    },
+    {
+      type: "image",
+      imagePath: "/images/programs/thermage/2-en.png"
+    },
+    {
+      type: "processSteps",
+      title: "Benefits of Thermage FLX",
+      subtitle:
+        "Non-invasive treatment with minimized discomfort + collagen regeneration lasting up to 2 years",
+      steps: [
+        {
+          step: 1,
+          title:
+            "Reduced discomfort compared to previous models, enabling treatment without anesthesia.",
+          description: ""
+        },
+        {
+          step: 2,
+          title:
+            "Effective on delicate areas—eye corners, nasolabial folds, and hands—where thin skin and limited vasculature once made lifting difficult.",
+          description: ""
+        },
+        {
+          step: 3,
+          title: "Recommended for both facial and body wrinkles with Thermage FLX.",
+          description: ""
+        },
+        {
+          step: 4,
+          title:
+            "Immediate cleansing and showering post-treatment allow prompt return to daily activities.",
+          description: ""
+        }
+      ]
+    },
+    {
+      type: "about",
+      title: "Authentic Tip Certification",
+      subtitle: "One Genuine Tip Per Person",
+      content:
+        "Thermage FLX treatment tips are single-use consumables. Each patient receives a KFDA-approved genuine tip. " +
+        "Verify authenticity by checking the six-digit certification code during your procedure."
+    },
+    {
+      type: "precautions",
+      title: "Post-Treatment Precautions",
+      precautions: [
+        {
+          content:
+            "If you choose Thermage FLX, be sure to verify that a genuine tip is used."
+        },
+        {
+          content:
+            "Using unverified or recycled tips can reduce effectiveness and pose safety risks, so exercise caution."
+        }
+      ]
+    }
+  ]
+};
+
+export const thermageDataJP: Program = {
+  id: "thermage",
+  title: "サーマジ FLX",
+  subtitle: "進化したリフティング、米国FDA承認",
+  heroImage: "/images/programs/thermage/hero.png",
+  description: [
+    "特許取得済み高周波技術",
+    "施術部位に最適化された専用チップ",
+    "皮膚表面層のコラーゲン再生",
+    "安定した引き締めとしわ改善",
+    "肌を引き締め、リフトアップ効果"
+  ],
+  sections: [
+    {
+      type: "about",
+      title: "サーマジ FLXとは？",
+      subtitle: "Thermage FLX",
+      content:
+        "サーマジ FLXは最新開発のサーマジ施術法です。サーマジは皮膚下に一瞬で高周波エネルギーを送り込み、皮膚を支えるコラーゲン柱を分解・再生させる方法です。初代の次に改良された『Thermage NXT』、その後振動を加え疼痛を軽減した『Thermage CPT』が登場。第3世代CPT比でチップを大口径化し、エネルギー伝達と振動で施術時間を25％短縮したのが第4世代『サーマジ FLX』です。"
+    },
+    {
+      type: "about",
+      title: "サーマジ FLXの効果",
+      content:
+        "サーマジ FLXは表皮を冷却しつつ真皮に熱を加え、コラーゲン再生を促進する非侵襲的高周波治療です。目元や顔のしわを改善し、施術直後にも即時的な引き締め効果を実感できます。さらに、真皮に届いた熱が持続的にコラーゲンを生成し、平均2〜3年にわたり肌の弾力が向上します（個人差あり）。施術後の軽度の腫れは数時間で回復し、当日中の洗顔・メイクが可能です。施術後1〜2ヶ月で肌は持続的に改善し、3〜4ヶ月で効果がピークに達します。",
+      image: "/images/programs/thermage/3-jp.png"
+    },
+    {
+      type: "image",
+      imagePath: "/images/programs/thermage/2-jp.png"
+    },
+    {
+      type: "processSteps",
+      title: "サーマジ FLXの利点",
+      subtitle:
+        "非侵襲的施術で痛みを最小化＋2年間持続するコラーゲン再生効果",
+      steps: [
+        {
+          step: 1,
+          title:
+            "サーマジ FLXは従来モデルに比べ疼痛が軽減され、麻酔なしで施術可能です。",
+          description: ""
+        },
+        {
+          step: 2,
+          title:
+            "目元やほうれい線、手背など、皮膚が薄く血管分布が少ない部位にも効果を発揮し、しわケアの幅を広げます。",
+          description: ""
+        },
+        {
+          step: 3,
+          title: "顔のしわだけでなくボディのしわケアにもサーマジ FLXをおすすめします。",
+          description: ""
+        },
+        {
+          step: 4,
+          title:
+            "施術直後でも洗顔・シャワーが可能で、すぐに日常生活に復帰できます。",
+          description: ""
+        }
+      ]
+    },
+    {
+      type: "about",
+      title: "サーマジ FLX正規チップ認証",
+      subtitle: "1人1つの正規チップ使用を原則としています。",
+      content:
+        "サーマジ FLX施術で使用されるチップは消耗品であり、KFDA（韓国食品医薬品安全処）の承認を受けた正規チップを患者様お一人につき1つ使用します。施術時に6桁の認証番号で正規品を確認してください。"
+    },
+    {
+      type: "precautions",
+      title: "施術後の注意事項",
+      precautions: [
+        {
+          content:
+            "サーマジ FLX施術を受ける場合は、正規チップの使用状況を必ず確認してください。"
+        },
+        {
+          content:
+            "未認証チップや再使用チップを使用すると、効果低下だけでなく安全性にも問題が生じる可能性があるため、注意が必要です。"
+        }
+      ]
+    }
+  ]
+};
+
+export const thermageData: ProgramWithLanguage = new Map([
+  ["kr", thermageDataKR],
+  ["en", thermageDataEN],
+  ["jp", thermageDataJP],
+]);

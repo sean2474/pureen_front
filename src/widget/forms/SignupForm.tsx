@@ -2,11 +2,9 @@
 
 import { ChangeEvent, FormEvent, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
-import { signup } from '@/actions/signup';
 import { EmailInput, PasswordConfirmInput, PasswordInput } from '@/components/Input';
 import { Link } from '@/i18n/navigation';
 import { useTranslations } from 'next-intl';
-import { signIn } from 'next-auth/react';
 
 export function SignupForm() {
   const searchParams = useSearchParams();
@@ -51,21 +49,19 @@ export function SignupForm() {
       return;
     }
 
-    try {
-      // 서버 액션 호출
-      await signup(null, formData);
-      const email = formData.get('email') as string;
-      const password = formData.get('password') as string;
-      await signIn('credentials', {
-        email,
-        password,
-      });
-    } catch (err) {
-      // 서버에서 던진 에러 문구가 있다면 클라이언트에서 setError
-      setError(err as string || '서버에 문제가 발생했습니다.');
-    } finally {
-      setIsLoading(false);
-    }
+    // try {
+    //   await signup(null, formData);
+    //   const email = formData.get('email') as string;
+    //   const password = formData.get('password') as string;
+    //   await signIn('credentials', {
+    //     email,
+    //     password,
+    //   });
+    // } catch (err) {
+    //   setError(err as string || '서버에 문제가 발생했습니다.');
+    // } finally {
+    //   setIsLoading(false);
+    // }
   };
 
   return (

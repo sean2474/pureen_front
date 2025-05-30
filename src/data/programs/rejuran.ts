@@ -1,6 +1,6 @@
-import { Program } from '@/types/program';
+import { Program, ProgramWithLanguage } from '@/types/program';
 
-export const rejuranData: Program = {
+export const rejuranDataKR: Program = {
   id: "rejuran",
   title: "리쥬란 힐러",
   subtitle: "피부결 및 피부톤 개선, DNA 재생",
@@ -83,3 +83,214 @@ export const rejuranData: Program = {
     },
   ]
 };
+
+export const rejuranDataEN: Program = {
+  id: "rejuran",
+  title: "Rejuran Healer",
+  subtitle: "Improves Texture & Tone, DNA Regeneration",
+  heroImage: "/images/programs/rejuran/hero.png",
+  description: [
+    "Rejuran Healer uses polynucleotides (PN) extracted from salmon to regenerate both epidermis and dermis,",
+    "revitalizing thin, tired skin for a healthy, elastic appearance.",
+    "By stimulating cellular renewal from within, it addresses fundamental signs of aging at the DNA level."
+  ],
+  sections: [
+    {
+      type: "about",
+      title: "What Is Rejuran Healer?",
+      subtitle: "REJURAN",
+      content:
+        "Rejuran Healer is an anti-aging injectable that delivers polynucleotides (PN)—a biocompatible skin-regenerating material derived from salmon—directly into the dermis. " +
+        "It activates the skin’s own repair mechanisms to restore structural integrity and hydration, improving elasticity, fine lines, pores, and overall radiance while minimizing adverse effects."
+    },
+    {
+      type: "specialFeature",
+      title: "Key Point of Rejuran Healer",
+      content:
+        "By activating the skin’s natural regenerative capacity, Rejuran Healer restores damaged tissue, " +
+        "supporting long-lasting skin health and elasticity.",
+      imagePath: "/images/programs/rejuran/리쥬란2.png",
+      imagePosition: "left"
+    },
+    {
+      type: "featureGrid",
+      title: "Benefits of Rejuran Healer",
+      columns: 2,
+      features: [
+        {
+          title: "Improved Elasticity",
+          description:
+            "Increases dermal density and thickness to boost elasticity and reinforce the skin barrier."
+        },
+        {
+          title: "Restored Moisture Balance",
+          description:
+            "Rebalances oil and moisture levels to reduce sebum production, refine pores, and smooth texture."
+        },
+        {
+          title: "Enhanced Regeneration",
+          description:
+            "Stimulates intrinsic cell renewal for improved resilience, wrinkle reduction, and diminished scaling."
+        },
+        {
+          title: "High Biocompatibility",
+          description:
+            "Uses salmon-derived PN with excellent safety profile. Fully absorbed within 24 hours for noticeable deep-skin improvement."
+        }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "Recommended For",
+      precautions: [
+        { content: "Those seeking to restore lost elasticity due to aging" },
+        { content: "Those needing sebum reduction and reduced facial redness" },
+        { content: "Those with persistent skin issues beyond fillers or Botox" },
+        { content: "Those who find laser treatments too harsh" },
+        { content: "Those wanting overall facial firming and rejuvenation" }
+      ]
+    },
+    {
+      type: "featureGrid",
+      title: "Rejuran Skin Solutions",
+      subtitle: "REJURAN",
+      columns: 4,
+      features: [
+        { title: "Youthful", description: "Volume" },
+        { title: "Hydration", description: "Recharge" },
+        { title: "Wrinkle", description: "Reduce" },
+        { title: "Elasticity", description: "Enhance" }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "Post-Treatment Care",
+      precautions: [
+        {
+          content:
+            "Do not touch the treated area. Gently cleanse with mild soap and you may apply light makeup."
+        },
+        {
+          content:
+            "Peeling may occur as part of the regeneration process; do not remove flakes manually."
+        },
+        {
+          content:
+            "Avoid lying down for 3–5 hours post-injection to prevent diffusion of the solution."
+        },
+        {
+          content:
+            "Refrain from alcohol, smoking, saunas, steam rooms, and strenuous exercise for about 2 weeks."
+        }
+      ]
+    }
+  ]
+};
+
+export const rejuranDataJP: Program = {
+  id: "rejuran",
+  title: "リジュラン ヒーラー",
+  subtitle: "肌質・トーン改善、DNA再生",
+  heroImage: "/images/programs/rejuran/hero.png",
+  description: [
+    "リジュラン ヒーラーはサーモン由来のポリヌクレオチド（PN）を用い、表皮から真皮まで再生を促進し、",
+    "薄く疲れた肌を健康で弾力のある状態へと回復させます。",
+    "細胞レベルから若返りを実現し、根本的なエイジングサインにアプローチします。"
+  ],
+  sections: [
+    {
+      type: "about",
+      title: "リジュラン ヒーラーとは？",
+      subtitle: "REJURAN",
+      content:
+        "リジュラン ヒーラーはサーモン由来の生体適合性ポリヌクレオチド（PN）を真皮層に注入し、肌本来の再生能力を活性化するアンチエイジング施術です。 " +
+        "皮膚内部の生理的環境を改善し、ハリ・シワ・毛穴・保湿力を向上させながら、安全に肌質を再生します。"
+    },
+    {
+      type: "specialFeature",
+      title: "リジュラン ヒーラーの特長",
+      content:
+        "肌の自然治癒力を高め、損傷した組織を修復することで、健やかで弾力のある肌を維持します。",
+      imagePath: "/images/programs/rejuran/리쥬란2.png",
+      imagePosition: "left"
+    },
+    {
+      type: "featureGrid",
+      title: "リジュラン ヒーラーの効果",
+      columns: 2,
+      features: [
+        {
+          title: "弾力改善",
+          description:
+            "真皮の密度と厚みを高め、肌の弾力アップとバリア機能再生をサポートします。"
+        },
+        {
+          title: "水分バランス回復",
+          description:
+            "皮脂分泌を抑制し、毛穴を引き締め、肌質を滑らかに整えます。"
+        },
+        {
+          title: "肌再生促進",
+          description:
+            "肌本来の再生力を高め、シワ改善や角質除去を促します。"
+        },
+        {
+          title: "高い生体適合性",
+          description:
+            "サーモン由来PNを使用し、副作用がほとんどなく、24時間以内に吸収されます。"
+        }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "こんな方におすすめ",
+      precautions: [
+        { content: "加齢による弾力低下を改善したい方" },
+        { content: "皮脂分泌抑制や顔の赤み改善が必要な方" },
+        { content: "ボトックスやフィラーでは難しい肌悩みを改善したい方" },
+        { content: "レーザー施術が負担に感じる方" },
+        { content: "顔全体のリフトアップと弾力増強を希望する方" }
+      ]
+    },
+    {
+      type: "featureGrid",
+      title: "リジュランのスキンソリューション",
+      subtitle: "REJURAN",
+      columns: 4,
+      features: [
+        { title: "若々しさ", description: "ボリューム" },
+        { title: "保湿", description: "リチャージ" },
+        { title: "シワ", description: "改善" },
+        { title: "弾力", description: "向上" }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "施術後の注意事項",
+      precautions: [
+        {
+          content:
+            "施術部位は触れずに、優しく洗顔し軽いメイクが可能です。"
+        },
+        {
+          content:
+            "皮むけが生じても自然に剥がれるまで触れないでください。"
+        },
+        {
+          content:
+            "注入後3～5時間は横にならずに過ごしてください。"
+        },
+        {
+          content:
+            "飲酒、喫煙、サウナ、激しい運動は約2週間避けてください。"
+        }
+      ]
+    }
+  ]
+};
+
+export const rejuranData: ProgramWithLanguage = new Map([
+  ["kr", rejuranDataKR],
+  ["en", rejuranDataEN],
+  ["jp", rejuranDataJP],
+]);

@@ -2,7 +2,6 @@ import { Input, NewPasswordInput, PasswordConfirmInput, PasswordInput } from "@/
 import { Tab } from "@/components/Tab"
 import { OrderInfo, OrderItemInfo, OrderStatus, orderStatusArray } from "@/types/order"
 import AddressForm from "@/widget/forms/AddressForm"
-import { getSession } from "next-auth/react"
 import { getTranslations } from "next-intl/server"
 import Image from "next/image"
 
@@ -13,7 +12,6 @@ export default async function InfoPage({
   searchParams?: Promise<{ [key: string]: string | string[] | undefined }>;
 }) {
   const tab = (await searchParams)?.tab
-  const session = await getSession();
   const t = await getTranslations("info");
   const isLoading = false;
 
@@ -81,8 +79,8 @@ export default async function InfoPage({
               <p className="text-sm text-subfont">Update your personal details here.</p>
             </div>
             <div className="p-4 pb-8 space-y-4 border-b border-font/30">
-              <Input label={t("personal.name")} name={'name'} type={'text'} defaultValue={session?.user.name || ""} bgColor="white" />
-              <Input label={t("personal.email")} name={'email'} type={'text'} defaultValue={session?.user.email || ""} bgColor="white" />
+              <Input label={t("personal.name")} name={'name'} type={'text'} defaultValue={""} bgColor="white" />
+              <Input label={t("personal.email")} name={'email'} type={'text'} defaultValue={""} bgColor="white" />
               <Input label={t("personal.phone")} name={'phone'} type={'tel'} bgColor="white" />
             </div>
             <div className="p-4">

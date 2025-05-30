@@ -1,13 +1,8 @@
-import { auth } from '@/lib/auth';
 import Image from 'next/image';
-import { getLocale, getTranslations } from 'next-intl/server';
+import { getTranslations } from 'next-intl/server';
 import { SignupForm } from '@/widget/forms/SignupForm';
-import { redirect } from 'next/navigation';
 
 export default async function LoginPage() {
-  const session = await auth();
-  if (session) redirect(`/${await getLocale()}/`)
-
   const t = await getTranslations("info");
 
   return ( 

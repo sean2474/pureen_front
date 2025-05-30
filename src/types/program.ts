@@ -1,3 +1,5 @@
+import { Language } from "@/i18n/languages";
+
 export interface ProgramInfo {
   id: string;
   title: string;
@@ -130,6 +132,8 @@ export type ProgramSection =
 export type Program = ProgramInfo & {
   sections: ProgramSection[];
 };
+
+export type ProgramWithLanguage = Map<Language, Program>;
 
 // 타입과 서브타입에 따른 프로그램 매핑 인터페이스
 export interface ProgramTypeMap {

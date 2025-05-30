@@ -1,15 +1,10 @@
-import { auth } from '@/lib/auth';
 import { Link } from '@/i18n/navigation';
 import Image from 'next/image';
-import { getLocale, getTranslations } from 'next-intl/server';
+import { getTranslations } from 'next-intl/server';
 import { InfoForm } from '@/widget/forms/InfoForm';
-import { redirect } from 'next/navigation';
 
 export default async function Page() {
   const t = await getTranslations("signup.info");
-
-  const session = await auth();
-  if (!session) redirect(`/${await getLocale()}/auth/login`)
 
   return ( 
     <main className='flex center'>

@@ -1,6 +1,6 @@
-import { Program } from "@/types/program";
+import { Program, ProgramWithLanguage } from '@/types/program';
 
-export const ldmData: Program = {
+export const ldmDataKR: Program = {
   id: "ldm",
   title: "유럽의 명품 LDM",
   subtitle: "피부노화의 원인을 잡아주는",
@@ -83,3 +83,229 @@ export const ldmData: Program = {
     }
   ]
 };
+
+export const ldmDataEN: Program = {
+  id: "ldm",
+  title: "European Premium LDM",
+  subtitle: "Targeting the Root Causes of Skin Aging",
+  heroImage: "/images/programs/ldm/hero.png",
+  description: [
+    "The LDM laser targets the causes of skin aging and restores hyaluronic acid (GAG) balance, resulting in hydrated, dewy skin."
+  ],
+  sections: [
+    {
+      type: "keyPoints",
+      title: "Effects of LDM Treatment",
+      points: [
+        {
+          title: "Hyaluron",
+          content: "Balances hyaluronic acid (GAG) to create dewy, radiant skin."
+        },
+        {
+          title: "Improved Skin Balance",
+          content: "Promotes balanced skin tissue expression with excellent skin-balancing effects."
+        },
+        {
+          title: "Enhanced Skin Defense",
+          content: "Reduces triggers of skin troubles and diseases to strengthen the skin’s natural defense."
+        },
+        {
+          title: "Collagen Production",
+          content: "Supports continuous collagen production."
+        }
+      ]
+    },
+    {
+      type: "processSteps",
+      title: "Advantages of LDM",
+      steps: [
+        {
+          step: 1,
+          title: "No pain or swelling—no downtime. (No numbing cream required)",
+          description: ""
+        },
+        {
+          step: 2,
+          title:
+            "Patented LDM (Local Dynamic Microwaves) technology delivers immediate improvement in skin texture and tone.",
+          description: ""
+        },
+        {
+          step: 3,
+          title: "Improves skin health without irritation.",
+          description: ""
+        },
+        {
+          step: 4,
+          title:
+            "Simultaneously addresses tightening/lifting and other skin concerns in one treatment.",
+          description: ""
+        },
+        {
+          step: 5,
+          title:
+            "Enhances effects and reduces side effects when combined with other treatments (laser, RF, fillers, surgery, etc.).",
+          description: ""
+        }
+      ]
+    },
+    {
+      type: "beforeAfter",
+      title: "Before & After LDM Treatment",
+      items: [
+        {
+          title: "Acid Mantle & Hydration Improvement",
+          before: "/images/programs/ldm/before1-en.jpg",
+          after: "/images/programs/ldm/after1-en.jpg"
+        },
+        {
+          title: "Surface Elasticity Improvement",
+          before: "/images/programs/ldm/before2-en.jpg",
+          after: "/images/programs/ldm/after2-en.jpg"
+        }
+      ]
+    },
+    {
+      type: "featureGrid",
+      title: "LDM Treatment Programs",
+      columns: 2,
+      features: [
+        {
+          title: "Dewy Lifting",
+          description:
+            "An effective treatment for skin hydration, elasticity, fine lines, and pore refinement."
+        },
+        {
+          title: "LDM Self-Regeneration Therapy",
+          description:
+            "Stimulates skin regeneration, pore refinement, tone improvement, and trouble control."
+        },
+        {
+          title: "LDM Redness Therapy",
+          description:
+            "Improves texture, tightens pores, and treats facial redness and other skin troubles."
+        },
+        {
+          title: "LDM Acne Vaccine",
+          description:
+            "Improves texture, refines pores, and prevents/reduces acne, redness, and scarring."
+        }
+      ]
+    }
+  ]
+};
+
+export const ldmDataJP: Program = {
+  id: "ldm",
+  title: "ヨーロッパ製プレミアムLDM",
+  subtitle: "肌老化の原因にアプローチ",
+  heroImage: "/images/programs/ldm/hero.png",
+  description: [
+    "LDMレーザーは肌老化の原因を捉え、ヒアルロン（GAG）のバランスを整えて、乾燥せずしっとりとした肌へ導きます。"
+  ],
+  sections: [
+    {
+      type: "keyPoints",
+      title: "LDM施術の効果",
+      points: [
+        {
+          title: "ヒアルロン",
+          content: "ヒアルロン（GAG）のバランスを整え、しっとりとした水滴のような肌を作ります。"
+        },
+        {
+          title: "肌バランス向上",
+          content: "バランスのとれた皮膚組織の発現を促し、優れたスキンバランス効果をもたらします。"
+        },
+        {
+          title: "肌防御機能強化",
+          content: "肌トラブルや疾患の誘発を緩和し、肌の防御力を高めます。"
+        },
+        {
+          title: "コラーゲン",
+          content: "コラーゲンの持続的な生成をサポートします。"
+        }
+      ]
+    },
+    {
+      type: "processSteps",
+      title: "LDMのメリット",
+      steps: [
+        {
+          step: 1,
+          title:
+            "痛みや腫れがなく、日常生活に支障をきたしません。（施術時に麻酔クリーム不要）",
+          description: ""
+        },
+        {
+          step: 2,
+          title:
+            "特許取得済みのLDM（Local Dynamic Micro wave）技術により、施術直後に肌質とトーンの改善を実感できます。",
+          description: ""
+        },
+        {
+          step: 3,
+          title: "肌刺激なしで健康的に肌を改善できます。",
+          description: ""
+        },
+        {
+          step: 4,
+          title:
+            "タイトニング／リフティング美容施術と肌トラブル改善を同時に行えます。",
+          description: ""
+        },
+        {
+          step: 5,
+          title:
+            "他の施術（レーザー、RF、フィラー、手術など）と併用すると効果UP、副作用DOWN。",
+          description: ""
+        }
+      ]
+    },
+    {
+      type: "beforeAfter",
+      title: "LDM施術前後の肌",
+      items: [
+        {
+          title: "肌の酸性膜と水分改善",
+          before: "/images/programs/ldm/before1-jp.jpg",
+          after: "/images/programs/ldm/after1-jp.jpg"
+        },
+        {
+          title: "肌表面の弾力改善",
+          before: "/images/programs/ldm/before2-jp.jpg",
+          after: "/images/programs/ldm/after2-jp.jpg"
+        }
+      ]
+    },
+    {
+      type: "featureGrid",
+      title: "LDMの多様な治療プログラム",
+      columns: 2,
+      features: [
+        {
+          title: "ドロップリフティング",
+          description: "肌の水分、弾力、小ジワ、毛穴に効果的な治療"
+        },
+        {
+          title: "LDMセルフ再生法",
+          description: "肌再生（真皮層）、毛穴、トーン、トラブルに効果的な治療"
+        },
+        {
+          title: "LDMフェイシャルレッドネス",
+          description: "肌質、毛穴、顔の赤み、肌トラブルに効果的な治療"
+        },
+        {
+          title: "LDMアクネワクチン",
+          description:
+            "肌質、毛穴、ニキビ、ニキビの赤み、ニキビ跡の予防と軽減に効果的な治療"
+        }
+      ]
+    }
+  ]
+};
+
+export const ldmData: ProgramWithLanguage = new Map([
+  ["kr", ldmDataKR],
+  ["en", ldmDataEN],
+  ["jp", ldmDataJP],
+]);
