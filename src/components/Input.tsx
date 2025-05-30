@@ -1,6 +1,6 @@
 "use client";
 
-import { useLocale, useTranslations } from "next-intl"
+import { useTranslations } from "next-intl"
 import { ChangeEventHandler, FocusEventHandler, PropsWithChildren, useState } from "react";
 import Image from "next/image";
 

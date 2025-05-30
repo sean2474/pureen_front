@@ -1,18 +1,8 @@
-'use client';
-
 import ScrollReveal from '../ScrollReveal';
 import { Divider } from '../Divider';
+import { ComparisonTableSection } from '@/types/program';
 
-interface ComparisonItem {
-  title: string;
-  description?: string;
-  features: string[];
-}
-
-interface DeviceComparisonTableProps {
-  title: string;
-  subtitle?: string;
-  items: ComparisonItem[];
+interface DeviceComparisonTableProps extends Omit<ComparisonTableSection, 'type'> {
   bgColor?: string;
 }
 

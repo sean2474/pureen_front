@@ -2,10 +2,9 @@ import { Input, NewPasswordInput, PasswordConfirmInput, PasswordInput } from "@/
 import { Tab } from "@/components/Tab"
 import { OrderInfo, OrderItemInfo, OrderStatus, orderStatusArray } from "@/types/order"
 import AddressForm from "@/widget/forms/AddressForm"
-import { PrismaClient } from "@prisma/client"
 import { getSession } from "next-auth/react"
 import { getTranslations } from "next-intl/server"
-
+import Image from "next/image"
 
 // TODO: add i18n
 export default async function InfoPage({
@@ -147,42 +146,7 @@ export default async function InfoPage({
   )
 }
 
-/**
- * 특정 userId의 주문(배송 관련) 정보를 반환하는 함수
- * @param userId - 주문을 조회할 사용자의 ID
- * @returns 주문 정보 배열 (OrderInfo[])
- */
-export async function getShippingInfo(userId: string): Promise<OrderInfo[]> {
-  const prisma = new PrismaClient();
-  const orders = await prisma.order.findMany({
-    where: { userId },
-    include: {
-      orderItems: true, // 각 주문의 주문 아이템 포함
-    },
-  });
-
-  // 주문 정보를 OrderInfo 타입에 맞게 매핑하여 반환
-  return orders.map(order => ({
-    id: order.id,
-    totalAmount: order.totalAmount,
-    status: order.status as OrderStatus,
-    orderItems: order.orderItems.map(item => ({
-      id: item.id,
-      subMenuId: item.subMenuId,
-      quantity: item.quantity,
-      price: item.price,
-      title: item.title,
-      description: item.description,
-      imageUrl: item.imageUrl
-    })),
-    createdAt: order.createdAt,
-    updatedAt: order.updatedAt,
-    deliveredAt: order.deliveredAt ?? undefined,
-    address: order.address
-  }));
-}
-
-export function getOrderStatusIndex(status: OrderStatus): number {
+function getOrderStatusIndex(status: OrderStatus): number {
   return orderStatusArray.findIndex(
     (s) => s.toLowerCase() === status.toLowerCase()
   );
@@ -285,7 +249,7 @@ const OrderBlock = ({order} : {order: OrderInfo}) => {
 const ItemCard = ({item, key}: {item: OrderItemInfo, key: number}) => (
   <div className="flex items-center gap-3 p-2 border border-font rounded-md bg-secondary/90 shadow-sm" key={key}>
     <div className="w-16 h-16 bg-gray-100 rounded-md flex items-center justify-center overflow-hidden">
-      <img src={item.imageUrl} alt="Product" className="object-cover" />
+      <Image src={item.imageUrl} alt="Product" fill className="object-cover" />
     </div>
     <div className="flex-1">
       <p className="font-medium">{item.title}</p>

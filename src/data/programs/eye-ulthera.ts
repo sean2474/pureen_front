@@ -4,8 +4,7 @@ export const eyeUltheraData: Program = {
   id: "eye-ulthera",
   title: "아이울쎼라",
   subtitle: "수술없이 탄력있는 눈가 만들기",
-  // TODO: 이미지 바꾸기
-  heroImage: "/images/programs/eye-ulthera/1.png",
+  heroImage: "/images/programs/eye-ulthera/hero.png",
   description: [
     "아이울쎼라(Eye Ulthera)는 수술없이 고강도 초음파를 이용하여, 진피층부터 피부 노화의 원인이 되는 SMAS 층까지 다양한 깊이의 팁을 활용해 맞춤 타겟팅을 하며 수술없이 탄력있는 눈가를 만들어 어려보이는 얼굴을 만들어줍니다."
   ],

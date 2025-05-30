@@ -49,13 +49,13 @@ export const ldmData: Program = {
       items: [
         {
           title: "피부 산성막 및 수분 개선",
-          before: "/images/programs/ldm/1.jpg",
-          after: "/images/programs/ldm/2.jpg"
+          before: "/images/programs/ldm/before1-ko.jpg", // 형식 : before1-ko.jpg, before1-en.jpg, before1-jp.jpg
+          after: "/images/programs/ldm/after1-ko.jpg", // 형식 : after1-ko.jpg, after1-en.jpg, after1-jp.jpg
         },
         {
           title: "피부 표면 탄력 개선",
-          before: "/images/programs/ldm/3.jpg",
-          after: "/images/programs/ldm/4.jpg"
+          before: "/images/programs/ldm/before2-ko.jpg", // 형식 : before2-ko.jpg, before2-en.jpg, before2-jp.jpg
+          after: "/images/programs/ldm/after2-ko.jpg" // 형식 : after2-ko.jpg, after2-en.jpg, after2-jp.jpg
         }
       ]
     },

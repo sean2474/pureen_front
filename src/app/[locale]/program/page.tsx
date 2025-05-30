@@ -44,46 +44,41 @@ export default async function Page({
       // 각 섹션별 컴포넌트 렌더링
       switch(section.type) {
         case 'about': {
-          const aboutSection = section as any;
           return (
             <DeviceAbout
               key={`${section.type}-${index}`}
-              title={aboutSection.title}
-              subtitle={aboutSection.subtitle}
-              content={aboutSection.content}
-              image={aboutSection.image}
+              title={section.title}
+              subtitle={section.subtitle}
+              content={section.content}
+              image={section.image}
               bgColor={bgColor}
             />
           );
         }
         
         case 'keyPoints': {
-          const keyPointsSection = section as any;
           return (
             <DeviceKeyPoints
               key={`${section.type}-${index}`}
-              title={keyPointsSection.title}
-              points={keyPointsSection.points}
-              bulletStyle={(keyPointsSection.bulletStyle as "bullet" | "number" | "check" | "none" | undefined)}
+              title={section.title}
+              points={section.points}
+              bulletStyle={(section.bulletStyle as "bullet" | "number" | "check" | "none" | undefined)}
               bgColor={bgColor}
             />
           );
         }
           
         case 'processSteps': {
-          const processStepsSection = section as any;
-          // 프로세스 스텝 데이터 변환 - step 속성 추가
-          const processSteps = processStepsSection.steps.map((step: any, idx: number) => ({
+          const processSteps = section.steps.map((step, idx) => ({
             step: step.step || idx + 1,
             title: step.title,
             description: step.description,
-            imagePath: step.image || step.imagePath
           }));
           
           return (
             <DeviceProcessSteps
               key={`${section.type}-${index}`}
-              title={processStepsSection.title}
+              title={section.title}
               steps={processSteps}
               bgColor={bgColor}
             />
@@ -91,9 +86,7 @@ export default async function Page({
         }
           
         case 'treatmentSteps': {
-          const treatmentStepsSection = section as any;
-          // 트리트먼트 스텝 데이터 변환 - step 속성 추가
-          const treatmentSteps = treatmentStepsSection.steps.map((step: any) => ({
+          const treatmentSteps = section.steps.map((step) => ({
             step: step.step,
             title: step.title,
             subtitle: step.subtitle,
@@ -104,7 +97,7 @@ export default async function Page({
           return (
             <DeviceTreatmentSteps
               key={`${section.type}-${index}`}
-              title={treatmentStepsSection.title}
+              title={section.title}
               steps={treatmentSteps}
               bgColor={bgColor}
             />
@@ -112,36 +105,32 @@ export default async function Page({
         }
           
         case 'targetConditions': {
-          const targetConditionsSection = section as any;
           return (
             <DeviceTargetConditions
               key={`${section.type}-${index}`}
-              title={targetConditionsSection.title}
-              conditions={targetConditionsSection.conditions}
+              title={section.title}
+              conditions={section.conditions}
               bgColor={bgColor}
             />
           );
         }
           
         case 'specialFeature': {
-          const specialFeatureSection = section as any;
           return (
             <DeviceSpecialFeature
               key={`${section.type}-${index}`}
-              title={specialFeatureSection.title}
-              subtitle={specialFeatureSection.subtitle}
-              content={specialFeatureSection.content}
-              imagePath={specialFeatureSection.imagePath}
-              imagePosition={(specialFeatureSection.imagePosition as "left" | "right") || "right"}
+              title={section.title}
+              subtitle={section.subtitle}
+              content={section.content}
+              imagePath={section.imagePath}
+              imagePosition={(section.imagePosition as "left" | "right") || "right"}
               bgColor={bgColor}
             />
           );
         }
           
         case 'comparisonTable': {
-          const comparisonTableSection = section as any;
-          // 비교 테이블 데이터 변환 - features 속성 추가
-          const comparisonItems = comparisonTableSection.items.map((item: any) => ({
+          const comparisonItems = section.items.map((item) => ({
             title: item.title,
             left: item.left,
             right: item.right,
@@ -151,8 +140,8 @@ export default async function Page({
           return (
             <DeviceComparisonTable
               key={`${section.type}-${index}`}
-              title={comparisonTableSection.title}
-              subtitle={comparisonTableSection.subtitle}
+              title={section.title}
+              subtitle={section.subtitle}
               items={comparisonItems}
               bgColor={bgColor}
             />
@@ -160,18 +149,16 @@ export default async function Page({
         }
           
         case 'effects': {
-          const effectsSection = section as any;
           return (
             <DeviceFeatureGrid
               key={`${section.type}-${index}`}
-              title={effectsSection.title}
-              content={effectsSection.content}
-              subtitle={effectsSection.subtitle}
-              features={effectsSection.effects.map((effect: any) => ({
+              title={section.title}
+              content={section.content}
+              subtitle={section.subtitle}
+              features={section.effects.map((effect) => ({
                 title: effect.title,
                 description: effect.description,
                 icon: effect.icon,
-                image: effect.image
               }))}
               columns={3}
               bgColor={bgColor}
@@ -180,75 +167,69 @@ export default async function Page({
         }
           
         case 'featureGrid': {
-          const featureGridSection = section as any;
           return (
             <DeviceFeatureGrid
               key={`${section.type}-${index}`}
-              title={featureGridSection.title}
-              subtitle={featureGridSection.subtitle}
-              content={featureGridSection.content}
-              features={featureGridSection.features}
-              columns={featureGridSection.columns || 3}
+              title={section.title}
+              subtitle={section.subtitle}
+              content={section.content}
+              features={section.features}
+              columns={section.columns || 3}
               bgColor={bgColor}
             />
           );
         }
 
         case 'recommendations': {
-          const recommendationsSection = section as any;
           return (
             <DevicePrecautions
               key={`${section.type}-${index}`}
-              title={recommendationsSection.title}
-              precautions={recommendationsSection.recommendations}
+              title={section.title}
+              precautions={section.recommendations}
               bgColor={bgColor}
             />
           );
         }
           
         case 'image': {
-          const imageSection = section as any;
           return (
             <DeviceImage
               key={`${section.type}-${index}`}
-              imagePath={imageSection.imagePath}
+              imagePath={section.imagePath}
               bgColor={bgColor}
             />
           );
         }
           
         case 'beforeAfter': {
-          const beforeAfterSection = section as any;
           return (
             <DeviceBeforeAfter
               key={`${section.type}-${index}`}
-              title={beforeAfterSection.title}
-              subtitle={beforeAfterSection.subtitle}
-              items={beforeAfterSection.items}
+              title={section.title}
+              subtitle={section.subtitle}
+              items={section.items}
               bgColor={bgColor}
             />
           );
         }
           
         case 'precautions': {
-          const precautionsSection = section as any;
           return (
             <DevicePrecautions
               key={`${section.type}-${index}`}
-              title={precautionsSection.title}
-              precautions={precautionsSection.precautions}
+              title={section.title}
+              precautions={section.precautions}
               bgColor={bgColor}
             />
           );
         }
           
         case 'faq': {
-          const faqSection = section as any;
           return (
             <DeviceFAQ
               key={`${section.type}-${index}`}
-              title={faqSection.title}
-              faqs={faqSection.faqs}
+              title={section.title}
+              faqs={section.faqs}
               bgColor={bgColor}
             />
           );

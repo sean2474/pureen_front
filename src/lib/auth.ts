@@ -19,7 +19,7 @@ export const config = {
   adapter: {
     ...PrismaAdapter(prisma),
     async linkAccount(data: AdapterAccount) {
-      const { refresh_token_expires_in, ...cleanData } = data; // 불필요 필드 제거
+      const { ...cleanData } = data; // 불필요 필드 제거
       return prisma.account.create({ data: cleanData });
     },
   },

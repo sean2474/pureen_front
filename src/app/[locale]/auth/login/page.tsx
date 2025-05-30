@@ -19,7 +19,6 @@ export default async function LoginPage() {
   const session = await auth();
   if (session) redirect(`/${await getLocale()}/`)
 
-  const locale = await getLocale();
   const t = await getTranslations();
 
   return ( 

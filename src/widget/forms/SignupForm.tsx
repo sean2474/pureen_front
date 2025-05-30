@@ -5,7 +5,7 @@ import { useSearchParams } from 'next/navigation';
 import { signup } from '@/actions/signup';
 import { EmailInput, PasswordConfirmInput, PasswordInput } from '@/components/Input';
 import { Link } from '@/i18n/navigation';
-import { useLocale, useTranslations } from 'next-intl';
+import { useTranslations } from 'next-intl';
 import { signIn } from 'next-auth/react';
 
 export function SignupForm() {
@@ -60,9 +60,9 @@ export function SignupForm() {
         email,
         password,
       });
-    } catch (err: any) {
+    } catch (err) {
       // 서버에서 던진 에러 문구가 있다면 클라이언트에서 setError
-      setError(err.message || '서버에 문제가 발생했습니다.');
+      setError(err as string || '서버에 문제가 발생했습니다.');
     } finally {
       setIsLoading(false);
     }

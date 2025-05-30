@@ -91,7 +91,7 @@ export type ComparisonTableSection = {
   type: 'comparisonTable';
   title: string;
   subtitle?: string;
-  items: { title: string; left?: string; right?: string; description?: string; features?: string[] }[];
+  items: { title: string; left?: string; right?: string; description?: string; features: string[] }[];
   images?: string[];
 };
 
@@ -146,6 +146,6 @@ export type Program = ProgramInfo & {
 // 타입과 서브타입에 따른 프로그램 매핑 인터페이스
 export interface ProgramTypeMap {
   [type: string]: {
-    [subType: string]: any;
+    [subType: string]: ProgramSection;
   };
 }

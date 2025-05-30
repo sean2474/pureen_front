@@ -16,9 +16,11 @@ export async function fillInfo(_: { error?: string} | null | undefined, formData
 
   const session = await auth();
 
+  if (!session || !session?.user.email) return { error: "unauthorized" };
+
   try {
     await prisma?.user.update({
-      where: { email: session?.user.email! },
+      where: { email: session.user.email },
       data: { address: `${address}, ${detail}, ${zipCode}`, name: name }
     });
   } catch (error) {

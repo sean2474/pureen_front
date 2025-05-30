@@ -94,7 +94,7 @@ export async function sendVerificationEmail(email: string, token: number): Promi
 
   const base64EncodedEmail = base64Encode(emailContent);
 
-  const response = await gmail.users.messages.send({
+  await gmail.users.messages.send({
     userId: "me",
     requestBody: {
       raw: base64EncodedEmail,

@@ -1,5 +1,3 @@
-'use client';
-
 import Image from 'next/image';
 import { Divider } from '../Divider';
 import ScrollReveal from '../ScrollReveal';

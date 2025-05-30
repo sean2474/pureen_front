@@ -1,5 +1,3 @@
-'use client';
-
 import { Divider } from "../Divider";
 import ScrollReveal from "../ScrollReveal";
 import { KeyPointsSection } from "@/types/program";

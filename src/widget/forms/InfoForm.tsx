@@ -1,7 +1,7 @@
 'use client';
 
 import { Input } from '@/components/Input';
-import { useLocale, useTranslations } from 'next-intl';
+import { useTranslations } from 'next-intl';
 import { useActionState } from 'react';
 import AddressForm from './AddressForm';
 import { useSession } from 'next-auth/react';

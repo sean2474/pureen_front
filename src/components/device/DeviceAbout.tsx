@@ -1,5 +1,3 @@
-'use client';
-
 import Image from "next/image";
 import ScrollReveal from "../ScrollReveal";
 import { AboutSection } from "@/types/program";

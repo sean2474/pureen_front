@@ -4,7 +4,7 @@ export const ultheraData: Program = {
   id: "ulthera",
   title: "울쎄라 Ulthera",
   subtitle: "절개없는 초음파 이미징 장치로 안전하게 시술하는 안면 성형술 시스템",
-  heroImage: "https://lh7-rt.googleusercontent.com/docsz/AD_4nXdJ7PGZ1y_z_go6je7JA5rFD2yA4z0YiV04lXi5eazhkRtzUvY8ky0MPbTjFQFKdRrMPdYq-kvcSjucC1m7_taURUuDuwRAOuHxB47sXNrsxaRlSj-XDufmXXpi7PofKJY3GYZkpQ?key=CQz3hROyl6yXJM-AEPEu-NdB",
+  heroImage: "/images/programs/ulthera/hero.png",
   description: [
     "울쎄라는 하이프 나이프(HIFU-Knife) 즉, 고강도 집적 초음파를 이용한 최초의 성형 장비로 칼을 대지 않고 안면 거상술을 하는 장비입니다.",
     "절개하지 않아도 장착된 초음파 이미징 장치로 시술 부위를 보면서 시술할 수 있는 안전한 시스템입니다."

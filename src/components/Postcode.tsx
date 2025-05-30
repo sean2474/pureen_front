@@ -1,6 +1,6 @@
 'use client';
 
-import { Dispatch, SetStateAction, useEffect, useRef, useState } from 'react';
+import { Dispatch, SetStateAction, useEffect, useRef } from 'react';
 import { CloseIcon } from './Icons';
 
 interface PostcodeProps {
@@ -10,6 +10,7 @@ interface PostcodeProps {
 
 declare global {
   interface Window {
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
     daum: any;
   }
 }

@@ -1,6 +1,5 @@
 import { redirect } from "@/i18n/navigation";
 import { auth } from "@/lib/auth"
-import { log } from "console"
 import { getLocale } from "next-intl/server";
 
 export default async function CheckPage() {

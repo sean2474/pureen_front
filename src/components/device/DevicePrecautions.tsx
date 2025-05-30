@@ -1,5 +1,3 @@
-'use client';
-
 import ScrollReveal from '../ScrollReveal';
 import { Divider } from '../Divider';
 import { PrecautionsSection } from '@/types/program';

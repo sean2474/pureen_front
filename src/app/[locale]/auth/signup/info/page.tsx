@@ -8,8 +8,8 @@ import { redirect } from 'next/navigation';
 export default async function Page() {
   const t = await getTranslations("signup.info");
 
-  // const session = await auth();
-  // if (!session) redirect(`/${await getLocale()}/auth/login`)
+  const session = await auth();
+  if (!session) redirect(`/${await getLocale()}/auth/login`)
 
   return ( 
     <main className='flex center'>

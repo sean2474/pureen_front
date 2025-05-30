@@ -3,12 +3,9 @@
 import { useEffect, useState } from "react";
 import Image from "next/image";
 import { Link, usePathname } from "@/i18n/navigation";
-import { signOut, useSession } from "next-auth/react";
 import { Hamburger } from "@/components/Hamburger";
 import { PlusMinusButton } from "@/components/PlusMinusButton";
 import { useTranslations } from "next-intl";
-import { AdminIcon, LogoutIcon, MyInfoIcon, UserIcon } from "@/components/Icons";
-import { getUserRole } from "@/actions/getUserRole";
 import { LanguageBtn } from "@/components/Buttons";
 
 export const Header = () => {
@@ -20,22 +17,8 @@ export const Header = () => {
   // 모바일 아코디언 (열려있는 섹션)
   const [prevOpenSection, setPrevOpenSection] = useState<number | null>(null);
   const [openSection, setOpenSection] = useState<number | null>(null);
-
-  const [ role, setRole ] = useState<"USER" | "ADMIN" | undefined>();
-
+  
   const pathname = usePathname();
-
-  const { data: session, status } = useSession();
-
-  useEffect(() => {
-    if (session) {
-      "use server";
-      getUserRole(session.user.email || "")
-      .then((role) => {
-        setRole(role);
-      });
-    }
-  }, [session]);
 
   // 스크롤 감지
   useEffect(() => {
@@ -80,25 +63,6 @@ export const Header = () => {
       ],
     },
     {
-      title: t("header.menu.pigment"),
-      items: [
-        {
-          name: t("header.submenu.revliteSi"),
-          href: "/program?type=skin&sub=revlite-si",
-        },
-        {
-          name: t("header.submenu.gmax"),
-          href: "/program?type=skin&sub=gmax-pro",
-        },
-        {
-          name: t("header.submenu.picoway"),
-          href: "/program?type=skin&sub=pico-way",
-        },
-        { name: t("header.submenu.gv"), href: "/program?type=skin&sub=gv-laser" },
-        { name: t("header.submenu.ldm"), href: "/program?type=skin&sub=ldm" },
-      ],
-    },
-    {
       title: t("header.menu.elastic"),
       items: [
         {
@@ -120,20 +84,6 @@ export const Header = () => {
       ],
     },
     {
-      title: t("header.menu.acne"),
-      items: [
-        {
-          name: t("header.submenu.clearToning"),
-          href: "/program?type=acne&sub=clear-toning",
-        },
-        {
-          name: t("header.submenu.agnes"),
-          href: "/program?type=acne&sub=agnes",
-        },
-        { name: t("header.submenu.drt"), href: "/program?type=acne&sub=drt" },
-      ],
-    },
-    {
       title: t("header.menu.booster"),
       items: [
         {
@@ -150,14 +100,42 @@ export const Header = () => {
         },
       ],
     },
+    {
+      title: t("header.menu.pigment"),
+      items: [
+        {
+          name: t("header.submenu.revliteSi"),
+          href: "/program?type=skin&sub=revlite-si",
+        },
+        {
+          name: t("header.submenu.gmax"),
+          href: "/program?type=skin&sub=gmax-pro",
+        },
+        {
+          name: t("header.submenu.picoway"),
+          href: "/program?type=skin&sub=pico-way",
+        },
+        { name: t("header.submenu.gv"), href: "/program?type=skin&sub=gv-laser" },
+        { name: t("header.submenu.ldm"), href: "/program?type=skin&sub=ldm" },
+      ],
+    },
+    {
+      title: t("header.menu.acne"),
+      items: [
+        {
+          name: t("header.submenu.clearToning"),
+          href: "/program?type=acne&sub=clear-toning",
+        },
+        {
+          name: t("header.submenu.agnes"),
+          href: "/program?type=acne&sub=agnes",
+        },
+        { name: t("header.submenu.drt"), href: "/program?type=acne&sub=drt" },
+      ],
+    },
   ];
 
   const singleItems = [
-    {
-      name: t("header.menu.store"),
-      href: "/store",
-      target: "",
-    },
     {
       name: t("header.menu.inquiry"),
       href: "https://pf.kakao.com/_fhxhWu",
@@ -178,55 +156,6 @@ export const Header = () => {
       target: s.target,
     })),
   ];
-
-  const UserBtn = () => {
-    switch (status) {
-      case "loading":
-        return (<div className="skeleton w-24 h-8 opacity-20" />);
-      case "authenticated":
-        return (
-          <div className="relative w-10 h-10 cursor-pointer group ml-6"> 
-            <UserIcon />
-            <div className="absolute right-0 top-full bg-font divide-y px-3 py-2 divide-white/15 w-40
-                    shadow-lg z-50 break-keep
-                    invisible opacity-0 group-hover:visible group-hover:opacity-100
-                    transition-all duration-200">
-              <Link href={"/myInfo"} className="flex items-center gap-3 px-4 py-2 text-sm text-center text-background hover:font-extrabold"> 
-                <div className="relative w-6 h-6">
-                  <MyInfoIcon /> 
-                </div>
-                {t("header.myInfo").replaceAll(" ", "\u00A0")} 
-              </Link>
-              { role === "ADMIN" && 
-                <Link className="flex items-center gap-3 px-4 py-2 text-sm text-center text-background hover:font-extrabold" href={"/admin"}>
-                  <div className="relative w-6 h-6">
-                    <AdminIcon /> 
-                  </div>
-                  어드민
-                </Link>
-              }
-              <div className="flex items-center gap-3 px-4 py-2 text-sm text-center text-background hover:font-extrabold" onClick={() => signOut()}>
-                <div className="relative w-6 h-6">
-                  <LogoutIcon /> 
-                </div>
-                {t("header.logout").replaceAll(" ", "\u00A0")}
-              </div>
-            </div>
-          </div>
-        );
-      case "unauthenticated":
-        return (
-          <Link
-            href={"/auth/login"}
-            className="min-w-24 w-24 text-center p-3 bg-font border border-font text-background hover:bg-opacity-0 hover:font-bold hover:text-font transition-all duration-300"
-          >
-            {t("header.login")}
-          </Link>
-        );
-      default:
-        throw new Error("wrong status");
-    }
-  }
 
   if (pathname.includes("/auth")) return <></>;
   
