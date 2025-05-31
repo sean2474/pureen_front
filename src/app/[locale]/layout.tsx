@@ -1,8 +1,7 @@
 import "../globals.css";
-import { Metadata } from 'next';
 
 import { NextIntlClientProvider } from 'next-intl';
-import { getMessages, getLocale } from 'next-intl/server';
+import { getMessages } from 'next-intl/server';
 import { Analytics } from '@vercel/analytics/react';
 import { SpeedInsights } from '@vercel/speed-insights/next';
 
@@ -10,68 +9,55 @@ import { Header } from '@/widget/Header';
 import { SnsButtons } from '@/widget/SnsButtons';
 import { Footer } from '@/widget/Footer';
 import FirebaseProvider from "@/context/FireBaseProvider";
-import { Locale } from "@/i18n/languages";
 
-export async function generateMetadata(): Promise<Metadata> {
-  const locale = await getLocale() as Locale;
-  
-  // Default metadata for all pages
-  const title = locale === 'kr' ? "퓨린피부과" :
-               locale === 'en' ? "Pureen Dermatology Clinic" :
-               "ピュリーン皮膚科クリニック";
-  
-  const description = locale === 'kr' ? "김연진의 퓨린피부과의원에 오신 것을 환영합니다. 퓨린피부과는 시작부터 지금까지 안전과 좋은 제품, 청결을 가장 중요시합니다." :
-                     locale === 'en' ? "Welcome to Dr. Kim Yeon-jin's Pureen Dermatology Clinic. From the beginning, Pureen Dermatology has always prioritized safety, quality products, and cleanliness." :
-                     "キム・ヨンジンのピュリーン皮膚科クリニックへようこそ。ピュリーン皮膚科は開院当初から、安全と良質な製品、清潔を最優先にしています。";
-  
+const Head = ({ locale }: { locale: string }) => {
   // Base URL for the website
   const baseUrl = "https://drpureen.com";
   
-  // OG image path
-  const ogImagePath = "/icons/pureen_icon.png";
-  const ogImageUrl = `${baseUrl}${ogImagePath}`;
+  // Determine content based on locale
+  const title = locale === 'kr' ? "퓨린피부과" :
+              locale === 'en' ? "Pureen Dermatology Clinic" :
+              "ピュリーン皮膚科クリニック";
+              
+  const description = locale === 'kr' ? "김연진의 퓨린피부과의원에 오신 것을 환영합니다. 퓨린피부과는 시작부터 지금까지 안전과 좋은 제품, 청결을 가장 중요시합니다." :
+                    locale === 'en' ? "Welcome to Dr. Kim Yeon-jin's Pureen Dermatology Clinic. From the beginning, Pureen Dermatology has always prioritized safety, quality products, and cleanliness." :
+                    "キム・ヨンジンのピュリーン皮膚科クリニックへようこそ。ピュリーン皮膚科は開院当初から、安全と良質な製品、清潔を最優先にしています。";
   
-  return {
-    metadataBase: new URL(baseUrl),
-    title,
-    description,
-    // Default Open Graph metadata
-    openGraph: {
-      title,
-      description,
-      url: baseUrl,
-      siteName: title,
-      images: [{
-        url: ogImageUrl,
-        width: 1200,
-        height: 630,
-        alt: title
-      }],
-      locale,
-      type: "website"
-    },
-    // Twitter card metadata
-    twitter: {
-      card: "summary_large_image",
-      title,
-      description,
-      images: [ogImageUrl],
-      creator: "@pureen_derm",
-      site: "@pureen_derm"
-    },
-    icons: {
-      icon: "/icon.ico",
-      apple: "/icons/pureen_icon.png"
-    },
-    alternates: {
-      canonical: baseUrl,
-      languages: {
-        'ko': `${baseUrl}/kr`,
-        'en': `${baseUrl}/en`,
-        'ja': `${baseUrl}/jp`
-      }
-    }
-  };
+  // Image path
+  const imagePath = "/icons/pureen_icon.png";
+  const imageUrl = `${baseUrl}${imagePath}`;
+  
+  return (
+    <head>
+      {/* Primary metadata */}
+      <meta name="description" content={description} />
+      
+      {/* Open Graph protocol - required properties */}
+      <meta property="og:title" content={title} />
+      <meta property="og:type" content="website" />
+      <meta property="og:image" content={imageUrl} />
+      <meta property="og:url" content={`${baseUrl}/${locale}`} />
+      
+      {/* Open Graph protocol - optional properties */}
+      <meta property="og:description" content={description} />
+      <meta property="og:site_name" content={title} />
+      <meta property="og:locale" content={
+        locale === 'kr' ? 'ko_KR' : 
+        locale === 'en' ? 'en_US' : 
+        'ja_JP'} />
+      
+      {/* Open Graph protocol - structured image properties */}
+      <meta property="og:image:width" content="1106" />
+      <meta property="og:image:height" content="1211" />
+      <meta property="og:image:alt" content={`${title} logo`} />
+      
+      {/* Twitter Card metadata */}
+      <meta property="twitter:card" content="summary_large_image" />
+      <meta property="twitter:title" content={title} />
+      <meta property="twitter:description" content={description} />
+      <meta property="twitter:image" content={imageUrl} />
+    </head>
+  );
 }
 
 export default async function LocaleLayout({ children, params }: { children: React.ReactNode, params: Promise<{locale: string}> }) {
@@ -80,6 +66,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
 
   return (
     <html lang={locale} className="scroll-smooth">
+      <Head locale={locale} />
       <FirebaseProvider>
       <body className={`antialiased ${locale !== "jp" ? "break-keep" : "break-all"}`}>
         <NextIntlClientProvider messages={messages}>
