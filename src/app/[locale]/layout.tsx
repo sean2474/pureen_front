@@ -11,20 +11,27 @@ import { Footer } from '@/widget/Footer';
 import FirebaseProvider from "@/context/FireBaseProvider";
 
 const Head = ({ locale }: { locale: string }) => {
-  // Base URL for the website
   const baseUrl = "https://drpureen.com";
   
-  // Determine content based on locale
-  const title = locale === 'kr' ? "퓨린피부과" :
-              locale === 'en' ? "Pureen Dermatology Clinic" :
-              "ピュリーン皮膚科クリニック";
+  const title = 
+    locale === 'kr' 
+      ? "퓨린피부과" 
+      : locale === 'en' 
+      ? "Dr. Pureen" 
+      : "ピュリーン皮膚科ク";
               
-  const description = locale === 'kr' ? "김연진의 퓨린피부과의원에 오신 것을 환영합니다. 퓨린피부과는 시작부터 지금까지 안전과 좋은 제품, 청결을 가장 중요시합니다." :
-                    locale === 'en' ? "Welcome to Dr. Kim Yeon-jin's Pureen Dermatology Clinic. From the beginning, Pureen Dermatology has always prioritized safety, quality products, and cleanliness." :
-                    "キム・ヨンジンのピュリーン皮膚科クリニックへようこそ。ピュリーン皮膚科は開院当初から、安全と良質な製品、清潔を最優先にしています。";
+  const description = 
+    locale === 'kr' 
+      ? "김연진의 퓨린피부과의원에 오신 것을 환영합니다. 퓨린피부과는 시작부터 지금까지 안전과 좋은 제품, 청결을 가장 중요시합니다." :
+    locale === 'en' 
+      ? "Welcome to Dr. Kim Yeon-jin's Pureen Dermatology Clinic. From the beginning, Pureen Dermatology has always prioritized safety, quality products, and cleanliness." 
+      : "キム・ヨンジンのピュリーン皮膚科クリニックへようこそ。ピュリーン皮膚科は開院当初から、安全と良質な製品、清潔を最優先にしています。";
   
-  // Image path
-  const imagePath = "/icons/pureen_icon.png";
+  const imagePath = "/main_logo2.png";
+  const imageWidth = "2595";
+  const imageHeight = "1211";
+  const imageAlt = `${title} logo`;
+
   const imageUrl = `${baseUrl}${imagePath}`;
   
   return (
@@ -47,9 +54,9 @@ const Head = ({ locale }: { locale: string }) => {
         'ja_JP'} />
       
       {/* Open Graph protocol - structured image properties */}
-      <meta property="og:image:width" content="1106" />
-      <meta property="og:image:height" content="1211" />
-      <meta property="og:image:alt" content={`${title} logo`} />
+      <meta property="og:image:width" content={imageWidth} />
+      <meta property="og:image:height" content={imageHeight} />
+      <meta property="og:image:alt" content={imageAlt} />
       
       {/* Twitter Card metadata */}
       <meta property="twitter:card" content="summary_large_image" />
