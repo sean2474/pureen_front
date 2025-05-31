@@ -1,10 +1,10 @@
 import { NaverMap } from "@/components/NaverMap";
-import { Language } from "@/i18n/languages";
+import { Locale } from "@/i18n/languages";
 import { getTranslations, getLocale } from "next-intl/server";
 
 export default async function HomePage() {
   const t = await getTranslations();
-  const locale = await getLocale() as Language;
+  const locale = await getLocale() as Locale;
 
   return (
     <div className="pt-16 lg:pt-0 flex w-dvw flex-col lg:flex-row">

@@ -14,7 +14,7 @@ import { drtData } from './drt';
 import { ldmData } from './ldm';
 import { revliteSiData } from './revlite-si';
 import { ProgramWithLanguage } from '@/types/program';
-import { Language, languages } from '@/i18n/languages';
+import { Locale, LOCALES } from '@/i18n/languages';
 
 // 프로그램 데이터 맵핑
 const programMap: Record<string, ProgramWithLanguage> = {
@@ -40,7 +40,7 @@ const programMap: Record<string, ProgramWithLanguage> = {
  * @param id 프로그램 ID
  * @returns 프로그램 데이터
  */
-export function getProgramById(id: string, language: Language = languages[0]) {
+export function getProgramById(id: string, language: Locale = LOCALES[0]) {
   // 모든 프로그램 데이터를 순회하면서 ID가 일치하는 프로그램 찾기
   for (const key in programMap) {
     const program = programMap[key];
@@ -51,4 +51,8 @@ export function getProgramById(id: string, language: Language = languages[0]) {
     }
   }
   return undefined;
+}
+
+export function getProgramList() {
+  return Object.keys(programMap);
 }

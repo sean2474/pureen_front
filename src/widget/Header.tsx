@@ -64,86 +64,43 @@ export const Header = () => {
     {
       title: t("header.menu.elastic"),
       items: [
-        {
-          name: t("header.submenu.thermage"),
-          href: "/program?type=elastic&sub=thermage",
-        },
-        {
-          name: t("header.submenu.ulthera"),
-          href: "/program?type=elastic&sub=ulthera",
-        },
-        {
-          name: t("header.submenu.eyeUlthera"),
-          href: "/program?type=elastic&sub=eye-ulthera",
-        },
-        {
-          name: t("header.submenu.potenza"),
-          href: "/program?type=elastic&sub=potenza",
-        },
+        { name: t("header.submenu.thermage"), href: "/program?sub=thermage" },
+        { name: t("header.submenu.ulthera"), href: "/program?sub=ulthera" },
+        { name: t("header.submenu.eyeUlthera"), href: "/program?sub=eye-ulthera" },
+        { name: t("header.submenu.potenza"), href: "/program?sub=potenza" },
       ],
     },
     {
       title: t("header.menu.booster"),
       items: [
-        {
-          name: t("header.submenu.skinBotox"),
-          href: "/program?type=booster&sub=skinbotox",
-        },
-        {
-          name: t("header.submenu.rejuran"),
-          href: "/program?type=booster&sub=rejuran",
-        },
-        {
-          name: t("header.submenu.juvelook"),
-          href: "/program?type=booster&sub=juve-look",
-        },
+        { name: t("header.submenu.skinBotox"), href: "/program?sub=skinbotox" },
+        { name: t("header.submenu.rejuran"), href: "/program?sub=rejuran" },
+        { name: t("header.submenu.juvelook"), href: "/program?sub=juve-look" },
       ],
     },
     {
       title: t("header.menu.pigment"),
       items: [
-        {
-          name: t("header.submenu.revliteSi"),
-          href: "/program?type=skin&sub=revlite-si",
-        },
-        {
-          name: t("header.submenu.gmax"),
-          href: "/program?type=skin&sub=gmax-pro",
-        },
-        {
-          name: t("header.submenu.picoway"),
-          href: "/program?type=skin&sub=pico-way",
-        },
-        { name: t("header.submenu.gv"), href: "/program?type=skin&sub=gv-laser" },
-        { name: t("header.submenu.ldm"), href: "/program?type=skin&sub=ldm" },
+        { name: t("header.submenu.revliteSi"), href: "/program?sub=revlite-si" },
+        { name: t("header.submenu.gmax"), href: "/program?sub=gmax-pro" },
+        { name: t("header.submenu.picoway"), href: "/program?sub=pico-way" },
+        { name: t("header.submenu.gv"), href: "/program?sub=gv-laser" },
+        { name: t("header.submenu.ldm"), href: "/program?sub=ldm" },
       ],
     },
     {
       title: t("header.menu.acne"),
       items: [
-        {
-          name: t("header.submenu.clearToning"),
-          href: "/program?type=acne&sub=clear-toning",
-        },
-        {
-          name: t("header.submenu.agnes"),
-          href: "/program?type=acne&sub=agnes",
-        },
-        { name: t("header.submenu.drt"), href: "/program?type=acne&sub=drt" },
+        { name: t("header.submenu.clearToning"), href: "/program?sub=clear-toning" },
+        { name: t("header.submenu.agnes"), href: "/program?sub=agnes" },
+        { name: t("header.submenu.drt"), href: "/program?sub=drt" },
       ],
     },
   ];
 
   const singleItems = [
-    {
-      name: t("header.menu.schedule"),
-      href: "/schedule",
-    },
-    {
-      name: t("header.menu.inquiry"),
-      href: "https://pf.kakao.com/_fhxhWu",
-      target: "_blank",
-    },
+    { name: t("header.menu.schedule"), href: "/schedule" },
+    { name: t("header.menu.inquiry"), href: "https://pf.kakao.com/_fhxhWu", target: "_blank" },
   ];
 
   const desktopMenu = [

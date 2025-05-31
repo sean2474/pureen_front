@@ -5,7 +5,7 @@ import { getProgramById } from "@/data/programs";
 import { DeviceSection } from "@/components/device";
 import { DeviceHero } from "@/components/device/DeviceHero";
 import { getLocale } from "next-intl/server";
-import { Language } from "@/i18n/languages";
+import { Locale } from "@/i18n/languages";
 
 export default async function Page({
   searchParams
@@ -14,7 +14,7 @@ export default async function Page({
 }) {
   const params = await searchParams;
   const subType = params.sub as string || "";
-  const locale = await getLocale() as Language;
+  const locale = await getLocale() as Locale;
   
   const programInfo = getProgramById(subType, locale);
 

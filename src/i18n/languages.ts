@@ -1,2 +1,2 @@
-export type Language = "kr" | "en" | "jp";
-export const languages: Language[] = ["kr", "en", "jp"];
+export type Locale = "kr" | "en" | "jp";
+export const LOCALES: Locale[] = ["kr", "en", "jp"];
