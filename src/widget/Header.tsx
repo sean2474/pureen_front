@@ -59,7 +59,6 @@ export const Header = () => {
         { name: t("header.submenu.staff"), href: "/about/staff" },
         { name: t("header.submenu.map"), href: "/about/map" },
         { name: t("header.submenu.gallery"), href: "/about/gallery" },
-        { name: t("header.menu.schedule"), href: "/schedule" },
       ],
     },
     {
@@ -136,6 +135,10 @@ export const Header = () => {
   ];
 
   const singleItems = [
+    {
+      name: t("header.menu.schedule"),
+      href: "/schedule",
+    },
     {
       name: t("header.menu.inquiry"),
       href: "https://pf.kakao.com/_fhxhWu",
