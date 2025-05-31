@@ -107,7 +107,7 @@ export default async function HomePage() {
         <div className="flex center mt-10 mb-14">
           <ScrollReveal side="top" className="">
             <Link href="https://m.booking.naver.com/booking/13/bizes/487902" target="_blank" rel="noopener noreferrer" className="border border-font bg-font text-background font-bold text-lg rounded px-6 py-3 mt-3 hover:bg-background hover:text-font transition-all duration-500">
-              지금 예약하러 가기 
+              {t("home.bookingButton")}
             </Link>
           </ScrollReveal>
         </div>
@@ -193,8 +193,8 @@ export default async function HomePage() {
               {t("home.pureenDermDescription")}
             </ScrollReveal>
 
-            <div className="flex my-5 gap-3 items-center justify-start">
-              <ScrollReveal side="bottom" delay="300ms">
+            <div className="flex my-5 gap-3 items-center justify-start flex-wrap">
+              <ScrollReveal side="bottom" delay="300ms" className="mb-3">
                 <Link
                   href={"/about/map"}
                   className="
@@ -203,18 +203,13 @@ export default async function HomePage() {
                     hover:bg-font/20 transition-all duration-300
                   "
                 >
-                  <LocationIcon
-                    className="
-                      w-6 h-6 mr-2 text-font
-                      transition-colors duration-300
-                    "
-                  />
+                  <LocationIcon className="w-6 h-6 mr-2 text-font transition-colors duration-300" />
                   {t("home.locationButton")}
                 </Link>
               </ScrollReveal>
-              <ScrollReveal side="bottom" delay="300ms">
+              <ScrollReveal side="bottom" delay="400ms" className="mb-3">
                 <Link href="https://m.booking.naver.com/booking/13/bizes/487902" target="_blank" rel="noopener noreferrer" className="border border-font bg-font text-background text-lg rounded-full px-5 py-3 hover:bg-background hover:text-font transition-all duration-500">
-                  지금 예약하러 가기 
+                  {t("home.bookingButton")}
                 </Link>
               </ScrollReveal>
             </div>
