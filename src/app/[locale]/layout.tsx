@@ -27,7 +27,7 @@ const Head = ({ locale }: { locale: string }) => {
       ? "Welcome to Dr. Kim Yeon-jin's Pureen Dermatology Clinic. From the beginning, Pureen Dermatology has always prioritized safety, quality products, and cleanliness." 
       : "キム・ヨンジンのピュリーン皮膚科クリニックへようこそ。ピュリーン皮膚科は開院当初から、安全と良質な製品、清潔を最優先にしています。";
   
-  const imagePath = "/main_logo2.png";
+  const imagePath = "/og_logo.png";
   const imageWidth = "2595";
   const imageHeight = "1211";
   const imageAlt = `${title} logo`;
