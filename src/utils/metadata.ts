@@ -1,6 +1,6 @@
 import { getProgramById } from "@/data/programs";
 import { Locale } from "@/i18n/languages";
-import { getLocale, getTranslations } from "next-intl/server";
+import { getLocale } from "next-intl/server";
 
 /**
  * 메타데이터 유틸리티 함수
