@@ -59,10 +59,9 @@ export async function generateMetadata(): Promise<Metadata> {
       creator: "@pureen_derm",
       site: "@pureen_derm"
     },
-    // Other metadata
     icons: {
-      icon: "/favicon.ico",
-      apple: "/apple-icon.png"
+      icon: "/icon.ico",
+      apple: "/icons/pureen_icon.png"
     },
     alternates: {
       canonical: baseUrl,
