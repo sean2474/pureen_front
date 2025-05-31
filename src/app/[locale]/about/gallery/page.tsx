@@ -1,4 +1,14 @@
 import Image from "next/image";
+import { Metadata } from "next";
+import { getPageMetadata } from "@/utils/metadata";
+
+export async function generateMetadata(): Promise<Metadata> {
+  const metadata = await getPageMetadata("aboutGallery");
+  return {
+    title: metadata.title,
+    description: metadata.description
+  };
+}
 
 export default function Page() {
   // 1부터 7까지 배열 생성

@@ -1,6 +1,16 @@
 import { NaverMap } from "@/components/NaverMap";
 import { Locale } from "@/i18n/languages";
 import { getTranslations, getLocale } from "next-intl/server";
+import { Metadata } from "next";
+import { getPageMetadata } from "@/utils/metadata";
+
+export async function generateMetadata(): Promise<Metadata> {
+  const metadata = await getPageMetadata("aboutMap");
+  return {
+    title: metadata.title,
+    description: metadata.description
+  };
+}
 
 export default async function HomePage() {
   const t = await getTranslations();

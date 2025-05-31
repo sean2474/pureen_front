@@ -1,10 +1,11 @@
 import ScrollReveal from '@/components/ScrollReveal';
-import { getTranslations } from "next-intl/server";
 import Image from "next/image";
+import { Metadata } from "next";
+import { getTranslations } from "next-intl/server";
+import { getPageMetadata } from "@/utils/metadata";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
-// 의사 정보 인터페이스
 interface DoctorProfile {
   name: string;
   subTitle?: string;
@@ -15,7 +16,6 @@ interface DoctorProfile {
   }[];
 }
 
-// t 함수로 번역을 읽어서, DoctorProfile[] 반환
 function getDoctorProfiles(t: (key: string) => string): DoctorProfile[] {
   return [
     {
@@ -152,6 +152,14 @@ function getDoctorProfiles(t: (key: string) => string): DoctorProfile[] {
   ];
 }
 
+export async function generateMetadata(): Promise<Metadata> {
+  const metadata = await getPageMetadata("aboutStaff");
+  return {
+    title: metadata.title,
+    description: metadata.description
+  };
+}
+
 export default async function HomePage({ params }: { params: Promise<{ locale: string }> }) {
   // locale & 메시지 로딩
   const { locale } = await params;
@@ -184,12 +192,14 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
             className="object-cover hidden lg:block"
             fill
             alt="banner 1"
+            priority
           />
           <Image
             src="/staff/banner-1-mb.jpg"
             className="object-cover lg:hidden"
             fill
             alt="banner 1"
+            priority
           />
         </div>
         <div className="h-full flex flex-col justify-end pb-20 lg:justify-center items-center relative z-10 w-3/4 lg:w-1/2 max-w-2xl">

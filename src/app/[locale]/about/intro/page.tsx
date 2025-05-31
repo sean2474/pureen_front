@@ -2,28 +2,22 @@
 
 import { Divider } from "@/components/Divider";
 import ScrollReveal from '@/components/ScrollReveal';
-import { getTranslations } from "next-intl/server";
-import Image from "next/image";
-import { notFound } from "next/navigation";
 import React from "react";
+import { Metadata } from "next";
+import Image from "next/image";
+import { getTranslations } from "next-intl/server";
+import { getPageMetadata } from "@/utils/metadata";
 
-export default async function HomePage({
-  params
-}: {
-  params: Promise<{ locale: string }>;
-}) {
-  // locale 불러오기
-  const { locale } = await params;
+export async function generateMetadata(): Promise<Metadata> {
+  const metadata = await getPageMetadata("aboutIntro");
+  return {
+    title: metadata.title,
+    description: metadata.description
+  };
+}
 
-  let messages;
-  try {
-    messages = (await import(`/messages/${locale}.json`)).default;
-  } catch {
-    notFound();
-  }
-
-  // t() 생성
-  const t = await getTranslations({ locale, messages });
+export default async function HomePage() {
+  const t = await getTranslations();
 
   return (
     <main>
@@ -84,7 +78,7 @@ export default async function HomePage({
       </section>
 
       {/* Section 4 */}
-      <section className="flex flex-col items-center justify-center py-20 mb-5 gap-10 w-3/4 m-auto text-center font-bold">
+      <section id="7-promises" className="flex flex-col items-center justify-center py-20 mb-5 gap-10 w-3/4 m-auto text-center font-bold">
         <ScrollReveal side="top" className="text-xl text-font">
           {t("aboutIntro.section4.heading1")} <span className="text-light">{t("aboutIntro.section4.heading2")}</span>
         </ScrollReveal>
@@ -104,7 +98,7 @@ export default async function HomePage({
       </section>
 
       {/* Section 5 */}
-      <section className="flex bg-secondary flex-col md:flex-row p-5 md:p-0">
+      <section id="clean-system" className="flex bg-secondary flex-col md:flex-row p-5 md:p-0">
         <div className="flex flex-col text-font items-start justify-center text-start gap-2 w-full md:w-[33%] order-2 m-1 md:m-auto">
           <ScrollReveal side="left" className="title font-extrabold">
             {t("aboutIntro.section5.heading")}

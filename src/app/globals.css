@@ -27,8 +27,7 @@ body {
   color: var(--foreground);
   background: var(--background);
   font-family: "GowunBatang";
-  color: #383838;
-  margin: 0;
+  @apply m-0 text-[#383838];
 }
 
 .scroll-reveal-show {

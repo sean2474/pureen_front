@@ -7,6 +7,16 @@ import Image from "next/image";
 
 import { getLocale, getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
+import { Metadata } from "next";
+import { getPageMetadata } from "@/utils/metadata";
+
+export async function generateMetadata(): Promise<Metadata> {
+  const metadata = await getPageMetadata("home");
+  return {
+    title: metadata.title,
+    description: metadata.description,
+  };
+}
 
 export default async function HomePage() {
   const locale = await getLocale();
@@ -35,59 +45,63 @@ export default async function HomePage() {
           </ScrollReveal>
 
           <div className="grid grid-rows-2 lg:grid-cols-2 lg:grid-rows-1 gap-1">
-            <ScrollReveal delay="50ms">
-              <div className="relative w-72 h-72 transition-all duration-500 hover:scale-[1.01] overflow-hidden group cursor-pointer">
-                <Image
-                  src={"/main_page/banner_1.png"}
-                  alt={""}
-                  fill={true}
-                  className="absolute z-0 filter hover:scale-125 transition-all duration-1000"
-                />
-                <div className="w-full h-full absolute bg-black opacity-50 z-10 pointer-events-none" />
-                <div
-                  className="w-full h-full absolute z-20 pointer-events-none text-white 
-                  flex flex-col justify-between py-12 items-center gap-4
-                "
-                >
-                  <div className="text-3xl">
-                    {t("home.banner1Title")}
-                  </div>
-                  <div className="text-sm text-balance text-center leading-snug w-11/12">
-                    {t("home.banner1Description")}
-                  </div>
-                  <div className="border border-white rounded px-3 py-1 mt-3 group-hover:bg-white group-hover:text-font transition-all duration-500">
-                    {t("home.banner1Button")}
+            <Link href={"/about/intro#7-promises"}>
+              <ScrollReveal delay="50ms">
+                <div className="relative w-72 h-72 transition-all duration-500 hover:scale-[1.01] overflow-hidden group cursor-pointer">
+                  <Image
+                    src={"/main_page/banner_1.png"}
+                    alt={""}
+                    fill={true}
+                    className="absolute z-0 filter hover:scale-125 transition-all duration-1000"
+                  />
+                  <div className="w-full h-full absolute bg-black opacity-50 z-10 pointer-events-none" />
+                  <div
+                    className="w-full h-full absolute z-20 pointer-events-none text-white 
+                    flex flex-col justify-between py-12 items-center gap-4
+                  "
+                  >
+                    <div className="text-3xl">
+                      {t("home.banner1Title")}
+                    </div>
+                    <div className="text-sm text-balance text-center leading-snug w-11/12">
+                      {t("home.banner1Description")}
+                    </div>
+                    <div className="border border-white rounded px-3 py-1 mt-3 group-hover:bg-white group-hover:text-font transition-all duration-500">
+                      {t("home.banner1Button")}
+                    </div>
                   </div>
                 </div>
-              </div>
-            </ScrollReveal>
+              </ScrollReveal>
+            </Link>
 
-            <ScrollReveal delay="100ms">
-              <div className="relative w-72 h-72 transition-all duration-500 hover:scale-[1.01] overflow-hidden group cursor-pointer">
-                <Image
-                  src={"/main_page/banner_2.png"}
-                  alt={""}
-                  fill={true}
-                  className="absolute z-0 filter hover:scale-125 transition-all duration-1000"
-                />
-                <div className="w-full h-full absolute bg-black opacity-50 z-10 pointer-events-none" />
-                <div
-                  className="w-full h-full absolute z-20 pointer-events-none text-white 
-                  flex flex-col justify-between py-12 items-center gap-4
-                "
-                >
-                  <div className="text-3xl">
-                    {t("home.banner2Title")}
-                  </div>
-                  <div className="text-sm text-balance text-center leading-snug w-11/12">
-                    {t("home.banner2Description")}
-                  </div>
-                  <div className="border border-white rounded px-3 py-1 mt-3 group-hover:bg-white group-hover:text-font transition-all duration-500">
-                    {t("home.banner2Button")}
+            <Link href={"/about/intro#clean-system"}>
+              <ScrollReveal delay="100ms">
+                <div className="relative w-72 h-72 transition-all duration-500 hover:scale-[1.01] overflow-hidden group cursor-pointer">
+                  <Image
+                    src={"/main_page/banner_2.png"}
+                    alt={""}
+                    fill={true}
+                    className="absolute z-0 filter hover:scale-125 transition-all duration-1000"
+                  />
+                  <div className="w-full h-full absolute bg-black opacity-50 z-10 pointer-events-none" />
+                  <div
+                    className="w-full h-full absolute z-20 pointer-events-none text-white 
+                    flex flex-col justify-between py-12 items-center gap-4
+                  "
+                  >
+                    <div className="text-3xl">
+                      {t("home.banner2Title")}
+                    </div>
+                    <div className="text-sm text-balance text-center leading-snug w-11/12">
+                      {t("home.banner2Description")}
+                    </div>
+                    <div className="border border-white rounded px-3 py-1 mt-3 group-hover:bg-white group-hover:text-font transition-all duration-500">
+                      {t("home.banner2Button")}
+                    </div>
                   </div>
                 </div>
-              </div>
-            </ScrollReveal>
+              </ScrollReveal>
+            </Link>
           </div>
         </div>
       </section>

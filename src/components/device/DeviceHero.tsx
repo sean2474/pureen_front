@@ -65,6 +65,7 @@ export const DeviceHero: React.FC<DeviceHeroProps> = ({
                 alt={`${title} Device`}
                 fill
                 className="object-contain"
+                priority
               />
             </ScrollReveal>
           </div>
