@@ -104,6 +104,13 @@ export default async function HomePage() {
             </Link>
           </div>
         </div>
+        <div className="flex center mt-10 mb-14">
+          <ScrollReveal side="top" className="">
+            <Link href="https://m.booking.naver.com/booking/13/bizes/487902" target="_blank" rel="noopener noreferrer" className="border border-font bg-font text-background font-bold text-lg rounded px-6 py-3 mt-3 hover:bg-background hover:text-font transition-all duration-500">
+              지금 예약하러 가기 
+            </Link>
+          </ScrollReveal>
+        </div>
       </section>
 
       {/* 유튜브 섹션 */}
@@ -174,36 +181,44 @@ export default async function HomePage() {
         </div>
         <div className="w-full lg:w-1/2 h-full flex flex-col px-10 items-center justify-center">
           <section className="w-1/2 min-w-96 h-full flex flex-col justify-center gap-1 p-2 px-4">
-            <div className="text-lg lg:text-xl mt-10">
+            <ScrollReveal side="top" className="text-lg lg:text-xl mt-10">
               {t("home.pureSkinGreen")}
-            </div>
+            </ScrollReveal>
 
-            <div className="text-3xl lg:text-5xl leading-tight font-bold">
+            <ScrollReveal side="left" delay="100ms" className="text-3xl lg:text-5xl leading-tight font-bold">
               {t("home.pureenDermTitle")}
-            </div>
+            </ScrollReveal>
 
-            <div className="text-base lg:text-lg mt-4 mr-10">
+            <ScrollReveal side="left" delay="200ms" className="text-base lg:text-lg mt-4 mr-10">
               {t("home.pureenDermDescription")}
+            </ScrollReveal>
+
+            <div className="flex my-5 gap-3 items-center justify-start">
+              <ScrollReveal side="bottom" delay="300ms">
+                <Link
+                  href={"/about/map"}
+                  className="
+                    group w-40 text-font py-3 px-5 flex items-center justify-center 
+                    rounded-full border-2 border-font font-bold
+                    hover:bg-font/20 transition-all duration-300
+                  "
+                >
+                  <LocationIcon
+                    className="
+                      w-6 h-6 mr-2 text-font
+                      transition-colors duration-300
+                    "
+                  />
+                  {t("home.locationButton")}
+                </Link>
+              </ScrollReveal>
+              <ScrollReveal side="bottom" delay="300ms">
+                <Link href="https://m.booking.naver.com/booking/13/bizes/487902" target="_blank" rel="noopener noreferrer" className="border border-font bg-font text-background text-lg rounded-full px-5 py-3 hover:bg-background hover:text-font transition-all duration-500">
+                  지금 예약하러 가기 
+                </Link>
+              </ScrollReveal>
             </div>
 
-            <Link
-              href={"/about/map"}
-              className="
-                group w-40 my-5
-                bg-font text-white py-3 px-5 flex items-center justify-center 
-                rounded-full border-2 border-font
-                hover:bg-secondary hover:text-font transition-all duration-300
-              "
-            >
-              <LocationIcon
-                className="
-                  w-6 h-6 mr-2 
-                  text-white group-hover:text-font
-                  transition-colors duration-300
-                "
-              />
-              {t("home.locationButton")}
-            </Link>
           </section>
         </div>
       </section>
