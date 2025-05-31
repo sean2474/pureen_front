@@ -13,7 +13,7 @@ import FirebaseProvider from "@/context/FireBaseProvider";
  
 export const metadata: Metadata = {
   title: "퓨린피부과",
-  description: "Generated Sean Park",
+  description: "김연진의 퓨린피부과의원에 오신 것을 환영합니다.",
 };
 
 export default async function LocaleLayout({ children, params }: { children: React.ReactNode, params: Promise<{locale: string}> }) {
