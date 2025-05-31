@@ -1,0 +1,34 @@
+{
+  "common": {
+    "siteName": "Pureen Dermatology Clinic",
+    "siteDescription": "Welcome to Dr. Kim Yeon-jin’s Pureen Dermatology Clinic. From the beginning, Pureen Dermatology has always prioritized safety, quality products, and cleanliness."
+  },
+  "home": {
+    "title": "Pureen Dermatology Clinic",
+    "description": "Welcome to Dr. Kim Yeon-jin’s Pureen Dermatology Clinic. From the beginning, Pureen Dermatology has always prioritized safety, quality products, and cleanliness."
+  },
+  "aboutIntro": {
+    "title": "Clinic Introduction",
+    "description": "Introducing Pureen Dermatology’s core values, seven promises, and clean system. We specialize in a variety of skin concerns including acne, firmness, boosters, and skincare."
+  },
+  "aboutStaff": {
+    "title": "Medical Staff",
+    "description": "Meet the medical staff at Pureen Dermatology. Our experienced and professional team treats a wide range of skin issues including acne, firmness, boosters, and skincare."
+  },
+  "aboutMap": {
+    "title": "Location & Directions",
+    "description": "Find Pureen Dermatology’s location and directions. We provide parking information to help you visit us conveniently."
+  },
+  "aboutGallery": {
+    "title": "Gallery",
+    "description": "A gallery showcasing the interior facilities and atmosphere of Pureen Dermatology. Experience a comfortable and clean environment during your visit."
+  },
+  "program": {
+    "title": "Treatment Programs",
+    "description": "Explore the various dermatological treatment programs at Pureen Dermatology. Browse information on elasticity treatments, boosters, skincare, acne solutions, and more."
+  },
+  "schedule": {
+    "title": "Clinic Hours",
+    "description": "Clinic hours at Pureen Dermatology – check our weekday, weekend, and holiday schedules along with any closures."
+  }
+}
