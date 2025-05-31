@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://drpureen.com
+
+# Sitemaps
+Sitemap: https://drpureen.com/sitemap.xml
