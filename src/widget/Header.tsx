@@ -299,7 +299,7 @@ export const Header = () => {
             </div>
 
             <div className="max-w-[150px] mt-2 ml-2">
-              <LineBtn />
+              {locale === "jp" && <LineBtn />}
             </div>
 
             {/* 언어 스위치 + 로그인 */}

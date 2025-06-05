@@ -21,10 +21,9 @@ export default async function HomePage() {
 
   return (
     <main>
-      {/* Banner */}
       <section className="bg-white relative text-balance w-full h-svh overflow-hidden">
         <div className="bg-[url('/intro/banner-1-mb.jpg')] md:bg-[url('/intro/banner.jpg')] bg-cover bg-no-repeat bg-left md:bg-right absolute w-full h-full top-8 left-0">
-          <div className="ml-10 lg:ml-40 h-full max-w-72 w-1/2 lg:w-auto flex flex-col items-start justify-center gap-2 lg:gap-4">
+          <div className="ml-10 lg:ml-40 h-full max-w-72 md:w-1/2 lg:w-auto flex flex-col items-start justify-center gap-2 lg:gap-4">
             <ScrollReveal side="right" className="subtitle">
               {t("aboutIntro.banner.subtitle")}
             </ScrollReveal>
@@ -38,7 +37,6 @@ export default async function HomePage() {
         </div>
       </section>
 
-      {/* Section 2 */}
       <section className="flex bg-secondary flex-col md:flex-row p-5 md:p-0">
         <ScrollReveal side="left" className="w-full md:w-1/2">
           <div className="w-full overflow-hidden">
@@ -64,7 +62,6 @@ export default async function HomePage() {
         </div>
       </section>
 
-      {/* Section 3 */}
       <section className="flex flex-col items-center justify-center py-20 gap-10 w-3/4 lg:w-1/2 m-auto text-center font-bold border-b border-font border-solid border-opacity-30">
         <ScrollReveal side="top" className="text-xl text-font">
           {t("aboutIntro.section3.heading1")} <span className="text-light">{t("aboutIntro.section3.heading2")}</span>
@@ -77,7 +74,6 @@ export default async function HomePage() {
         </ScrollReveal>
       </section>
 
-      {/* Section 4 */}
       <section id="7-promises" className="flex flex-col items-center justify-center py-20 mb-5 gap-10 w-3/4 m-auto text-center font-bold">
         <ScrollReveal side="top" className="text-xl text-font">
           {t("aboutIntro.section4.heading1")} <span className="text-light">{t("aboutIntro.section4.heading2")}</span>

@@ -179,8 +179,8 @@ export default async function HomePage() {
         <div className="w-full lg:w-1/2 h-full">
           <NaverMap />
         </div>
-        <div className="w-full lg:w-1/2 h-full flex flex-col px-10 items-center justify-center">
-          <section className="w-1/2 min-w-96 h-full flex flex-col justify-center gap-1 p-2 px-4">
+        <div className="w-full lg:w-1/2 h-full flex flex-col lg:px-10 items-center justify-center">
+          <section className="w-full md:w-1/2 md:min-w-96 h-full flex flex-col justify-center gap-1 p-2 px-4">
             <ScrollReveal side="top" className="text-lg lg:text-xl mt-10">
               {t("home.pureSkinGreen")}
             </ScrollReveal>
@@ -189,7 +189,7 @@ export default async function HomePage() {
               {t("home.pureenDermTitle")}
             </ScrollReveal>
 
-            <ScrollReveal side="left" delay="200ms" className="text-base lg:text-lg mt-4 mr-10">
+            <ScrollReveal side="left" delay="200ms" className="text-base lg:text-lg mt-4 md:mr-10">
               {t("home.pureenDermDescription")}
             </ScrollReveal>
 

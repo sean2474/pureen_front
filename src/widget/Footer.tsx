@@ -14,7 +14,7 @@ export function Footer() {
     <footer className="bg-gray-100 py-8">
       <div className="max-w-screen-xl mx-auto px-4 divide-y divide-gray-300 text-xs lg:text-sm">
         {/* 상단 메뉴 (HOME, 개인정보취급방침 등) */}
-        <nav className="mb-6 flex text-xs lg:text-sm divide-x divide-gray-300">
+        <nav className="mb-6 flex text-xs lg:text-sm divide-x divide-gray-300 flex-wrap">
           <Link href="/" className="px-2 hover:underline">
             {t("footer.menu.home")}
           </Link>
