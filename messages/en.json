@@ -87,7 +87,8 @@
       "booster": "Booster",
       "schedule": "Schedule",
       "store": "Pureen Store",
-      "inquiry": "Contact"
+      "inquiry": "Contact",
+      "inquiryLink": "https://www.instagram.com/pureenskin/"
     },
     "submenu": {
       "intro": "Greeting",

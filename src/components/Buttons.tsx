@@ -81,6 +81,15 @@ export const LanguageBtn = () => {
   );
 };
 
+export const LineBtn = () => (
+  <Link href={"https://lin.ee/5zNKuyY"} className="bg-[#00b900] text-white flex items-center gap-2 break-keep h-[50px] px-2 rounded hover:brightness-75 transition-all">
+    <div className="relative w-10 h-10">
+      <Image src={"/icons/line-icon.svg"} alt={""} fill />
+    </div>
+    お問い合わせ
+  </Link>
+)
+
 // export const UserBtn = () => {
 //   const { data: session, status } = useSession();
 //   const t = useTranslations();

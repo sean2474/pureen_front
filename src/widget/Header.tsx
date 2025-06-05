@@ -5,11 +5,13 @@ import Image from "next/image";
 import { Link, usePathname } from "@/i18n/navigation";
 import { Hamburger } from "@/components/Hamburger";
 import { PlusMinusButton } from "@/components/PlusMinusButton";
-import { useTranslations } from "next-intl";
-import { LanguageBtn } from "@/components/Buttons";
+import { useLocale, useTranslations } from "next-intl";
+import { LanguageBtn, LineBtn } from "@/components/Buttons";
+import { Locale } from "@/i18n/languages";
 
 export const Header = () => {
   const t = useTranslations();
+  const locale = useLocale() as Locale;
 
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -100,7 +102,7 @@ export const Header = () => {
 
   const singleItems = [
     { name: t("header.menu.schedule"), href: "/schedule" },
-    { name: t("header.menu.inquiry"), href: "https://pf.kakao.com/_fhxhWu", target: "_blank" },
+    { name: t("header.menu.inquiry"), href: t("header.menu.inquiryLink"), target: "_blank" },
   ];
 
   const desktopMenu = [
@@ -207,8 +209,13 @@ export const Header = () => {
         </div>
 
         {/* 우측: 언어 스위치 + 로그인 */}
-        <div className="fixed right-[90px] top-2 lg:static flex items-center justify-end">
-          <LanguageBtn />
+        <div className="fixed right-[70px] md:right-[90px] top-2 lg:static flex items-center justify-end gap-2">
+          <div className="hidden lg:flex">
+            {locale === "jp" && <LineBtn />}
+          </div>
+          <div className={`transition-all duration-300 ${mobileMenuOpen ? "opacity-0 select-none pointer-events-none" : "opacity-100"}`}>
+            <LanguageBtn />
+          </div>
           {/* <UserBtn /> */}
         </div>
 
@@ -289,6 +296,10 @@ export const Header = () => {
                   {item.name}
                 </Link>
               ))}
+            </div>
+
+            <div className="max-w-[150px] mt-2 ml-2">
+              <LineBtn />
             </div>
 
             {/* 언어 스위치 + 로그인 */}

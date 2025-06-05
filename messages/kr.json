@@ -87,7 +87,8 @@
       "booster": "부스터",
       "schedule": "진료시간표",
       "store": "퓨린스토어",
-      "inquiry": "문의하기"
+      "inquiry": "문의하기",
+      "inquiryLink": "https://pf.kakao.com/_fhxhWu"
     },
     "submenu": {
       "intro": "원장인사말",
