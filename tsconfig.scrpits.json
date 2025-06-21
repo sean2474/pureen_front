@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "NodeNext",
+    "outDir": "dist/scripts",
+    "esModuleInterop": true
+  },
+  "include": ["scripts/**/*.ts"]
+}

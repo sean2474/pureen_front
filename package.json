@@ -7,8 +7,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "resize-images": "ts-node scripts/resize-images.ts",
-    "prebuild": "yarn resize-images",
+    "compile-scripts": "tsc -p tsconfig.scripts.json",
+    "resize-images": "node dist/scripts/resize-images.js",
+    "prebuild": "yarn compile-scripts",
     "analyze": "ANALYZE=true yarn build",
     "lint": "next lint"
   },
