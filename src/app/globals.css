@@ -1,0 +1,69 @@
+@font-face {
+  font-family: 'GowunBatang';
+  font-style: normal;
+  font-weight: 400;
+  src: url('/fonts/GowunBatang-Regular.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'GowunBatang';
+  font-style: normal;
+  font-weight: 700;
+  src: url('/fonts/GowunBatang-Bold.ttf') format('truetype');
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #f3ece1;
+  --secondary: #fbf6f3;
+  --font: #6f594c;
+  --font-secondary: #a28770;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: "GowunBatang";
+  @apply m-0 text-[#383838];
+}
+
+section {
+  @apply overflow-x-hidden;
+}
+
+.scroll-reveal-show {
+  @apply translate-y-0 translate-x-0 opacity-100;
+}
+
+.title {
+  @apply text-4xl lg:text-5xl font-bold
+}
+
+.title-sm {
+  @apply text-3xl font-bold
+}
+
+.subtitle {
+  @apply font-bold text-sm lg:text-base
+}
+
+.paragraph {
+  @apply leading-snug text-base text-balance
+}
+
+.paragraph-sm {
+  @apply leading-snug text-xs lg:text-sm text-balance
+}
+
+@layer components {
+  .skeleton {
+    @apply animate-shimmer bg-gradient-custom bg-custom;
+  }
+}
+
+* {
+  /* outline: 1px solid red; */
+}
