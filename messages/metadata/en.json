@@ -29,6 +29,10 @@
   },
   "schedule": {
     "title": "Clinic Hours",
-    "description": "Clinic hours at Pureen Dermatology – check our weekday, weekend, and holiday schedules along with any closures."
+    "description": "Clinic hours at Pureen Dermatology - check our weekday, weekend, and holiday schedules along with any closures."
+  },
+  "aftercare": {
+    "title": "Aftercare Instructions",
+    "description": "Find aftercare instructions for specific devices at Pureen Dermatology."
   }
 }

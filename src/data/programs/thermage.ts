@@ -84,8 +84,8 @@ export const thermageDataEN: Program = {
       title: "Thermage FLX Effects",
       content:
         "Thermage FLX is a non-invasive RF treatment that cools the epidermis while heating the dermis to promote collagen production, improving wrinkles around the eyes and face. " +
-        "You’ll notice immediate tightening post-treatment, and heat retained in the dermis continues to stimulate collagen for up to 2–3 years (results vary). " +
-        "Mild swelling may occur but resolves within hours, allowing cleansing and makeup the same day. Skin continues to improve over 1–2 months, peaking at 3–4 months.",
+        "You’ll notice immediate tightening post-treatment, and heat retained in the dermis continues to stimulate collagen for up to 2-3 years (results vary). " +
+        "Mild swelling may occur but resolves within hours, allowing cleansing and makeup the same day. Skin continues to improve over 1-2 months, peaking at 3-4 months.",
       image: "/images/programs/thermage/3-en.png"
     },
     {
@@ -172,7 +172,7 @@ export const thermageDataJP: Program = {
       type: "about",
       title: "サーマジ FLXの効果",
       content:
-        "サーマジ FLXは表皮を冷却しつつ真皮に熱を加え、コラーゲン再生を促進する非侵襲的高周波治療です。目元や顔のしわを改善し、施術直後にも即時的な引き締め効果を実感できます。さらに、真皮に届いた熱が持続的にコラーゲンを生成し、平均2〜3年にわたり肌の弾力が向上します（個人差あり）。施術後の軽度の腫れは数時間で回復し、当日中の洗顔・メイクが可能です。施術後1〜2ヶ月で肌は持続的に改善し、3〜4ヶ月で効果がピークに達します。",
+        "サーマジ FLXは表皮を冷却しつつ真皮に熱を加え、コラーゲン再生を促進する非侵襲的高周波治療です。目元や顔のしわを改善し、施術直後にも即時的な引き締め効果を実感できます。さらに、真皮に届いた熱が持続的にコラーゲンを生成し、平均2〜3年にわたり肌の弾力が向上します(個人差あり)。施術後の軽度の腫れは数時間で回復し、当日中の洗顔・メイクが可能です。施術後1〜2ヶ月で肌は持続的に改善し、3〜4ヶ月で効果がピークに達します。",
       image: "/images/programs/thermage/3-jp.png"
     },
     {
@@ -215,7 +215,7 @@ export const thermageDataJP: Program = {
       title: "サーマジ FLX正規チップ認証",
       subtitle: "1人1つの正規チップ使用を原則としています。",
       content:
-        "サーマジ FLX施術で使用されるチップは消耗品であり、KFDA（韓国食品医薬品安全処）の承認を受けた正規チップを患者様お一人につき1つ使用します。施術時に6桁の認証番号で正規品を確認してください。"
+        "サーマジ FLX施術で使用されるチップは消耗品であり、KFDA(韓国食品医薬品安全処)の承認を受けた正規チップを患者様お一人につき1つ使用します。施術時に6桁の認証番号で正規品を確認してください。"
     },
     {
       type: "precautions",

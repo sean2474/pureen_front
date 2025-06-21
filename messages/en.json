@@ -312,6 +312,12 @@
       "security": "Security"
     }
   },
+  "aftercare": {
+    "title": "Aftercare Guide",
+    "introduction": "Thank you for always choosing Pureen Dermatology.",
+    "instructions": "The information below provides guidelines for recovery and post-procedure care. If you have any questions, please feel free to contact us.",
+    "noInstructions": "There are no aftercare instructions for this device."
+  },
   "layout": {
     "back": "Back to home"
   },

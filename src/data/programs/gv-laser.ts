@@ -149,10 +149,10 @@ export const gvLaserDataEN: Program = {
       type: "keyPoints",
       title: "Four Keywords",
       points: [
-        { content: "532 nm – Superficial vessel, pigment, acne mark improvement; ideal for diffuse erythema and individual vessels." },
-        { content: "1064 nm – Deep vessel and pigment remodeling; excels on blemishes, freckles, and dark lesions." },
-        { content: "532 Genesis – Redness reduction, pigment improvement, brightening." },
-        { content: "1064 Genesis – Texture refinement, pore reduction, collagen regeneration." }
+        { content: "532 nm - Superficial vessel, pigment, acne mark improvement; ideal for diffuse erythema and individual vessels." },
+        { content: "1064 nm - Deep vessel and pigment remodeling; excels on blemishes, freckles, and dark lesions." },
+        { content: "532 Genesis - Redness reduction, pigment improvement, brightening." },
+        { content: "1064 Genesis - Texture refinement, pore reduction, collagen regeneration." }
       ]
     },
     {
@@ -178,7 +178,7 @@ export const gvLaserDataEN: Program = {
         },
         {
           title: "Short Treatment Time",
-          content: "Quick sessions—typically 10–20 minutes—provide effective results without major scheduling impact."
+          content: "Quick sessions—typically 10-20 minutes—provide effective results without major scheduling impact."
         }
       ]
     },
@@ -192,11 +192,11 @@ export const gvLaserDataEN: Program = {
         },
         {
           question: "How long does the treatment take and how painful is it?",
-          answer: "Most sessions last 10–20 minutes. Thanks to the advanced cooling system and short pulse width, discomfort is minimal."
+          answer: "Most sessions last 10-20 minutes. Thanks to the advanced cooling system and short pulse width, discomfort is minimal."
         },
         {
           question: "What is the recommended treatment interval?",
-          answer: "We generally recommend 4–6 weeks between sessions, depending on your skin’s condition and treatment goals."
+          answer: "We generally recommend 4-6 weeks between sessions, depending on your skin’s condition and treatment goals."
         },
         {
           question: "Are there any side effects?",
@@ -204,7 +204,7 @@ export const gvLaserDataEN: Program = {
         },
         {
           question: "How should I care for my skin afterward?",
-          answer: "Keep the area moisturized, apply broad-spectrum SPF daily, and avoid saunas or strenuous exercise for 2–3 days."
+          answer: "Keep the area moisturized, apply broad-spectrum SPF daily, and avoid saunas or strenuous exercise for 2-3 days."
         }
       ]
     },
@@ -215,7 +215,7 @@ export const gvLaserDataEN: Program = {
         { content: "You may experience mild redness or a warm sensation that will quickly subside." },
         { content: "Occasionally small crusts may form—do not pick; they will flake off naturally." },
         { content: "Keep your skin hydrated with moisturizer and use sunscreen when outdoors." },
-        { content: "Avoid saunas, steam rooms, and vigorous exercise for at least 2–3 days post-treatment." }
+        { content: "Avoid saunas, steam rooms, and vigorous exercise for at least 2-3 days post-treatment." }
       ]
     }
   ]
@@ -269,10 +269,10 @@ export const gvLaserDataJP: Program = {
       type: "keyPoints",
       title: "4つのキーワード",
       points: [
-        { content: "532 nm – 表皮血管・色素・ニキビ跡改善、拡張性血管にも効果" },
-        { content: "1064 nm – 深部血管・色素改善、シミ・そばかすまでケア" },
-        { content: "532 Genesis – 赤み・色素改善、美白効果" },
-        { content: "1064 Genesis – 肌理、毛穴引き締め、コラーゲン再生" }
+        { content: "532 nm - 表皮血管・色素・ニキビ跡改善、拡張性血管にも効果" },
+        { content: "1064 nm - 深部血管・色素改善、シミ・そばかすまでケア" },
+        { content: "532 Genesis - 赤み・色素改善、美白効果" },
+        { content: "1064 Genesis - 肌理、毛穴引き締め、コラーゲン再生" }
       ]
     },
     {
@@ -298,7 +298,7 @@ export const gvLaserDataJP: Program = {
         },
         {
           title: "短時間施術",
-          content: "通常10～20分で完了し、忙しい方にも最適です。"
+          content: "通常10~20分で完了し、忙しい方にも最適です。"
         }
       ]
     },
@@ -312,11 +312,11 @@ export const gvLaserDataJP: Program = {
         },
         {
           question: "施術時間と痛みはどの程度ですか？",
-          answer: "1回あたり10～20分の施術で、先進の冷却システムにより痛みはほとんど感じません。"
+          answer: "1回あたり10~20分の施術で、先進の冷却システムにより痛みはほとんど感じません。"
         },
         {
           question: "施術の間隔は？",
-          answer: "肌状態や目的により異なりますが、4～6週間間隔での施術をおすすめします。"
+          answer: "肌状態や目的により異なりますが、4~6週間間隔での施術をおすすめします。"
         },
         {
           question: "副作用はありますか？",
@@ -324,7 +324,7 @@ export const gvLaserDataJP: Program = {
         },
         {
           question: "アフターケアは？",
-          answer: "保湿と日焼け止めの使用を怠らず、施術後2～3日はサウナや激しい運動を避けてください。"
+          answer: "保湿と日焼け止めの使用を怠らず、施術後2~3日はサウナや激しい運動を避けてください。"
         }
       ]
     },
@@ -335,7 +335,7 @@ export const gvLaserDataJP: Program = {
         { content: "軽い赤みやほてりが生じる場合がありますが、すぐに収まります。" },
         { content: "稀にかさぶたが形成されることがありますが、自然に剥がれるまで触れないでください。" },
         { content: "保湿剤をこまめに使用し、外出時は日焼け止めを必ず塗ってください。" },
-        { content: "施術後2～3日間はサウナ・蒸し風呂・激しい運動を避けてください。" }
+        { content: "施術後2~3日間はサウナ・蒸し風呂・激しい運動を避けてください。" }
       ]
     }
   ]

@@ -220,7 +220,7 @@ export const agnesDataEN: Program = {
         {
           question: "Is acne truly non-recurring?",
           answer:
-            "Redness and warmth subside within about a week, and you can assess results after one month. Acne outside the treated area can still occur, so follow-up treatments every 1–2 months are advised. On average, three sessions effectively control acne and recurrence."
+            "Redness and warmth subside within about a week, and you can assess results after one month. Acne outside the treated area can still occur, so follow-up treatments every 1-2 months are advised. On average, three sessions effectively control acne and recurrence."
         }
       ]
     },
@@ -246,7 +246,7 @@ export const agnesDataJP: Program = {
   description: [
     "アグネスは絶縁マイクロニードルと高周波エネルギーを使用する",
     "最先端の医療機器で、皮脂腺の深部に選択的に熱を届け、",
-    "ほとんどの正常組織（表皮層）を傷つけることなく、",
+    "ほとんどの正常組織(表皮層)を傷つけることなく、",
     "問題のある皮脂腺のみを永久に破壊します。"
   ],
   sections: [
@@ -255,7 +255,7 @@ export const agnesDataJP: Program = {
       title: "アグネスとは？",
       subtitle: "AGNESレーザー",
       content:
-        "韓国食品医薬品安全処（KFDA）承認の機器で、安全性と効果が実証されています。\n" +
+        "韓国食品医薬品安全処(KFDA)承認の機器で、安全性と効果が実証されています。\n" +
         "皮膚表面を保護しながら、トラブルの原因となる皮脂腺のみを選択的に破壊し、\n" +
         "施術回数を減らして効果を高める患者中心の施術です。\n" +
         "施術後の乾燥や敏感症はほとんど現れず、副作用もほぼありません。"
@@ -276,7 +276,7 @@ export const agnesDataJP: Program = {
         {
           title: "時間とコストの節約",
           content:
-            "平均1～3回の施術で満足できる効果が得られ、再発が大幅に減るため、時間と費用を節約できます。"
+            "平均1~3回の施術で満足できる効果が得られ、再発が大幅に減るため、時間と費用を節約できます。"
         },
         {
           title: "負担感が少ない",
@@ -314,7 +314,7 @@ export const agnesDataJP: Program = {
         {
           title: "アクネハンドピース",
           description:
-            "絶縁マイクロニードルを注入し、高周波（RF）エネルギーで炎症を繰り返す特定の皮脂腺のみを選択的に破壊します。",
+            "絶縁マイクロニードルを注入し、高周波(RF)エネルギーで炎症を繰り返す特定の皮脂腺のみを選択的に破壊します。",
           icon: "/images/programs/agnes/principle-1-jp.png"
         },
         {
@@ -332,7 +332,7 @@ export const agnesDataJP: Program = {
         {
           question: "施術は何回くらい必要ですか？",
           answer:
-            "通常、1回目の施術から1～2ヶ月後に2回目を行います。数ヶ月後に再発した場合は3回目をおすすめします。"
+            "通常、1回目の施術から1~2ヶ月後に2回目を行います。数ヶ月後に再発した場合は3回目をおすすめします。"
         },
         {
           question: "痛みはどの程度ですか？",
@@ -347,7 +347,7 @@ export const agnesDataJP: Program = {
         {
           question: "本当に再発しなくなりますか？",
           answer:
-            "施術後1週間ほどで赤みや熱感は消え、1ヶ月程度で効果を実感できます。施術部位以外ににきびができることもあるため、1～2ヶ月間隔で継続的な施術をおすすめします。平均3回の施術で効果的に再発を抑制します。"
+            "施術後1週間ほどで赤みや熱感は消え、1ヶ月程度で効果を実感できます。施術部位以外ににきびができることもあるため、1~2ヶ月間隔で継続的な施術をおすすめします。平均3回の施術で効果的に再発を抑制します。"
         }
       ]
     },
@@ -355,7 +355,7 @@ export const agnesDataJP: Program = {
       type: "precautions",
       title: "施術後の注意事項",
       precautions: [
-        { content: "施術後2～3日程度は腫れや赤みが出る場合があります。" },
+        { content: "施術後2~3日程度は腫れや赤みが出る場合があります。" },
         { content: "施術後1週間程度はサウナ・蒸し風呂・激しい運動を避けてください。" },
         { content: "肌のつっぱりや乾燥を感じたら、十分に保湿クリームを塗ってください。" },
         { content: "紫外線はできるだけ避け、日焼け止めをしっかり塗ってください。" },

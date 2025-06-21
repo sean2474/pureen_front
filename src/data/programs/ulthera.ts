@@ -76,7 +76,7 @@ export const ultheraDataEN: Program = {
       title: "How Ulthera Works",
       subtitle: "Ulthera",
       content:
-        "Using its built-in imaging, Ulthera focuses ultrasound energy at depths of 3–4.5 mm into the connective tissue (SMAS + Dermis + Fascia). " +
+        "Using its built-in imaging, Ulthera focuses ultrasound energy at depths of 3-4.5 mm into the connective tissue (SMAS + Dermis + Fascia). " +
         "This creates localized zones of thermal coagulation, triggering immediate tissue tightening and initiating the wound-healing cascade. " +
         "Cytokine release then activates fibroblasts to synthesize new collagen. Collagen remodeling is key for reducing wrinkles, scars, and achieving skin rejuvenation."
     },
@@ -130,7 +130,7 @@ export const ultheraDataJP: Program = {
   subtitle: "超音波イメージングによる切開不要のフェイスリフトシステム",
   heroImage: "/images/programs/ulthera/hero.png",
   description: [
-    "ウルセラは高密度集束超音波（HIFU-Knife）を用いた、切開不要の初めての美容機器です。",
+    "ウルセラは高密度集束超音波(HIFU-Knife)を用いた、切開不要の初めての美容機器です。",
     "超音波イメージング機能により治療層をリアルタイムで可視化し、安全かつ精密な施術を実現します。"
   ],
   sections: [
@@ -139,7 +139,7 @@ export const ultheraDataJP: Program = {
       title: "ウルセラの原理",
       subtitle: "Ulthera",
       content:
-        "内蔵のイメージングでターゲットを確認し、表皮から3～4.5 mmの深度にある結合組織（SMAS＋真皮＋筋膜）に超音波を照射。 " +
+        "内蔵のイメージングでターゲットを確認し、表皮から3~4.5 mmの深度にある結合組織(SMAS＋真皮＋筋膜)に超音波を照射。 " +
         "熱凝固ゾーンを形成し、即時的なタイトニングと創傷治癒プロセスを開始します。 " +
         "サイトカインの働きで線維芽細胞が活性化し、新しいコラーゲンを生成。しわやたるみの改善、肌再生に重要な役割を果たします。"
     },

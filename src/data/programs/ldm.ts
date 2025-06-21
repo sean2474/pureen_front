@@ -201,7 +201,7 @@ export const ldmDataJP: Program = {
   subtitle: "肌老化の原因にアプローチ",
   heroImage: "/images/programs/ldm/hero.png",
   description: [
-    "LDMレーザーは肌老化の原因を捉え、ヒアルロン（GAG）のバランスを整えて、乾燥せずしっとりとした肌へ導きます。"
+    "LDMレーザーは肌老化の原因を捉え、ヒアルロン(GAG)のバランスを整えて、乾燥せずしっとりとした肌へ導きます。"
   ],
   sections: [
     {
@@ -210,7 +210,7 @@ export const ldmDataJP: Program = {
       points: [
         {
           title: "ヒアルロン",
-          content: "ヒアルロン（GAG）のバランスを整え、しっとりとした水滴のような肌を作ります。"
+          content: "ヒアルロン(GAG)のバランスを整え、しっとりとした水滴のような肌を作ります。"
         },
         {
           title: "肌バランス向上",
@@ -233,13 +233,13 @@ export const ldmDataJP: Program = {
         {
           step: 1,
           title:
-            "痛みや腫れがなく、日常生活に支障をきたしません。（施術時に麻酔クリーム不要）",
+            "痛みや腫れがなく、日常生活に支障をきたしません。(施術時に麻酔クリーム不要)",
           description: ""
         },
         {
           step: 2,
           title:
-            "特許取得済みのLDM（Local Dynamic Micro wave）技術により、施術直後に肌質とトーンの改善を実感できます。",
+            "特許取得済みのLDM(Local Dynamic Micro wave)技術により、施術直後に肌質とトーンの改善を実感できます。",
           description: ""
         },
         {
@@ -256,7 +256,7 @@ export const ldmDataJP: Program = {
         {
           step: 5,
           title:
-            "他の施術（レーザー、RF、フィラー、手術など）と併用すると効果UP、副作用DOWN。",
+            "他の施術(レーザー、RF、フィラー、手術など)と併用すると効果UP、副作用DOWN。",
           description: ""
         }
       ]
@@ -288,7 +288,7 @@ export const ldmDataJP: Program = {
         },
         {
           title: "LDMセルフ再生法",
-          description: "肌再生（真皮層）、毛穴、トーン、トラブルに効果的な治療"
+          description: "肌再生(真皮層)、毛穴、トーン、トラブルに効果的な治療"
         },
         {
           title: "LDMフェイシャルレッドネス",

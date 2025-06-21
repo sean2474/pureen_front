@@ -92,7 +92,7 @@ export const picoWayDataEN: Program = {
         {
           title: "STEP. 1",
           description:
-            "Clean and assess the tattoo, then apply topical anesthetic cream for 20–30 minutes before treatment.",
+            "Clean and assess the tattoo, then apply topical anesthetic cream for 20-30 minutes before treatment.",
           icon:
             "https://lh7-rt.googleusercontent.com/docsz/AD_4nXcwZKcon_AVS4gI6N592h-sQ2WlrS4VYTMb8d0H49YmoIjuHdrDqy7z7EuacfFuuLAmx2_ipEOP_1y7pru5Rcdv95-e-IBTi4USJq2JgXHPLqDFViKQO9od6RsSGPZ-AJepCykP8Q?key=CQz3hROyl6yXJM-AEPEu-NdB"
         },
@@ -132,7 +132,7 @@ export const picoWayDataJP: Program = {
   subtitle: "FDA承認の次世代レーザータトゥー除去ソリューション",
   heroImage: "https://lh7-rt.googleusercontent.com/docsz/AD_4nXcfaJhBdakTCTmK7HAVvdvbynakDJqcwR5G72g0cKBEqJplFUxvS3uCO9nwSajBCnz7Ly0gY0TrPVvvQkFZkstWeeDp8OTThRZJeKHxRukIHeVnn4uh4CTfecepcOIpFTMVpOuYxA?key=CQz3hROyl6yXJM-AEPEu-NdB",
   description: [
-    "ピコウェイは米国FDA承認の次世代タトゥー除去レーザーです。ピコ秒（1兆分の1秒）という極短パルスでインク粒子にエネルギーを届け、微細化した粒子を体が自然に排出します。"
+    "ピコウェイは米国FDA承認の次世代タトゥー除去レーザーです。ピコ秒(1兆分の1秒)という極短パルスでインク粒子にエネルギーを届け、微細化した粒子を体が自然に排出します。"
   ],
   sections: [
     {

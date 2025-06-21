@@ -200,7 +200,7 @@ export const potenzaDataEN: Program = {
         {
           question: "What is the recovery like?",
           answer:
-            "There is minimal redness or swelling, allowing immediate return to daily life. Any redness typically subsides within 2–3 hours."
+            "There is minimal redness or swelling, allowing immediate return to daily life. Any redness typically subsides within 2-3 hours."
         }
       ]
     },
@@ -208,7 +208,7 @@ export const potenzaDataEN: Program = {
       type: "precautions",
       title: "Post-Treatment Precautions",
       precautions: [
-        { content: "Expect some swelling and redness for 2–3 days post-treatment." },
+        { content: "Expect some swelling and redness for 2-3 days post-treatment." },
         { content: "Use ice packs if redness or warmth is uncomfortable." },
         { content: "Avoid saunas, steam rooms, and strenuous exercise for about a week." },
         { content: "Apply moisturizer if you experience tightness or dryness." },
@@ -318,7 +318,7 @@ export const potenzaDataJP: Program = {
         {
           question: "ダウンタイムや回復は？",
           answer:
-            "ほとんど赤みや腫れがなく、施術後すぐに日常生活が可能です。赤みは通常2～3時間で収まります。"
+            "ほとんど赤みや腫れがなく、施術後すぐに日常生活が可能です。赤みは通常2~3時間で収まります。"
         }
       ]
     },
@@ -326,7 +326,7 @@ export const potenzaDataJP: Program = {
       type: "precautions",
       title: "施術後の注意事項",
       precautions: [
-        { content: "施術後2～3日程度は腫れや赤みが出る場合があります。" },
+        { content: "施術後2~3日程度は腫れや赤みが出る場合があります。" },
         { content: "赤みや熱感がある場合はアイスパックをおすすめします。" },
         { content: "施術後1週間はサウナ・蒸し風呂・激しい運動を避けてください。" },
         { content: "つっぱりや乾燥を感じたら保湿クリームを十分に塗布してください。" },

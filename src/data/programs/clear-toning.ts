@@ -92,7 +92,7 @@ export const clearToningDataEN: Program = {
   heroImage: "https://lh7-rt.googleusercontent.com/docsz/AD_4nXfhE74NOy9AejMRxz7CRu_eA87qMKLRWMLfYV5tXpJ7nJbAUWfsftTEGVPzhSGiBro5jZlEyx5wCgI_C32RKopwDbwPOawW41GV1LTjJaWx3DwByYRfDsXimJ1R41BIbEufMKFF?key=CQz3hROyl6yXJM-AEPEu-NdB",
   description: [
     "A+LASER-based toning that delivers thermal energy directly into the skin to stimulate collagen and elastin production.",
-    "The 1450 nm diode laser of A+LASER effectively treats inflammatory acne with just 1–2 sessions without damaging surrounding tissue, and also helps regulate sebum for ongoing acne control."
+    "The 1450 nm diode laser of A+LASER effectively treats inflammatory acne with just 1-2 sessions without damaging surrounding tissue, and also helps regulate sebum for ongoing acne control."
   ],
   sections: [
     {
@@ -152,7 +152,7 @@ export const clearToningDataEN: Program = {
       type: "precautions",
       title: "Post-Treatment Care",
       precautions: [
-        { content: "Expect swelling and redness for 2–3 days post-treatment." },
+        { content: "Expect swelling and redness for 2-3 days post-treatment." },
         { content: "Use ice packs if you experience erythema or heat after treatment." },
         { content: "Avoid saunas, steam rooms, and strenuous exercise for about a week." },
         { content: "Apply moisturizer generously if you feel tightness or dryness." },

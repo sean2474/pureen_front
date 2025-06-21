@@ -99,7 +99,7 @@ export const drtDataEN: Program = {
       title: "What Is DRT?",
       subtitle: "Dermis Resurfacing Therapy",
       content:
-        "DRT (Dermis Resurfacing Therapy) differs from thermal-effect–based skin rejuvenation by using an Er:YAG pinhole fractional method to form micro-holes directly into the dermis. " +
+        "DRT (Dermis Resurfacing Therapy) differs from thermal-effect-based skin rejuvenation by using an Er:YAG pinhole fractional method to form micro-holes directly into the dermis. " +
         "This advanced technique delivers energy deep into the skin, boosting its natural regenerative power and collagen production. " +
         "It also helps improve scars, tighten pores, and refine skin texture."
     },
@@ -165,7 +165,7 @@ export const drtDataEN: Program = {
       title: "Post-Treatment Precautions",
       precautions: [
         { content: "Apply sunscreen and moisturizer thoroughly." },
-        { content: "Avoid saunas and strenuous exercise for about 2–3 days after treatment." },
+        { content: "Avoid saunas and strenuous exercise for about 2-3 days after treatment." },
         { content: "Be cautious of UV exposure; use SPF 50+ sunscreen when outdoors." },
         { content: "Do not use products containing vitamin C, scrubs, or retinol for one week." }
       ]
@@ -179,7 +179,7 @@ export const drtDataJP: Program = {
   subtitle: "DRT: Dermis Resurfacing Therapy",
   heroImage: "https://lh7-rt.googleusercontent.com/docsz/AD_4nXfNv1OCJhh-fUX_ScTu-05l1PsF-PUCSyDtfhejwhuVrA_cnUgFFSojHdS1iMNHqjtDyltc271RHPJC8rX8JEV0p3pEOJh8yN8Q8KQyX8ZZ_RsWUndjp_CB_8xTzlO9vb6ugc7dTg?key=CQz3hROyl6yXJM-AEPEu-NdB",
   description: [
-    "スーパー・フラクショナルは、従来のフラクショナルレーザーが真皮層にサーマル効果を用いて皮膚再生を誘導するのに対し、エルビウムYAGピンホール（<100 μm）方式で真皮層まで微小な孔を形成し、新しい皮膚組織の生成を促す最先端治療法です。"
+    "スーパー・フラクショナルは、従来のフラクショナルレーザーが真皮層にサーマル効果を用いて皮膚再生を誘導するのに対し、エルビウムYAGピンホール(<100 μm)方式で真皮層まで微小な孔を形成し、新しい皮膚組織の生成を促す最先端治療法です。"
   ],
   sections: [
     {
@@ -187,14 +187,14 @@ export const drtDataJP: Program = {
       title: "DRTとは？",
       subtitle: "Dermis Resurfacing Therapy",
       content:
-        "DRT（Dermis Resurfacing Therapyの略）は、サーマル効果を利用する従来の皮膚再生法とは異なり、エルビウムYAGピンホール方式で真皮層に直接微小な孔を形成し、新たな皮膚組織の生成を促進する最先端治療法です。皮膚深部にエネルギーを届け、皮膚の自然治癒力とコラーゲン生成を高めます。また、瘢痕、毛穴の引き締め、肌質改善にも効果的です。"
+        "DRT(Dermis Resurfacing Therapyの略)は、サーマル効果を利用する従来の皮膚再生法とは異なり、エルビウムYAGピンホール方式で真皮層に直接微小な孔を形成し、新たな皮膚組織の生成を促進する最先端治療法です。皮膚深部にエネルギーを届け、皮膚の自然治癒力とコラーゲン生成を高めます。また、瘢痕、毛穴の引き締め、肌質改善にも効果的です。"
     },
     {
       type: "keyPoints",
       title: "DRT施術の特徴",
       bulletStyle: "check",
       points: [
-        { content: "Thermal Effect（MZT）方式よりも迅速かつ強力な再生効果。" },
+        { content: "Thermal Effect(MZT)方式よりも迅速かつ強力な再生効果。" },
         { content: "直接ピンホールを形成する方式で、CO₂レーザーより早い回復と副作用軽減。" },
         { content: "特殊設計のDRTハンドピースで真皮層までピンホールを形成。" }
       ]

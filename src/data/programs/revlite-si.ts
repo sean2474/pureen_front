@@ -221,10 +221,10 @@ export const revliteSiDataEN: Program = {
     },
     {
       type: "about",
-      subtitle: "Purine SPECIAL",
-      title: "At Purine Dermatology",
+      subtitle: "Pureene SPECIAL",
+      title: "At Pureene Dermatology",
       content:
-        "At Purine Dermatology, we use the Revlite SI laser—the top-of-the-line ND:YAG device from Cob-Bio (the first to develop medical-grade ND:YAG in 1992). " +
+        "At Pureene Dermatology, we use the Revlite SI laser—the top-of-the-line ND:YAG device from Cob-Bio (the first to develop medical-grade ND:YAG in 1992). " +
         "Its proven efficacy and safety worldwide allow us to remove even faint pigment while preserving healthy skin tissue."
     },
     {
@@ -232,7 +232,7 @@ export const revliteSiDataEN: Program = {
       title: "Post-Treatment Precautions",
       precautions: [
         { content: "Apply sunscreen and moisturizer thoroughly to protect your skin." },
-        { content: "Avoid saunas and steam rooms for about 2–3 days post-treatment." }
+        { content: "Avoid saunas and steam rooms for about 2-3 days post-treatment." }
       ]
     }
   ]

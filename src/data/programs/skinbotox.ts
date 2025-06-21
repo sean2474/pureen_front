@@ -139,7 +139,7 @@ export const skinBotoxDataEN: Program = {
       title: "Post-Treatment Precautions",
       precautions: [
         { content: "Some soreness, mild swelling, and bruising may occur but will subside naturally over time." },
-        { content: "Avoid lying down for 3–5 hours post-treatment to prevent migration of the toxin to surrounding muscles." },
+        { content: "Avoid lying down for 3-5 hours post-treatment to prevent migration of the toxin to surrounding muscles." },
         { content: "You may wash your face and shower from the day of treatment, but avoid saunas, steam rooms, and strenuous exercise." }
       ]
     }
@@ -161,7 +161,7 @@ export const skinBotoxDataJP: Program = {
       title: "スキンボトックスとは？",
       subtitle: "Skin Botox",
       content:
-        "ダーマトキシン（Derma toxin）は「皮膚」を意味するDermaと「ボツリヌストキシン」を組み合わせた造語です。 " +
+        "ダーマトキシン(Derma toxin)は「皮膚」を意味するDermaと「ボツリヌストキシン」を組み合わせた造語です。 " +
         "従来の筋肉に施術するボトックスとは異なり、真皮層に注入することで顔全体の細かいシワや肌の弾力、毛穴の引き締めに効果的です。"
     },
     {
@@ -214,7 +214,7 @@ export const skinBotoxDataJP: Program = {
       title: "施術後の注意事項",
       precautions: [
         { content: "施術後、鈍い痛みや軽度の腫れ、内出血が現れることがありますが、時間とともに自然に治まります。" },
-        { content: "施術後3～5時間は薬剤が周囲の筋肉に広がらないよう仰向けにならないでください。" },
+        { content: "施術後3~5時間は薬剤が周囲の筋肉に広がらないよう仰向けにならないでください。" },
         { content: "施術当日から洗顔やシャワーは可能ですが、サウナや蒸し風呂、激しい運動は避けてください。" }
       ]
     }

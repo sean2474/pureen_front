@@ -52,7 +52,7 @@ export const juveLookDataKR: Program = {
       type: "precautions",
       title: "시술 후 주의사항",
       precautions: [
-        { content: "시술 후 시술 부위에 작게 볼록볼록한 현상이 생기지만 대개 2–3일 안에 사라집니다." },
+        { content: "시술 후 시술 부위에 작게 볼록볼록한 현상이 생기지만 대개 2-3일 안에 사라집니다." },
         { content: "피부가 얇고 홍조가 있는 경우 소량의 멍이 들 수 있으나, 일상생활에는 지장이 없습니다." },
         { content: "시술 후 샤워, 가벼운 운동, 화장은 다음날부터 가능합니다." }
       ]
@@ -111,7 +111,7 @@ export const juveLookDataEN: Program = {
       type: "precautions",
       title: "Post-Treatment Precautions",
       precautions: [
-        { content: "Small bumps may appear at injection sites but usually disappear within 2–3 days." },
+        { content: "Small bumps may appear at injection sites but usually disappear within 2-3 days." },
         { content: "Minor bruising can occur in thin or redness-prone skin but rarely affects daily activities." },
         { content: "Showering, light exercise, and makeup are allowed from the next day." }
       ]
@@ -133,7 +133,7 @@ export const juveLookDataJP: Program = {
       title: "ジュベルックとは？",
       subtitle: "Juve Look",
       content:
-        "ジュベルックは生分解性高分子PLA（ポリD,L-乳酸）微粒子とヒアルロン酸を組み合わせた自己コラーゲン再生注射です。 " +
+        "ジュベルックは生分解性高分子PLA(ポリD,L-乳酸)微粒子とヒアルロン酸を組み合わせた自己コラーゲン再生注射です。 " +
         "コラーゲン生成を促進し、小じわや毛穴の改善、保湿効果をもたらし、時間とともに自然なアンチエイジング効果が長く持続します。"
     },
     {
@@ -170,7 +170,7 @@ export const juveLookDataJP: Program = {
       type: "precautions",
       title: "施術後の注意事項",
       precautions: [
-        { content: "施術部位に小さな隆起が生じることがありますが、通常2～3日で消失します。" },
+        { content: "施術部位に小さな隆起が生じることがありますが、通常2~3日で消失します。" },
         { content: "皮膚が薄く赤みが出やすい場合、軽度の内出血が起こることがありますが日常生活には影響ありません。" },
         { content: "施術後のシャワー、軽い運動、化粧は翌日から可能です。" }
       ]

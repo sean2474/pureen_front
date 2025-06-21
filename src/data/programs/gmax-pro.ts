@@ -121,7 +121,7 @@ export const gmaxProDataEN: Program = {
       title: "Post-Treatment Precautions",
       precautions: [
         { content: "Apply sunscreen and moisturizer thoroughly to protect your skin." },
-        { content: "Avoid saunas or steam rooms for about 2–3 days after treatment." }
+        { content: "Avoid saunas or steam rooms for about 2-3 days after treatment." }
       ]
     }
   ]

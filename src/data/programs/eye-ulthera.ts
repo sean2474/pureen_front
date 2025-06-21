@@ -94,7 +94,7 @@ export const eyeUltheraDataEN: Program = {
       subtitle: "Eye Ulthera",
       content:
         "Equipped with an integrated imaging system, Eye Ulthera lets you visualize the target tissue layers. " +
-        "When focused at depths of 3–4.5 mm beneath the skin, the ultrasound energy precisely reaches the connective tissue (SMAS, dermis, and fascia), creating zones of thermal coagulation. " +
+        "When focused at depths of 3-4.5 mm beneath the skin, the ultrasound energy precisely reaches the connective tissue (SMAS, dermis, and fascia), creating zones of thermal coagulation. " +
         "These coagulation zones produce immediate tightening while initiating the wound-healing cascade. " +
         "During healing, cytokines activate fibroblasts to synthesize new collagen. " +
         "This collagen remodeling is key for skin rejuvenation, including wrinkle reduction, scar improvement, and lifting effects."
@@ -160,7 +160,7 @@ export const eyeUltheraDataJP: Program = {
   subtitle: "手術なしでハリのある目元に",
   heroImage: "/images/programs/eye-ulthera/hero.png",
   description: [
-    "アイウルセラ（Eye Ulthera）は、手術を伴わない高強度超音波で、真皮層からSMAS層まで多様な深度のチップを使ってカスタマイズされたターゲティングを行い、ハリのある目元を作り出して若々しい印象を与えます。"
+    "アイウルセラ(Eye Ulthera)は、手術を伴わない高強度超音波で、真皮層からSMAS層まで多様な深度のチップを使ってカスタマイズされたターゲティングを行い、ハリのある目元を作り出して若々しい印象を与えます。"
   ],
   sections: [
     {

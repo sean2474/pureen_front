@@ -176,7 +176,7 @@ export const rejuranDataEN: Program = {
         },
         {
           content:
-            "Avoid lying down for 3–5 hours post-injection to prevent diffusion of the solution."
+            "Avoid lying down for 3-5 hours post-injection to prevent diffusion of the solution."
         },
         {
           content:
@@ -193,7 +193,7 @@ export const rejuranDataJP: Program = {
   subtitle: "肌質・トーン改善、DNA再生",
   heroImage: "/images/programs/rejuran/hero.png",
   description: [
-    "リジュラン ヒーラーはサーモン由来のポリヌクレオチド（PN）を用い、表皮から真皮まで再生を促進し、",
+    "リジュラン ヒーラーはサーモン由来のポリヌクレオチド(PN)を用い、表皮から真皮まで再生を促進し、",
     "薄く疲れた肌を健康で弾力のある状態へと回復させます。",
     "細胞レベルから若返りを実現し、根本的なエイジングサインにアプローチします。"
   ],
@@ -203,7 +203,7 @@ export const rejuranDataJP: Program = {
       title: "リジュラン ヒーラーとは？",
       subtitle: "REJURAN",
       content:
-        "リジュラン ヒーラーはサーモン由来の生体適合性ポリヌクレオチド（PN）を真皮層に注入し、肌本来の再生能力を活性化するアンチエイジング施術です。 " +
+        "リジュラン ヒーラーはサーモン由来の生体適合性ポリヌクレオチド(PN)を真皮層に注入し、肌本来の再生能力を活性化するアンチエイジング施術です。 " +
         "皮膚内部の生理的環境を改善し、ハリ・シワ・毛穴・保湿力を向上させながら、安全に肌質を再生します。"
     },
     {
@@ -278,7 +278,7 @@ export const rejuranDataJP: Program = {
         },
         {
           content:
-            "注入後3～5時間は横にならずに過ごしてください。"
+            "注入後3~5時間は横にならずに過ごしてください。"
         },
         {
           content:

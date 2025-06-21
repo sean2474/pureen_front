@@ -5,6 +5,7 @@ const nextConfig: NextConfig = {
   images: {
     domains: [
       'lh7-rt.googleusercontent.com',
+      'quickchart.io',
     ],
   }
 };
