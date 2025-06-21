@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import ScrollReveal from '@/components/ScrollReveal';
+import ScrollReveal from '@/components/scroll-reveal';
 import { ImageSection } from '@/types/program';
 
 type DeviceImageProps = Omit<ImageSection, 'type'> & {

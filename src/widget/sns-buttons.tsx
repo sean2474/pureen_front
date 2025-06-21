@@ -2,7 +2,7 @@
 
 import Link from "next/link"
 import Image from "next/image"
-import { DotToX } from "@/components/DotToX"
+import { DotToX } from "@/components/dot-to-x"
 import { useState } from "react"
 import { usePathname } from "next/navigation"
 

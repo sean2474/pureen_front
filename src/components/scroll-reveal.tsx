@@ -1,5 +1,6 @@
 "use client";
 
+import { ScrollObserverManager } from "@/utils/scroll-observer";
 import React, { useRef, useEffect, PropsWithChildren, useState } from "react";
 
 type Side = "left" | "right" | "top" | "bottom";
@@ -8,7 +9,7 @@ interface ScrollRevealProps {
   side?: Side; // 기본값: "bottom"
   className?: string;
   delay?: string;
-  revealHeight?: string
+  revealHeight?: string;
 }
 
 /**
@@ -32,41 +33,38 @@ export default function ScrollReveal({
     const element = ref.current;
     if (!element) return;
 
-    // IntersectionObserver 옵션: rootMargin을 이용해 "중앙 근처"에서 isIntersecting이 true가 되도록 조정
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          setIsRevealed(true);
-          observer.unobserve(entry.target);
-        }
-      },
-      {
-        root: null,
-        rootMargin: `0px 0px ${revealHeight} 0px`,
-        threshold: 0, // 요소가 1px이라도 뷰포트에 들어오면 isIntersecting = true
-      }
-    );
+    // Observer 옵션 설정
+    const observerOptions = {
+      root: null,
+      rootMargin: `0px 0px ${revealHeight} 0px`,
+      threshold: 0,
+    };
 
-    observer.observe(element);
-    return () => observer.disconnect();
+    // 콜백 함수: 요소가 화면에 나타날 때 실행됨
+    const handleIntersection = () => {
+      setIsRevealed(true);
+    };
+
+    // 싱글톤 Observer 매니저를 통해 요소 관찰 시작
+    const observerManager = ScrollObserverManager.getInstance();
+    observerManager.observe(element, handleIntersection, observerOptions);
+
+    // 컴포넌트 언마운트 시 관찰 중단
+    return () => {
+      if (element) {
+        observerManager.unobserve(element);
+      }
+    };
   }, [revealHeight]);
 
-  // side(방향)에 따른 초기 transform 설정
-  let initialTransform = "";
-  switch (side) {
-    case "left":
-      initialTransform = "-translate-x-10 opacity-0";
-      break;
-    case "right":
-      initialTransform = "translate-x-10 opacity-0";
-      break;
-    case "top":
-      initialTransform = "-translate-y-10 opacity-0";
-      break;
-    case "bottom":
-    default:
-      initialTransform = "translate-y-10 opacity-0";
-      break;
+  // 등장 방향에 따른 초기 트랜스폼 상태 설정
+  let initialTransform = "translate-y-16 opacity-0";
+  if (side === "left") {
+    initialTransform = "-translate-x-12 opacity-0";
+  } else if (side === "right") {
+    initialTransform = "translate-x-12 opacity-0";
+  } else if (side === "top") {
+    initialTransform = "-translate-y-16 opacity-0";
   }
 
   return (

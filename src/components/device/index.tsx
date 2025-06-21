@@ -1,17 +1,17 @@
 import { ProgramSection } from '@/types/program';
-import { DeviceAbout } from './DeviceAbout';
-import { DeviceKeyPoints } from './DeviceKeyPoints';
-import { DeviceProcessSteps } from './DeviceProcessSteps';
-import { DeviceTreatmentSteps } from './DeviceTreatmentSteps';
-import { DeviceTargetConditions } from './DeviceTargetConditions';
-import { DeviceSpecialFeature } from './DeviceSpecialFeature';
-import { DeviceComparisonTable } from './DeviceComparisonTable';
-import { DeviceFeatureGrid } from './DeviceFeatureGrid';
-import { DeviceBeforeAfter } from './DeviceBeforeAfter';
-import { DeviceImage } from './DeviceImage';
-import { DevicePrecautions } from './DevicePrecautions';
-import { DeviceFAQ } from './DeviceFAQ';
-import { DeviceHero } from './DeviceHero';
+import { DeviceAbout } from './about';
+import { DeviceKeyPoints } from './keypoints';
+import { DeviceProcessSteps } from './process-steps';
+import { DeviceTreatmentSteps } from './treatment-steps';
+import { DeviceTargetConditions } from './target-conditions';
+import { DeviceSpecialFeature } from './special-feature';
+import { DeviceComparisonTable } from './comparison-table';
+import { DeviceFeatureGrid } from './feature-grid';
+import { DeviceBeforeAfter } from './before-after';
+import { DeviceImage } from './image';
+import { DevicePrecautions } from './precautions';
+import { DeviceFAQ } from './faq';
+import { DeviceHero } from './hero';
 
 export const DeviceSection = ({ section, bgColor }: { section: ProgramSection; bgColor?: string }) => {
   switch (section.type) {

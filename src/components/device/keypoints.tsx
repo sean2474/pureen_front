@@ -1,5 +1,5 @@
-import { Divider } from '@/components/Divider';
-import ScrollReveal from '@/components/ScrollReveal';
+import { Divider } from '@/components/divider';
+import ScrollReveal from '@/components/scroll-reveal';
 import { KeyPointsSection } from '@/types/program';
 
 type DeviceKeyPointsProps = Omit<KeyPointsSection, 'type'> & {

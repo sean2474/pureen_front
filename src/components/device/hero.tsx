@@ -1,6 +1,6 @@
 import Image from 'next/image';
-import { Divider } from '@/components/Divider';
-import ScrollReveal from '@/components/ScrollReveal';
+import { Divider } from '@/components/divider';
+import ScrollReveal from '@/components/scroll-reveal';
 import { HeroSection } from '@/types/program';
 
 interface DeviceHeroProps extends Omit<HeroSection, 'type'> {

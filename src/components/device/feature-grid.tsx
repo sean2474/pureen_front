@@ -1,5 +1,5 @@
-import ScrollReveal from '@/components/ScrollReveal';
-import { Divider } from '@/components/Divider';
+import ScrollReveal from '@/components/scroll-reveal';
+import { Divider } from '@/components/divider';
 import { FeatureGridSection } from '@/types/program';
 import Image from 'next/image';
 

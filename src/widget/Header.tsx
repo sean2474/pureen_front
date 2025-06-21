@@ -3,10 +3,10 @@
 import { useEffect, useState } from "react";
 import Image from "next/image";
 import { Link, usePathname } from "@/i18n/navigation";
-import { Hamburger } from "@/components/Hamburger";
-import { PlusMinusButton } from "@/components/PlusMinusButton";
+import { Hamburger } from "@/components/hamburger";
+import { PlusMinusButton } from "@/components/plus-minus-button";
 import { useLocale, useTranslations } from "next-intl";
-import { LanguageBtn, LineBtn } from "@/components/Buttons";
+import { LanguageBtn, LineBtn } from "@/components/buttons";
 import { Locale } from "@/i18n/languages";
 
 export const Header = () => {

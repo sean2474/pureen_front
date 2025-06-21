@@ -1,8 +1,8 @@
-import { Divider } from "@/components/Divider";
-import { LocationIcon } from "@/components/Icons";
-import { NaverMap } from "@/components/NaverMap";
-import ScrollReveal from '@/components/ScrollReveal';
-import HeroSlider from "@/widget/HeroSlider";
+import { Divider } from "@/components/divider";
+import { LocationIcon } from "@/components/icons";
+import { NaverMap } from "@/components/naver-map";
+import ScrollReveal from '@/components/scroll-reveal';
+import HeroSlider from "@/widget/hero-slider";
 import Image from "next/image";
 
 import { getLocale, getTranslations } from "next-intl/server";

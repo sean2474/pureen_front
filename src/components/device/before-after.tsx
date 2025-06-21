@@ -1,6 +1,6 @@
 import Image from 'next/image';
-import ScrollReveal from '@/components/ScrollReveal';
-import { Divider } from '@/components/Divider';
+import ScrollReveal from '@/components/scroll-reveal';
+import { Divider } from '@/components/divider';
 import { BeforeAfterSection } from '@/types/program';
 
 type DeviceBeforeAfterProps = Omit<BeforeAfterSection, 'type'> & {

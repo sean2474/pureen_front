@@ -1,4 +1,4 @@
-import { NaverMap } from "@/components/NaverMap";
+import { NaverMap } from "@/components/naver-map";
 import { Locale } from "@/i18n/languages";
 import { getTranslations, getLocale } from "next-intl/server";
 import { Metadata } from "next";

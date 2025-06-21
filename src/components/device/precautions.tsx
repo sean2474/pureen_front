@@ -1,5 +1,5 @@
-import ScrollReveal from '@/components/ScrollReveal';
-import { Divider } from '@/components/Divider';
+import ScrollReveal from '@/components/scroll-reveal';
+import { Divider } from '@/components/divider';
 import { PrecautionsSection } from '@/types/program';
 
 type DevicePrecautionsProps = Omit<PrecautionsSection, 'type'> & {

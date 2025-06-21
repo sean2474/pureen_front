@@ -1,8 +1,8 @@
 'use client';
 
 import { useState } from 'react';
-import ScrollReveal from '@/components/ScrollReveal';
-import { Divider } from '@/components/Divider';
+import ScrollReveal from '@/components/scroll-reveal';
+import { Divider } from '@/components/divider';
 import { FaqSection } from '@/types/program';
 
 type DeviceFAQProps = Omit<FaqSection, 'type'> & {

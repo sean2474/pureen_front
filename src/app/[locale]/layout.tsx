@@ -5,10 +5,10 @@ import { getMessages } from 'next-intl/server';
 import { Analytics } from '@vercel/analytics/react';
 import { SpeedInsights } from '@vercel/speed-insights/next';
 
-import { Header } from '@/widget/Header';
-import { SnsButtons } from '@/widget/SnsButtons';
-import { Footer } from '@/widget/Footer';
-import FirebaseProvider from "@/context/FireBaseProvider";
+import { Header } from '@/widget/header';
+import { SnsButtons } from '@/widget/sns-buttons';
+import { Footer } from '@/widget/footer';
+import FirebaseProvider from "@/context/firebase";
 
 const Head = ({ locale }: { locale: string }) => {
   const baseUrl = "https://drpureen.com";

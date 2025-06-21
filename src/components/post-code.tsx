@@ -1,7 +1,7 @@
 'use client';
 
 import { Dispatch, SetStateAction, useEffect, useRef } from 'react';
-import { CloseIcon } from './Icons';
+import { CloseIcon } from './icons';
 
 interface PostcodeProps {
   oncomplete: (data: DaumPostcodeData) => void;

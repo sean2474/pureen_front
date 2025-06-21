@@ -1,4 +1,4 @@
-import ScrollReveal from '@/components/ScrollReveal';
+import ScrollReveal from '@/components/scroll-reveal';
 import Image from "next/image";
 import { Metadata } from "next";
 import { getTranslations } from "next-intl/server";

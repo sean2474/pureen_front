@@ -4,7 +4,7 @@ import { Metadata } from "next";
 
 import { getProgramById } from "@/data/programs";
 import { DeviceSection } from "@/components/device";
-import { DeviceHero } from "@/components/device/DeviceHero";
+import { DeviceHero } from "@/components/device/hero";
 import { getLocale } from "next-intl/server";
 import { Locale } from "@/i18n/languages";
 import { redirect } from "@/i18n/navigation";
