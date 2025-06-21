@@ -1,7 +1,7 @@
 "use client";
 
 import { afterCareSentences } from "@/data/after-care";
-import { createBitmapFromDevices, getDeviceNames, DEVICES } from "@/data/after-care/bit-index";
+import { createBitmapFromDevices, DEVICES } from "@/data/after-care/bit-index";
 import { Locale, LOCALES } from "@/i18n/languages";
 import { useState, useEffect } from "react";
 import Image from "next/image";

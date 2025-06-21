@@ -6,7 +6,6 @@ import { getPageMetadata } from "@/utils/metadata";
 import { Metadata } from "next";
 import { getLocale, getTranslations } from "next-intl/server";
 import { notFound } from "next/navigation";
-import Image from "next/image";
 
 export async function generateMetadata(): Promise<Metadata> {
   const metadata = await getPageMetadata("aftercare");
