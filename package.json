@@ -6,6 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
+    "resize-images": "ts-node scripts/resize-images.ts",
+    "prebuild": "yarn resize-images",
+    "analyze": "ANALYZE=true yarn build",
     "lint": "next lint"
   },
   "dependencies": {
@@ -33,14 +36,19 @@
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3",
+    "@next/bundle-analyzer": "^15.3.4",
     "@types/node": "^20",
     "@types/nodemailer": "^6.4.17",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "15.1.5",
+    "fs-extra": "^11.3.0",
+    "glob": "^11.0.3",
     "postcss": "^8",
+    "sharp": "^0.34.2",
     "tailwindcss": "^3.4.1",
+    "ts-node": "^10.9.2",
     "typescript": "^5"
   }
 }

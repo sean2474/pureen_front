@@ -30,6 +30,10 @@ body {
   @apply m-0 text-[#383838];
 }
 
+section {
+  @apply overflow-x-hidden;
+}
+
 .scroll-reveal-show {
   @apply translate-y-0 translate-x-0 opacity-100;
 }

@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useRef, useEffect, PropsWithChildren } from "react";
+import React, { useRef, useEffect, PropsWithChildren, useState } from "react";
 
 type Side = "left" | "right" | "top" | "bottom";
 
@@ -26,6 +26,7 @@ export default function ScrollReveal({
   children,
 }: PropsWithChildren<ScrollRevealProps>) {
   const ref = useRef<HTMLDivElement>(null);
+  const [isRevealed, setIsRevealed] = useState(false);
 
   useEffect(() => {
     const element = ref.current;
@@ -35,14 +36,14 @@ export default function ScrollReveal({
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
-          element.classList.add("scroll-reveal-show");
+          setIsRevealed(true);
           observer.unobserve(entry.target);
         }
       },
       {
-        root: null,            // 뷰포트를 기준
+        root: null,
         rootMargin: `0px 0px ${revealHeight} 0px`,
-        threshold: 0,         // 요소가 1px이라도 뷰포트에 들어오면 isIntersecting = true
+        threshold: 0, // 요소가 1px이라도 뷰포트에 들어오면 isIntersecting = true
       }
     );
 
@@ -71,7 +72,7 @@ export default function ScrollReveal({
   return (
     <div
       ref={ref}
-      className={`scroll-reveal transition-all duration-[1300ms] delay-100 ease-[cubic-bezier(.14,.46,0,1.34)] ${initialTransform} ${className}`}
+      className={`scroll-reveal transition-all duration-[1300ms] delay-100 ease-[cubic-bezier(.14,.46,0,1.34)] ${isRevealed ? "scroll-reveal-show" : `${initialTransform} overflow-hidden`} ${className}`}
       style={{
         transitionDelay: delay,
       }}

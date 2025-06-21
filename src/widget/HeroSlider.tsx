@@ -8,11 +8,11 @@ import React, {
   JSX,
 } from "react";
 import { useMediaQuery } from "react-responsive";
-import { useTranslations } from "next-intl"; // 추가
-// 자동 슬라이드 전환 간격(3초)
+import { useTranslations } from "next-intl";
+import Image from "next/image";
+
 const SLIDE_INTERVAL = 3000;
 
-// 배경 이미지 경로만 담은 배열 (i18n 대상 아님)
 const backgroundImages: string[] = [
   "/hero/hero-1",
   "/hero/hero-2",
@@ -21,7 +21,7 @@ const backgroundImages: string[] = [
 ];
 
 export default function HeroSlider() {
-  const t = useTranslations("heroSlider"); // heroSlider namespace 사용
+  const t = useTranslations("heroSlider");
 
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isAutoPlay, setIsAutoPlay] = useState(true);
@@ -127,14 +127,12 @@ export default function HeroSlider() {
           <div
             key={index}
             className={`
-              absolute w-full h-full top-0 left-0a text-balance
-              transition-opacity duration-700 bg-cover bg-no-repeat bg-center lg:bg-right
+              absolute w-full h-full top-0 left-0 text-balance
+              transition-opacity duration-700
               ${isActive ? "opacity-100 z-10" : "opacity-0 z-0"}
             `}
-            style={{
-              backgroundImage: `url(${imageSrc})`,
-            }}
           >
+            <Image src={imageSrc} alt="hero image" fill className="object-cover object-center lg:object-right" priority={index === 0} />
             {/* 어두운 반투명 오버레이 */}
             <div className="absolute inset-0 bg-black bg-opacity-20" />
             {/* 슬라이드마다 다른 JSX 오버레이(텍스트 등) */}

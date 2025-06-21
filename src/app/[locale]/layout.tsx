@@ -63,6 +63,9 @@ const Head = ({ locale }: { locale: string }) => {
       <meta property="twitter:title" content={title} />
       <meta property="twitter:description" content={description} />
       <meta property="twitter:image" content={imageUrl} />
+
+      <link rel="preload" as="image" href="/hero/hero-1-mb.jpg" type="image/avif" />
+      <link rel="preload" as="image" href="/hero/hero-1.jpg" type="image/avif" />
     </head>
   );
 }
