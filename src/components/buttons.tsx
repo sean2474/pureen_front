@@ -4,7 +4,7 @@ import { Link, usePathname } from "@/i18n/navigation";
 import { useLocale, useTranslations } from "next-intl";
 import Image from "next/image";
 import { useSearchParams } from "next/navigation";
-import { DownArrowIcon, GlobeIcon } from "./icons";
+import { DownArrowIcon } from "./icons";
 
 export const LoginBtn = ({ type }: { type: "naver" | "google" | "kakao" }) => {
   const t = useTranslations();
