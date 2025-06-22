@@ -178,8 +178,68 @@ export const juveLookDataJP: Program = {
   ]
 };
 
+export const juveLookDataCN: Program = {
+  id: "juve-look",
+  title: "Juve Look",
+  subtitle: "更自然、更持久的\n胶原助推器",
+  heroImage: "/images/programs/juve-look/hero.png",
+  description: [
+    "Juve Look 是一种全新概念的“胶原助推器”，支持皮肤细胞的根本再生，从肌肤深处健康活化，实现年轻健康的肌肤。"
+  ],
+  sections: [
+    {
+      type: "about",
+      title: "什么是 Juve Look？",
+      subtitle: "Juve Look",
+      content:
+        "Juve Look 是将可生物降解高分子PLA（聚D,L-乳酸）微粒与透明质酸相结合的自体胶原再生注射。" +
+        "它可促进胶原生成，改善细纹和毛孔，并提供保湿效果，随着时间推移其自然抗衰老效果持久延续。"
+    },
+    {
+      type: "specialFeature",
+      title: "Juve Look 的功效",
+      imagePath: "/images/programs/juve-look/2.png",
+      content:
+        "1. 美国FDA正式批准的高分子PLA＋透明质酸\n" +
+        "2. 自体胶原再生促进，随着时间推移效果更自然\n" +
+        "3. 生物降解、生物吸收成分，无残留\n" +
+        "4. 微粒设计，疼痛和内出血几乎不存在"
+    },
+    {
+      type: "keyPoints",
+      title: "关键要点",
+      bulletStyle: "check",
+      points: [
+        { title: "自然且持久的效果", content: "" },
+        { title: "减轻疼痛，快速恢复日常", content: "" },
+        { title: "韩国KFDA认证的安全性", content: "" }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "推荐人群",
+      precautions: [
+        { content: "希望自然抗衰的人群" },
+        { content: "毛孔粗大和弹性下降的人群" },
+        { content: "皮脂分泌过多导致水油失衡的人群" },
+        { content: "关注面部细纹的人群" }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "术后注意事项",
+      precautions: [
+        { content: "注射部位可能出现小凸起，一般2~3天内消退。" },
+        { content: "皮肤较薄或易红者可能出现轻微淤青，但不会影响日常活动。" },
+        { content: "术后可于次日进行淋浴、轻度运动及化妆。" }
+      ]
+    }
+  ]
+};
+
 export const juveLookData: ProgramWithLanguage = new Map([
   ["kr", juveLookDataKR],
   ["en", juveLookDataEN],
   ["jp", juveLookDataJP],
+  ["cn", juveLookDataCN],
 ]);

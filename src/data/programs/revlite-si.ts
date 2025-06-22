@@ -360,8 +360,135 @@ export const revliteSiDataJP: Program = {
   ]
 };
 
+export const revliteSiDataCN: Program = {
+  id: "revlite-si",
+  title: "Revlite SI",
+  subtitle: "一次性治疗黄褐斑、斑点和色素疾病的多功能激光",
+  heroImage: "/images/programs/revlite-si/Revlite_Device_New_GUI.png",
+  description: [
+    "Revlite SI 激光嫩肤是一款一次性可治疗黄褐斑、斑点及色素性疾病的多功能激光系统。",
+    "通过将激光光束在皮肤组织上的暴露时间缩短，实现最小的组织损伤，且不会影响日常生活。",
+    "能彻底去除残留色素，同时保留健康皮肤组织。"
+  ],
+  sections: [
+    {
+      type: "about",
+      title: "什么是 Revlite SI？",
+      content:
+        "Revlite SI 激光嫩肤是原版 Revlite 激光的升级版本，是一种新概念多功能疗法，" +
+        "可一次性治疗黄褐斑、斑点、色素性疾病和纹身。\n" +
+        "通过将激光与皮肤组织的接触时间缩短到极短，实现最小化组织损伤，" +
+        "无副作用且无恢复期的安全治疗。"
+    },
+    {
+      type: "featureGrid",
+      title: "Revlite SI 原理",
+      features: [
+        {
+          title: "STEP. 1",
+          description: "Revlite SI 激光深入皮肤深层照射。",
+          icon: "/images/programs/revlite-si/1.png"
+        },
+        {
+          title: "STEP. 2",
+          description: "靶向黑色素，以高能短脉冲将表皮及真皮深层的色素细微分解。",
+          icon: "/images/programs/revlite-si/2.png"
+        },
+        {
+          title: "STEP. 3",
+          description: "分解后的色素被身体吸收并排出，逐渐消失。",
+          icon: "/images/programs/revlite-si/3.png"
+        }
+      ]
+    },
+    {
+      type: "keyPoints",
+      title: "Revlite SI 的优势",
+      bulletStyle: "number",
+      points: [
+        { content: "0.1 mm 可调精密手柄，实现精准治疗。" },
+        { content: "激光束选择性破坏真皮层色素，无热损伤。" },
+        { content: "均匀照射，效果稳定，副作用少。" },
+        { content: "安全高效。" },
+        { content: "无痛无痂，治疗后可立即恢复日常生活。" }
+      ]
+    },
+    {
+      type: "featureGrid",
+      title: "Revlite SI 可治疗项目",
+      features: [
+        { title: "嫩肤", description: "改善肤色、质地、毛孔、细纹等" },
+        { title: "黄褐斑", description: "传统 IPL 难治的黄褐斑" },
+        { title: "色素性黑眼圈", description: "" },
+        { title: "PIH", description: "炎症后色素沉着" },
+        { title: "毛孔角化", description: "鸡皮肤" },
+        { title: "纹身", description: "" }
+      ]
+    },
+    {
+      type: "specialFeature",
+      title: "Revlite SI 无限手柄",
+      subtitle: "精密无匹",
+      content:
+        "智能无限手柄可在 0.1 mm 级别调节激光光斑直径，" +
+        "提供更智能、更精确的治疗。",
+      imagePath: "/images/programs/revlite-si/핸드피스.png"
+    },
+    {
+      type: "faq",
+      title: "Revlite SI 常见问答",
+      faqs: [
+        {
+          question: "能治疗黄褐斑吗？",
+          answer:
+            "与传统方法不同，轻度刺激可逐步淡化黄褐斑。无结痂或激光损伤，" +
+            "术后约2小时内红肿可消退。"
+        },
+        {
+          question: "会结痂吗？",
+          answer:
+            "Revlite SI 激光嫩肤几乎无痛，无恢复期。可能出现轻微红肿，" +
+            "几分钟或几小时内消退。"
+        },
+        {
+          question: "需要维护治疗吗？",
+          answer:
+            "黄褐斑受遗传和外部因素影响，易复发。即便治疗清除，也建议间隔进行维护疗程。"
+        },
+        {
+          question: "疼痛感如何？",
+          answer: "Revlite SI 激光嫩肤几乎无痛，无需麻醉。"
+        },
+        {
+          question: "需要几次疗程？",
+          answer:
+            "一般建议约10次，根据病情可酌情增加疗程。"
+        }
+      ]
+    },
+    {
+      type: "about",
+      subtitle: "Pureene SPECIAL",
+      title: "在 Pureene 皮肤科",
+      content:
+        "我们使用 Cob-Bio 公司出品的 Revlite SI 激光——" +
+        "1992 年全球首款医用 ND:YAG 激光，其效果和安全性获得全球认可。" +
+        "可有效去除顽固色素，同时保护健康皮肤组织。"
+    },
+    {
+      type: "precautions",
+      title: "术后注意事项",
+      precautions: [
+        { content: "请充分涂抹防晒霜和保湿霜，保护皮肤。" },
+        { content: "术后2-3天内避免桑拿和蒸汽房。" }
+      ]
+    }
+  ]
+};
+
 export const revliteSiData: ProgramWithLanguage = new Map([
   ["kr", revliteSiDataKR],
   ["en", revliteSiDataEN],
   ["jp", revliteSiDataJP],
+  ["cn", revliteSiDataCN],
 ]);

@@ -6,21 +6,9 @@ const isAnalyze = process.env.ANALYZE === "true";
 
 const nextConfig: NextConfig = {
   images: {
-    remotePatterns: [
-      {
-        protocol: 'https',
-        hostname: 'lh7-rt.googleusercontent.com',
-        port: '',
-        pathname: '/**',
-        search: '',
-      },
-      {
-        protocol: 'https',
-        hostname: 'quickchart.io',
-        port: '',
-        pathname: '/**',
-        search: '',
-      },
+    domains: [
+      'lh7-rt.googleusercontent.com',
+      'quickchart.io',
     ],
     formats: ['image/avif', 'image/webp'],
   },

@@ -241,8 +241,87 @@ export const clearToningDataJP: Program = {
   ]
 };
 
+export const clearToningDataCN: Program = {
+  id: "clear-toning",
+  title: "清透嫩肤",
+  subtitle: "13种探头，高频RF能量，痛感最小化",
+  heroImage: "https://lh7-rt.googleusercontent.com/docsz/AD_4nXfhE74NOy9AejMRxz7CRu_eA87qMKLRWMLfYV5tXpJ7nJbAUWfsftTEGVPzhSGiBro5jZlEyx5wCgI_C32RKopwDbwPOawW41GV1LTjJaWx3DwByYRfDsXimJ1R41BIbEufMKFF?key=CQz3hROyl6yXJM-AEPEu-NdB",
+  description: [
+    "使用A+LASER将热能直接传输至皮肤，促进胶原蛋白和弹性蛋白生成的嫩肤治疗。",
+    "A+LASER是一种1450nm二极管激光，在不损伤周围组织的情况下，通过1~2次治疗即可改善炎症性痤疮，并具有调节皮脂的效果。"
+  ],
+  sections: [
+    {
+      type: "specialFeature",
+      title: "关于清透嫩肤",
+      content:
+        "- 无痛的肌肤问题护理。\n" +
+        "- 无副作用控制皮脂分泌。\n" +
+        "- 让妆容更加贴合。\n" +
+        "- 恢复期短，对日常生活无影响。",
+      imagePath: "/images/programs/clear-toning/2.png",
+    },
+    {
+      type: "featureGrid",
+      title: "清透嫩肤的作用机理",
+      subtitle: "清透嫩肤",
+      content:
+        "采用易被水分和油脂吸收的1450nm波长，抑制导致痤疮的主要因素——皮脂腺的皮脂分泌，从而改善各种皮肤问题。",
+      features: [
+        { title: "STEP 1", description: "", icon: "/images/programs/clear-toning/3-1.png" },
+        { title: "STEP 2", description: "", icon: "/images/programs/clear-toning/3-2.png" },
+        { title: "STEP 3", description: "", icon: "/images/programs/clear-toning/3-3.png" },
+      ]
+    },
+    {
+      type: "featureGrid",
+      title: "异常皮脂腺重排过程",
+      features: [
+        {
+          title: "STEP 1",
+          description: "对治疗区域进行激光照射",
+          icon: "https://lh7-rt.googleusercontent.com/docsz/AD_4nXfqsJR2d-5o3aRwfvVlbYsyIivS1IX59VcSML73ZBDUzGC8Pvg7QOUuiSnzNp_elwWkxyv87Ro2Hq6Dge06qqtMjdf7wt8LF0GmRHdpHBTdG7SGPvMYmNPl3dRRUkrgXI78i83ElA?key=CQz3hROyl6yXJM-AEPEu-NdB"
+        },
+        {
+          title: "STEP 2",
+          description: "重建受损的皮脂腺并促进胶原蛋白生成",
+          icon: "https://lh7-rt.googleusercontent.com/docsz/AD_4nXc_RCksvdpmGoXJgUM5hOQDnIi0MoiMwRnNal2brF8YsP-5Yns0qawQeK_a_6oXZTXAJ6K97lDwYXROd02TJccHVYgeB6MUaZM4tjVXTOALmMCIEaeyd_jOObnlSH_bcMgarxgf?key=CQz3hROyl6yXJM-AEPEu-NdB"
+        },
+        {
+          title: "STEP 3",
+          description: "皮脂腺重排",
+          icon: "https://lh7-rt.googleusercontent.com/docsz/AD_4nXesZZ0WqwPWN3_HlzL5Ho0aMcTF__NMKP-RNfa3AKj_FNMQB5-NgVfNYTLK9Ss3YDZdB8lfexKDkrBbKZsNSb-mP4EWzxfQh-MhaVZnrfg1AaX24-o0QBTV4Qcb_nQ9Y4epEO3znA?key=CQz3hROyl6yXJM-AEPEu-NdB"
+        }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "推荐人群",
+      precautions: [
+        { content: "经常长痘痘者" },
+        { content: "肌肤表面凹凸不平者" },
+        { content: "对毛孔黑头困扰者" },
+        { content: "红肿不易消退者" }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "术后注意事项",
+      precautions: [
+        { content: "术后2〜3天可能出现肿胀和红斑。" },
+        { content: "如有红肿或热感，建议使用冰敷。" },
+        { content: "术后一周内请避免桑拿、蒸汽房和剧烈运动。" },
+        { content: "如感到紧绷或干燥，请充分使用保湿霜。" },
+        { content: "请避免紫外线照射，并认真涂抹防晒霜。" },
+        { content: "请勿使用磨砂或去角质产品。" }
+      ]
+    }
+  ]
+};
+
 export const clearToningData: ProgramWithLanguage = new Map([
   ["kr", clearToningDataKR],
   ["en", clearToningDataEN],
   ["jp", clearToningDataJP],
+  ["cn", clearToningDataCN],
 ]);

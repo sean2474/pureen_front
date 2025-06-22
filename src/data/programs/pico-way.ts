@@ -198,7 +198,62 @@ export const picoWayDataJP: Program = {
   ]
 };
 
+export const picoWayDataCN: Program = {
+  id: "pico-way",
+  title: "皮秒威 PicoWay",
+  subtitle: "FDA 批准的下一代激光纹身去除解决方案",
+  heroImage: "https://lh7-rt.googleusercontent.com/docsz/AD_4nXcfaJhBdakTCTmK7HAVvdvbynakDJqcwR5G72g0cKBEqJplFUxvS3uCO9nwSajBCnz7Ly0gY0TrPVvvQkFZkstWeeDp8OTThRZJeKHxRukIHeVnn4uh4CTfecepcOIpFTMVpOuYxA?key=CQz3hROyl6yXJM-AEPEu-NdB",
+  description: [
+    "PicoWay 是获得美国 FDA 批准的下一代纹身去除系统，以极短的皮秒（万亿分之一秒）脉冲能量作用于纹身颜料，将其击碎成微小颗粒，并由身体自然代谢排出。"
+  ],
+  sections: [
+    {
+      type: "keyPoints",
+      title: "PicoWay 特点",
+      points: [
+        { title: "减少疗程次数", content: "获得 FDA 批准，可针对多种纹身类型，用更少的次数达到理想效果。" },
+        { title: "快速见效", content: "高能量皮秒脉冲将色素颗粒打散，促进其通过淋巴系统排出。" },
+        { title: "降低风险", content: "极短脉冲最小化皮肤热损伤，同时精确作用于色素颗粒。" },
+        { title: "减少不适", content: "皮秒脉冲期间不适感大幅降低，让治疗过程更舒适。" }
+      ]
+    },
+    {
+      type: "featureGrid",
+      title: "纹身去除流程",
+      features: [
+        {
+          title: "STEP. 1",
+          description: "术前清洁纹身部位，涂抹局部麻醉膏，等待约20~30分钟。",
+          icon: "https://lh7-rt.googleusercontent.com/docsz/AD_4nXcwZKcon_AVS4gI6N592h-sQ2WlrS4VYTMb8d0H49YmoIjuHdrDqy7z7EuacfFuuLAmx2_ipEOP_1y7pru5Rcdv95-e-IBTi4USJq2JgXHPLqDFViKQO9od6RsSGPZ-AJepCykP8Q?key=CQz3hROyl6yXJM-AEPEu-NdB"
+        },
+        {
+          title: "STEP. 2",
+          description: "手持探头发射高精度高能量皮秒脉冲，击碎色素颗粒。",
+          icon: "https://lh7-rt.googleusercontent.com/docsz/AD_4nXeFz3HeEZbVAIjCbs4uRa6sK4XM_Or_uGdH2EQWJV_BcHwpsvgQS140zlH3HBcA28eiSVOcIt5MVxYKM3hnTEfXD3dZ3IFy6w8tGWLH2lz440Xy1-FYQr-xxmLH-rxjM8G-MZE9Qg?key=CQz3hROyl6yXJM-AEPEu-NdB"
+        },
+        {
+          title: "STEP. 3",
+          description: "色素颗粒被细化后，随身体自然代谢逐渐排出体外。",
+          icon: "https://lh7-rt.googleusercontent.com/docsz/AD_4nXc4y0DJ5PkLQYgSHcFedSK_aYuGMX9hvBMyGwQHAZtGLlbYHhsW-toOKd0AqUN8nxLoyYsMxqqgBmBI1zX7tr7udb9JmiEhIscONDtEE1osWXHZdLi9rqDy81ACxvArsardWzc6zA?key=CQz3hROyl6yXJM-AEPEu-NdB"
+        }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "术后护理",
+      precautions: [
+        { content: "保持治疗部位清洁，避免刺激。" },
+        { content: "避免摩擦，给予充分休息。" },
+        { content: "术后两周避免直晒，并认真涂抹防晒霜。" },
+        { content: "如有医生开具药物，请按医嘱服用。" },
+        { content: "如出现红肿、瘙痒或症状加剧，请及时联系诊所。" }
+      ]
+    }
+  ]
+};
+
 export const picoWayData: ProgramWithLanguage = new Map([
+  ["cn", picoWayDataCN],
   ["kr", picoWayDataKR],
   ["en", picoWayDataEN],
   ["jp", picoWayDataJP],

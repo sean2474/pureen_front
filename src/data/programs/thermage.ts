@@ -234,8 +234,82 @@ export const thermageDataJP: Program = {
   ]
 };
 
+export const thermageDataCN: Program = {
+  id: "thermage",
+  title: "热玛吉 FLX",
+  subtitle: "进化版提拉，获美国FDA认证",
+  heroImage: "/images/programs/thermage/hero.png",
+  description: [
+    "专利高频技术",
+    "为各施术部位优化的专用探头",
+    "促进表皮层胶原再生",
+    "实现稳定的紧致与皱纹改善",
+    "收紧肌肤并塑造提拉效果"
+  ],
+  sections: [
+    {
+      type: "about",
+      title: "什么是热玛吉 FLX？",
+      subtitle: "Thermage FLX",
+      content: "热玛吉 FLX 是最新开发的热玛吉治疗技术。热玛吉通过将高频能量瞬间传递至皮肤下，从而分解并重建支撑皮肤的胶原柱。继首代产品之后，改良版“Thermage NXT”问世，随后为了减轻疼痛又加入振动功能的“Thermage CPT”出现。在第三代 CPT 基础上增大探头口径，并结合能量传导与振动，将治疗时间缩短 25％ 的第四代产品即为“热玛吉 FLX”。"
+    },
+    {
+      type: "about",
+      title: "热玛吉 FLX 的效果",
+      content: "热玛吉 FLX 是一种在冷却表皮的同时向真皮层加热，促进胶原再生的非侵入性高频治疗。它可以改善眼部和面部皱纹，并在治疗后立即感受到紧致效果。此外，传至真皮的热量持续促进胶原生成，使肌肤弹性在平均 2～3 年内得到提升（因人而异）。治疗后可能出现轻微肿胀，但数小时内恢复，当日可清洁和化妆。1～2 个月内肌肤持续改善，3～4 个月时效果达到巅峰。",
+      image: "/images/programs/thermage/3-en.png"
+    },
+    {
+      type: "image",
+      imagePath: "/images/programs/thermage/2-en.png"
+    },
+    {
+      type: "processSteps",
+      title: "热玛吉 FLX 的优点",
+      subtitle: "非侵入式治疗，最小化痛感 + 持续 2 年的胶原再生效果",
+      steps: [
+        {
+          step: 1,
+          title: "相比传统机型，热玛吉 FLX 减轻了疼痛，可在无麻醉的情况下进行治疗。",
+          description: ""
+        },
+        {
+          step: 2,
+          title: "对眼周、法令纹及手背等皮肤薄且血管分布稀少的部位同样有效，拓宽皱纹护理范围。",
+          description: ""
+        },
+        {
+          step: 3,
+          title: "不仅可护理面部皱纹，还推荐用于身体皱纹护理。",
+          description: ""
+        },
+        {
+          step: 4,
+          title: "治疗后即可洗脸和淋浴，可迅速恢复日常生活。",
+          description: ""
+        }
+      ]
+    },
+    {
+      type: "about",
+      title: "热玛吉 FLX 正品探头认证",
+      subtitle: "原则上每人仅使用一个正品探头",
+      content: "热玛吉 FLX 治疗使用的探头为一次性消耗品，每位患者原则上使用 KFDA（韩国食品医药品安全处）批准的正品探头一枚。治疗时请通过查看六位数字认证码确认正品。"
+    },
+    {
+      type: "precautions",
+      title: "术后注意事项",
+      precautions: [
+        { content: "如接受热玛吉 FLX 治疗，请务必确认所用探头为正品。" },
+        { content: "使用未认证或重复使用的探头不仅会降低效果，还可能引发安全问题，请注意。" }
+      ]
+    }
+  ]
+};
+
 export const thermageData: ProgramWithLanguage = new Map([
   ["kr", thermageDataKR],
   ["en", thermageDataEN],
   ["jp", thermageDataJP],
+  ["cn", thermageDataCN],
 ]);

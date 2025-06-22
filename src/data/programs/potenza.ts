@@ -337,8 +337,109 @@ export const potenzaDataJP: Program = {
   ]
 };
 
+export const potenzaDataCN: Program = {
+  id: "potenza",
+  title: "Potenza 尖端射频微针",
+  subtitle: "13种探头，高频RF能量，疼痛最小化",
+  heroImage: "/images/programs/potenza/hero.png",
+  description: [
+    "通过微针深入真皮层，减轻表皮损伤，同时瞬间释放高频RF能量进行治疗。",
+    "热效应促进细胞凝固，刺激胶原蛋白新生，改善肌肤弹性与紧致度。"
+  ],
+  sections: [
+    {
+      type: "featureGrid",
+      title: "Potenza 激光的作用原理",
+      features: [
+        {
+          title: "STEP. 1",
+          description: "针头接触皮肤",
+          icon: "/images/programs/potenza/step-1.png"
+        },
+        {
+          title: "STEP. 2",
+          description: "产生高频射频能量",
+          icon: "/images/programs/potenza/step-2.png"
+        },
+        {
+          title: "STEP. 3",
+          description: "形成凝固区",
+          icon: "/images/programs/potenza/step-3.png"
+        }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "适用人群",
+      precautions: [
+        { content: "想要改善细纹的人群" },
+        { content: "追求紧致有弹力肌肤的人群" },
+        { content: "想要改善黄褐斑或色素问题的人群" },
+        { content: "想要改善痤疮、疤痕和毛孔粗大的人群" }
+      ]
+    },
+    {
+      type: "featureGrid",
+      title: "Potenza 激光效果",
+      columns: 2,
+      features: [
+        { title: "", description: "简易外用麻醉最小化疼痛", image: "/images/programs/potenza/effect-1.png" },
+        { title: "", description: "13种一次性探头，实现安全个性化治疗", image: "/images/programs/potenza/effect-2.png" },
+        { title: "", description: "与其他疗法配合可产生协同效果", image: "/images/programs/potenza/effect-3.png" },
+        { title: "", description: "术后可快速恢复日常生活", image: "/images/programs/potenza/effect-4.png" }
+      ]
+    },
+    {
+      type: "featureGrid",
+      title: "治疗部位",
+      columns: 4,
+      features: [
+        { title: "面颊与下颌线", description: "" },
+        { title: "额头", description: "" },
+        { title: "颈部", description: "" },
+        { title: "眼周", description: "" }
+      ]
+    },
+    {
+      type: "specialFeature",
+      subtitle: "一次性探头更安全",
+      title: "13种探头满足多种需求",
+      content: "",
+      imagePath: "/images/programs/potenza/feature.png",
+      imagePosition: "left"
+    },
+    {
+      type: "faq",
+      title: "Potenza 激光问答",
+      faqs: [
+        {
+          question: "适合哪些人？",
+          answer: "推荐希望改善痤疮、痤疮疤痕、毛孔、细纹、肌肤弹性，以及黄褐斑或色素问题的人群。"
+        },
+        {
+          question: "恢复期如何？",
+          answer: "几乎无红肿，可立即恢复日常活动，红肿通常在2~3小时内消退。"
+        }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "术后注意事项",
+      precautions: [
+        { content: "术后2-3天可能出现肿胀和红肿。" },
+        { content: "如有不适，可使用冰敷。" },
+        { content: "术后一周内避免桑拿、蒸汽房和剧烈运动。" },
+        { content: "如感到紧绷或干燥，请充分涂抹保湿霜。" },
+        { content: "使用防晒保护皮肤，避免紫外线照射。" },
+        { content: "避免在治疗区域使用磨砂膏或去角质产品。" }
+      ]
+    }
+  ]
+};
+
 export const potenzaData: ProgramWithLanguage = new Map([
   ["kr", potenzaDataKR],
   ["en", potenzaDataEN],
   ["jp", potenzaDataJP],
+  ["cn", potenzaDataCN],
 ]);

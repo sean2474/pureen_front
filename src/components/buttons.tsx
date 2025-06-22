@@ -44,11 +44,12 @@ export const LanguageBtn = () => {
   const searchParams = useSearchParams();
   const query = searchParams ? `?${searchParams.toString()}` : "";
 
-  const lang = locale === "kr" ? "한국어" : locale === "en" ? "English" : "日本語";
+  const lang = {kr: "한국어", en: "English", cn: "中国人", jp: "日本語"}[locale];
   
   return (
     <div className="border border-solid border-font bg-secondary bg-opacity-30 flex p-2 gap-1 center min-w-28 h-[50px] cursor-pointer relative group">
-      <GlobeIcon className="w-6 h-6" />
+      {/* <GlobeIcon className="w-6 h-6" /> */}
+      <Image src={`/icons/${locale}.png`} className="border border-font border-solid rounded-full" width={24} height={24} alt="icon"/>
       {lang}
       <DownArrowIcon className="w-4 h-4" />
       <div className="invisible opacity-0 group-hover:visible group-hover:opacity-100 absolute flex flex-col top-[54px] w-[110%] border border-solid border-font bg-secondary/80 divide-y divide-font px-3 shadow-md transition-all duration-300">
@@ -62,10 +63,18 @@ export const LanguageBtn = () => {
         </Link>
         <Link className={`cursor-pointer grid grid-cols-3 items-center py-2.5 px-0.5 gap-2`} href={`${pathname}${query}`} locale="en">
           <div className="relative w-[18px] h-[18px]">
-            <Image src={"/icons/us.png"} className="border border-font border-solid rounded-full" alt="icon" fill/>
+            <Image src={"/icons/en.png"} className="border border-font border-solid rounded-full" alt="icon" fill/>
           </div>
           <div className="col-span-2">
             English
+          </div>
+        </Link>
+        <Link className={`cursor-pointer grid grid-cols-3 items-center py-2.5 px-0.5 gap-2`} href={`${pathname}${query}`} locale="cn">
+          <div className="relative w-[18px] h-[18px]">
+            <Image src={"/icons/cn.png"} className="border border-font border-solid rounded-full" alt="icon" fill/>
+          </div>
+          <div className="col-span-2">
+            中国人
           </div>
         </Link>
         <Link className={`cursor-pointer grid grid-cols-3 items-center py-2.5 px-0.5 gap-2`} href={`${pathname}${query}`} locale="jp">

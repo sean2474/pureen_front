@@ -259,8 +259,84 @@ export const drtDataJP: Program = {
   ]
 };
 
+export const drtDataCN: Program = {
+  id: "drt",
+  title: "超微分光 DRT",
+  subtitle: "DRT：真皮重塑疗法",
+  heroImage: "https://lh7-rt.googleusercontent.com/docsz/AD_4nXfNv1OCJhh-fUX_ScTu-05l1PsF-PUCSyDtfhejwhuVrA_cnUgFFSojHdS1iMNHqjtDyltc271RHPJC8rX8JEV0p3pEOJh8yN8Q8KQyX8ZZ_RsWUndjp_CB_8xTzlO9vb6ugc7dTg?key=CQz3hROyl6yXJM-AEPEu-NdB",
+  description: [
+    "与通过热效应诱导真皮再生的传统点阵激光不同，超微分光采用Er:YAG微孔(<100µm)方式，在真皮层直接形成微通道，以精确刺激新组织生成的前沿技术。"
+  ],
+  sections: [
+    {
+      type: "about",
+      title: "什么是DRT？",
+      subtitle: "真皮重塑疗法",
+      content: 
+        "DRT（Dermis Resurfacing Therapy）与基于热效应的皮肤再生不同，采用Er:YAG微孔点阵方式在真皮层直接形成微小孔洞，" +
+        "将能量传送至深层皮肤，激活皮肤自身修复力和胶原蛋白生成。同时有助于改善疤痕、收紧毛孔和细化肤质。"
+    },
+    {
+      type: "keyPoints",
+      title: "DRT治疗特点",
+      bulletStyle: "check",
+      points: [
+        { content: "相比热效应（MZT）方式，愈合更快、再生效果更强" },
+        { content: "直接微孔形成，恢复更快，副作用少于CO₂激光" },
+        { content: "专用DRT手柄可精准形成真皮层微通道" }
+      ]
+    },
+    {
+      type: "featureGrid",
+      title: "DRT激光作用原理",
+      subtitle: "Super Fractional",
+      features: [
+        { title: "步骤 1", description: "通过可控热损伤重塑胶原蛋白", icon: "/images/programs/drt/1.png" },
+        { title: "步骤 2", description: "受损表皮自然脱落，促进新胶原生成", icon: "/images/programs/drt/2.png" },
+        { title: "步骤 3", description: "受损皮肤在自愈力作用下再生胶原", icon: "/images/programs/drt/3.png" }
+      ]
+    },
+    {
+      type: "keyPoints",
+      title: "DRT的优势",
+      bulletStyle: "number",
+      points: [
+        { content: "双波长可分别或同时作用于表皮和真皮" },
+        { content: "收紧毛孔，提升皮肤弹性，并具美白功效" },
+        { content: "可改善痤疮疤痕、水痘疤痕、手术疤痕及烧伤疤痕" },
+        { content: "减轻黄褐斑、雀斑及其他色素问题" }
+      ]
+    },
+    {
+      type: "featureGrid",
+      title: "超微分光适应症",
+      columns: 4,
+      features: [
+        { title: "毛孔/疤痕", description: "" },
+        { title: "色素沉着", description: "" },
+        { title: "痤疮", description: "" },
+        { title: "美白", description: "" },
+        { title: "问题肤质", description: "" },
+        { title: "黄褐斑/斑点", description: "" },
+        { title: "皱纹", description: "" }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "术后注意事项",
+      precautions: [
+        { content: "请彻底涂抹防晒霜和保湿霜。" },
+        { content: "术后约2-3天避免桑拿和剧烈运动。" },
+        { content: "注意避免紫外线，外出时使用SPF50+防晒霜。" },
+        { content: "术后一周内请勿使用含维生素C、磨砂膏或视黄醇的产品。" }
+      ]
+    }
+  ]
+};
+
 export const drtData: ProgramWithLanguage = new Map([
   ["kr", drtDataKR],
   ["en", drtDataEN],
   ["jp", drtDataJP],
+  ["cn", drtDataCN]
 ]);

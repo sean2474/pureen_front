@@ -194,8 +194,75 @@ export const gmaxProDataJP: Program = {
   ]
 };
 
+export const gmaxProDataCN: Program = {
+  id: "gmax-pro",
+  title: "G-MAX Pro",
+  subtitle: "色素疾病与皮肤弹性的\n创新性改善",
+  heroImage: "/images/programs/gmax-pro/hero.png",
+  description: [
+    "GentleMax Pro 是一款同时发出血管和色素波长的激光系统，尤其对黄褐斑及难治性色素沉着效果显著。",
+    "保护皮肤表面安全，减少疼痛，最大化治疗安全性，最小化不适感。"
+  ],
+  sections: [
+    {
+      type: "about",
+      title: "什么是 G-MAX Pro？",
+      content:
+        "精准诊断是治疗和疗效的关键，针对色素深度和分布采用多种治疗方式。"
+        + "GentleMax Pro 发出血管及色素波长激光，特别适用于黄褐斑和难治性色素。"
+        + "深肤色人群也可安全接受。"
+    },
+    {
+      type: "treatmentSteps",
+      title: "G-MAX Pro 的效果",
+      steps: [
+        {
+          title: "美白效果",
+          subtitle: "立即提亮",
+          description:
+            "清透紧致的肌肤，首要是无斑点、无痘印。"
+            + "G-MAX Pro 激光可淡化或去除堆积色素，不结痂，治疗后可立即洗脸，零恢复期。",
+          imagePath: "/images/programs/gmax-pro/1.png"
+        },
+        {
+          title: "紧致面颊",
+          subtitle: "一次见效",
+          description:
+            "皮肤从20岁后期开始老化，30多岁中期出现眼周细纹和弹性下降。"
+            + "一次治疗即可提亮面色、提升紧致度，并且恢复快速，适合午休治疗，深受上班族和学生欢迎。",
+          imagePath: "/images/programs/gmax-pro/2.png"
+        }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "适用人群",
+      precautions: [
+        { content: "多次IPL无效者" },
+        { content: "害怕IPL疼痛者" },
+        { content: "希望快速美白、提亮、紧致者" },
+        { content: "希望零恢复期痤疮治疗者" },
+        { content: "想同时治疗痘印红血丝者" },
+        { content: "希望综合治疗痤疮、美白、紧致、毛孔者" },
+        { content: "希望无瘀青或肿胀的黑眼圈治疗者" },
+        { content: "关注术后红印或妊娠纹者" },
+        { content: "希望点痣后立即可洗脸化妆者" }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "术后注意事项",
+      precautions: [
+        { content: "治疗后2–3天内避免桑拿或蒸汽房。" },
+        { content: "请彻底涂抹防晒霜和保湿霜。" }
+      ]
+    }
+  ]
+};
+
 export const gmaxProData: ProgramWithLanguage = new Map([
   ["kr", gmaxProDataKR],
   ["en", gmaxProDataEN],
   ["jp", gmaxProDataJP],
+  ["cn", gmaxProDataCN],
 ]);

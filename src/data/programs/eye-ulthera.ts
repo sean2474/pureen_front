@@ -225,8 +225,89 @@ export const eyeUltheraDataJP: Program = {
   ]
 };
 
+export const eyeUltheraDataCN: Program = {
+  id: "eye-ulthera",
+  title: "眼部Ulthera",
+  subtitle: "无手术紧致眼周",
+  heroImage: "/images/programs/eye-ulthera/hero.png",
+  description: [
+    "Eye Ulthera是一种无创高强度超声治疗，利用不同深度的探头从真皮层到SMAS层进行定向能量传递，塑造紧致年轻的眼周轮廓。"
+  ],
+  sections: [
+    {
+      type: "about",
+      title: "Ulthera原理",
+      subtitle: "Eye Ulthera",
+      content:
+        "配合内置成像系统，Eye Ulthera可以实时可视化目标皮层。将焦点定位于皮肤3-4.5毫米深度，通过超声能量精确作用于结缔组织（SMAS、真皮和筋膜），形成热凝固区。热凝固区可立即产生紧致效果，并启动创伤愈合过程。在愈合过程中，细胞因子激活成纤维细胞，合成新胶原蛋白。这一胶原重塑过程是改善皱纹、疤痕和提升效果的关键。"
+    },
+    {
+      type: "featureGrid",
+      title: "Eye Ulthera三大效果",
+      features: [
+        {
+          title: "01 非手术去除眼下脂肪",
+          description: ""
+        },
+        {
+          title: "02 眉部提升效果",
+          description: ""
+        },
+        {
+          title: "03 改善眼周细纹",
+          description: ""
+        }
+      ]
+    },
+    {
+      type: "featureGrid",
+      title: "Ulthera治疗步骤",
+      features: [
+        {
+          title: "STEP. 1",
+          description: "皮肤组织随时间变化导致皱纹和松弛。",
+          icon: "https://lh7-rt.googleusercontent.com/docsz/AD_4nXfKKIvOwIl-N-UkD6V7__DCJA8v0Sy68hSaidj5zrlcY_hHZZDlUSr0MtTs9jlAbAkjmp7pZhVuPs4fiw8fyATH4oqPvZ3csFCMhFWICjXoFBIiNicmdu7IrREQKAllfXpX33ZT7w?key=CQz3hROyl6yXJM-AEPEu-NdB"
+        },
+        {
+          title: "STEP. 2",
+          description: "非手术超声能量传导刺激胶原再生。",
+          icon: "https://lh7-rt.googleusercontent.com/docsz/AD_4nXcl6bgq-YmMhzmUsq7vMKFBCMl2rWElBfxFj-EPKtllrS7-EyHWXF9SStpzAN7AMGnza99Ze5PJ3Mhb1eAgHH22mRW5Mt2JDHEj6aYodmRhxeG4fsunN56_pzmnUzYz9eztDnBC6g?key=CQz3hROyl6yXJM-AEPEu-NdB"
+        },
+        {
+          title: "STEP. 3",
+          description: "效果逐渐显现，并在术后数月持续。",
+          icon: "https://lh7-rt.googleusercontent.com/docsz/AD_4nXdlX89HZq7TE2sIY4peUNcRgVrXujlUPuiqJlNOCEILkK6YKXl1VXyGNRqywqvoV55X8LNuffqCtyTAmMC5rIaJ1F7_hHDZ0TK808vmxZ0fyFu2u2atRs3_XzAt3Tdp94UFNrfR?key=CQz3hROyl6yXJM-AEPEu-NdB"
+        }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "适用人群",
+      precautions: [
+        { content: "眼周皱纹困扰者" },
+        { content: "眼下脂肪较多、眼袋严重者" },
+        { content: "眼睑薄且细纹较多者" },
+        { content: "眼睑松弛无力者" },
+        { content: "希望无创快速年轻化者" },
+        { content: "眼周缺乏弹性者" }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "术后注意事项",
+      precautions: [
+        { content: "术后一周内可能出现淤青和肿胀，随时间自然消退。" },
+        { content: "术后请勿摩擦或刺激治疗部位。" },
+        { content: "术后一周内避免桑拿、剧烈运动、面部按摩和蒸汽房。" },
+        { content: "术后一周内请避免饮酒和吸烟。" }
+      ]
+    }
+  ]
+};
+
 export const eyeUltheraData: ProgramWithLanguage = new Map([
   ["kr", eyeUltheraDataKR],
   ["en", eyeUltheraDataEN],
   ["jp", eyeUltheraDataJP],
+  ["cn", eyeUltheraDataCN]
 ]);

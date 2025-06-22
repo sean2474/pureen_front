@@ -1,0 +1,305 @@
+{
+  "home": {
+    "bookingButton": "立即预约",
+    "specialThreeTitle": "普林的三大特色",
+    "specialThreeDescription": "自创立以来，普林皮肤科始终将安全性、高品质产品和清洁度放在首位。我们从不在便利性和成本上妥协，始终追求最高标准。在认证皮肤科医师金永珍医生的指导下，自2002年起以持续研究和丰富的临床经验为基础运营。",
+    "banner1Title": "我们的七大承诺",
+    "banner1Description": "怀着对使用普林皮肤科的每一位顾客的感激之情，我们将始终践行以下七大承诺。",
+    "banner1Button": "查看详情",
+    "banner2Title": "清洁系统",
+    "banner2Description": "认证皮肤科医师金永珍医生近20年来一直基于持续研究和丰富临床经验运营本院。",
+    "banner2Button": "查看详情",
+    "youtubeTitle": "普林 YouTube",
+    "youtubeSubtitle": "普林皮肤科认证皮肤科医师金永珍医生的秘密笔记",
+    "scheduleAlt": "日程表",
+    "pureSkinGreen": "纯肌绿色皮肤科",
+    "pureenDermTitle": "普林皮肤科",
+    "pureenDermDescription": "自开院之初，普林皮肤科就始终坚持对安全性、最高品质产品和清洁度不懈追求。从不在便利性和费用上妥协，始终力求卓越。",
+    "locationButton": "交通指南"
+  },
+  "heroSlider": {
+    "overlay1Title": "纯肌绿色皮肤科",
+    "overlay1Desc": "自开院之初，普林皮肤科就将安全性、高品质产品和清洁度放在首位，绝不在便利性和成本上妥协，始终追求最高标准。",
+    "overlay2Title": "普林的清洁系统",
+    "overlay2Desc": "普林对所有治疗器械进行彻底灭菌，基于为每位患者使用专用器械的严格方针，保持严密的清洁系统。",
+    "overlay3Title": "清洁的治疗环境",
+    "overlay3Desc": "普林皮肤科最重视整体环境的清洁与卫生管理。",
+    "overlay4Title": "经验丰富的医疗团队",
+    "overlay4Desc": "本院医务团队不断进行研究，追求最高的患者满意度。"
+  },
+  "aboutIntro": {
+    "banner": {
+      "subtitle": "普林皮肤科",
+      "title": "问候致辞",
+      "paragraph": "普林始终以亲切为本，致力于让您的肌肤焕然一新、满意无忧。"
+    },
+    "section2": {
+      "subtitle": "普林皮肤科的专家医师",
+      "title": "金永珍医师",
+      "paragraph": "重视自然之美，专注于安全的治疗和高品质设备，不断学习和成长。"
+    },
+    "section3": {
+      "heading1": "普林的三大特色",
+      "heading2": "关于",
+      "paragraph1": "自开业以来，普林始终将安全性、高品质产品和清洁度放在首位。",
+      "paragraph2": "我们从不在便利性和成本上妥协，始终致力于提供最高水平的服务。",
+      "paragraph3": "自2002年起，作为认证皮肤科医师，金医师凭借丰富的研究和临床经验持续运营本院。"
+    },
+    "section4": {
+      "heading1": "普林的七大",
+      "heading2": "承诺",
+      "paragraph1": "我们将不忘初心，怀着对来访者的感恩之心，持续践行以下七大承诺：",
+      "list1": "1. 将患者视如己出和家人般关爱",
+      "list2": "2. 仅引入本人亲身体验并确信真正有益的治疗",
+      "list3": "3. 使用最高标准的设备和材料",
+      "list4": "4. 避免不必要的治疗，以安全性为首要",
+      "list5": "5. 提供诚信医疗，追求与费用相匹配的最佳效果",
+      "list6": "6. 不断学习，持续进行研究",
+      "list7": "7. 重视皮肤基础疾病的治疗"
+    },
+    "section5": {
+      "heading": "清洁系统",
+      "paragraph1": "在普林，所有器械使用后均进行灭菌，并为确保彻底的卫生管理，严格执行每位患者使用专用器械的方针。",
+      "paragraph2": "*镊子、粉刺挤压器、剪刀等器械均使用一次性灭菌包装处理。针对粉刺、疣、胼胝的治疗，每天使用一套专用器械和一次性海绵。"
+    }
+  },
+  "mapPage": {
+    "title": "交通指南",
+    "desc": "普林皮肤科位于Banpo站（7号线）3号出口正前方，Banpo Xi Plaza（1楼为星巴克）的4楼。",
+    "parkingTitle": "停车场信息",
+    "parkingDesc": "在Banpo Xi Plaza前方右侧为Banpo Xi Apartment（GATE2）入口。请从GATE2左侧的地下停车场入口进入。停车场位于高速巴士总站专用停车场入口对面。经过机场大巴停靠站后右转进入地下停车场。如已驶过广场，则需掉头返回。"
+  },
+  "header": {
+    "menu": {
+      "hospitalIntroduction": "医院介绍",
+      "pigment": "色素",
+      "elastic": "弹性",
+      "acne": "痤疮",
+      "booster": "增强",
+      "schedule": "营业时间",
+      "store": "普林商店",
+      "inquiry": "咨询",
+      "inquiryLink": "https://www.instagram.com/pureenskin/"
+    },
+    "submenu": {
+      "intro": "问候致辞",
+      "staff": "医师介绍",
+      "map": "地图",
+      "gallery": "图库",
+      "revliteSi": "Revlite Si",
+      "gmax": "Gmax Pro",
+      "picoway": "PicoWay",
+      "gv": "Gv",
+      "ldm": "LDM",
+      "thermage": "Thermage FLX",
+      "ulthera": "Ulthera",
+      "eyeUlthera": "Eye Ulthera",
+      "inmode": "Inmode",
+      "potenza": "Potenza",
+      "shurink": "Shurink",
+      "clearToning": "Clear Toning",
+      "agnes": "Agnes",
+      "drt": "Drt",
+      "skinBotox": "Skin Botox",
+      "rejuran": "Rejuran Healer",
+      "juvelook": "Juvelook"
+    },
+    "login": "登录",
+    "logout": "登出",
+    "myInfo": "我的信息"
+  },
+  "footer": {
+    "menu": {
+      "home": "首页",
+      "privacy": "隐私政策",
+      "terms": "使用条款",
+      "schedule": "营业时间",
+      "about": "医院介绍"
+    },
+    "companyLabel": "公司",
+    "companyName": "金永珍的普林皮肤科",
+    "telLabel": "电话",
+    "telNumber": "02-3477-7070",
+    "hoursLabel": "营业时间",
+    "hoursText": "周一至周五: 10:00 - 18:30 (午休 12:30-14:00)\n周六: 10:00 - 15:00",
+    "businessLicenseLabel": "营业执照编号",
+    "businessLicenseNumber": "1141450602",
+    "addressLabel": "地址",
+    "addressText": "06544，首尔特别市瑞草区盘浦洞20-45 / Jamwon路24\nBanpo Xi Plaza 4层",
+    "copyright": {
+      "part1": "版权所有 金永珍的普林皮肤科",
+      "separator": "/",
+      "part2": "纯肌绿色皮肤科"
+    }
+  },
+  "staff": {
+    "banner": {
+      "subtitle": "普林皮肤科",
+      "title": "本院医师",
+      "paragraph1": "献身且经验丰富的",
+      "paragraph2": "介绍普林皮肤科的医疗团队。"
+    },
+    "doctor1": {
+      "name": "金永珍医师",
+      "subTitle": "认证皮肤科医师",
+      "linkLabel": "",
+      "section1Title": "媒体出演",
+      "section1Item1": "SBS Morning Wide、Good Morning",
+      "section1Item2": "KBS Mystery of Life、Morning Forum、Good Morning Korea",
+      "section1Item3": "MBC Good Day、Morning Live",
+      "section1Item4": "MBN Secrets of the Tongue、King of Some、JTBC Doctor's Match",
+      "section1Item5": "YTN King of Some、Channel A My Body",
+      "section2Title": "学历·经历",
+      "section2Item1": "梨花女子大学医学院毕业",
+      "section2Item2": "梨花女子大学医科大学院硕士·博士课程毕业",
+      "section2Item3": "在梨花医疗中心完成皮肤科住院医训练并获得博士学位",
+      "section2Item4": "梨花女子大学医疗院客座教授",
+      "section3Title": "著作与活动",
+      "section3Item1": "《Beautiful Skin》(2008)作者",
+      "section3Item2": "《Fashion之前，先护肤》(2015)作者",
+      "section3Item3": "《皮肤科医生教你的半永久化妆》(2018)作者",
+      "section3Item4": "担任K.Derm Society编辑委员会委员",
+      "section3Item5": "志愿者团体“Skin Love Sharing”成员",
+      "section3Item6": "韩国激光医疗外科学会理事",
+      "section3Item7": "瑞草区医师会宣传负责人"
+    },
+    "doctor2": {
+      "name": "姜敏贞医师",
+      "subTitle": "认证皮肤科医师",
+      "linkLabel": "",
+      "section1Title": "学会所属",
+      "section1Item1": "韩国皮肤科学会",
+      "section1Item2": "韩国皮肤科学会",
+      "section1Item3": "韩国痤疮学会",
+      "section1Item4": "韩国激光皮肤科学会",
+      "section1Item5": "韩国美容皮肤科学会",
+      "section1Item6": "韩国抗衰老皮肤科学会",
+      "section1Item7": "韩国毛发研究会",
+      "section1Item8": "韩国化妆品医学会",
+      "section1Item9": "认证皮肤科医师",
+      "section2Title": "学历·经历",
+      "section2Item1": "梨花女子大学医学院毕业",
+      "section2Item2": "在梨花女子大学完成皮肤科住院医训练",
+      "section2Item3": "梨花女子大学医科大学院硕士·博士课程毕业",
+      "section2Item4": "前Chan & Park皮肤科（汝矣岛）院长",
+      "section2Item5": "前Chan & Park皮肤科（Yangjae）院长",
+      "section2Item6": "前Chan & Park皮肤科（木洞）院长"
+    },
+    "doctor3": {
+      "name": "李允儿医师",
+      "subTitle": "认证皮肤科医师",
+      "linkLabel": "",
+      "section1Title": "学历·经历",
+      "section1Item1": "梨花女子大学毕业",
+      "section1Item2": "建国大学医科大学院毕业",
+      "section1Item3": "在建国大学医院完成皮肤科住院医训练",
+      "section1Item4": "建国大学医院兼职副教授",
+      "section1Item5": "前Chan皮肤科院长",
+      "section2Title": "学会所属",
+      "section2Item1": "韩国皮肤科学会",
+      "section2Item2": "韩国皮肤科学会",
+      "section2Item3": "韩国激光皮肤科学会",
+      "section2Item4": "韩国抗衰老皮肤科学会",
+      "section2Item5": "韩国美容皮肤科学会",
+      "section2Item6": "韩国痤疮学会",
+      "section2Item7": "韩国毛发研究会",
+      "section2Item8": "韩国化妆品医学会"
+    },
+    "doctor4": {
+      "name": "金喜珍医师",
+      "subTitle": "普林皮肤科（第二院）",
+      "linkLabel": "前往第二院",
+      "section1Title": "学历·经历",
+      "section1Item1": "纽约西奈山医院",
+      "section1Item2": "纽约西奈山医疗中心实习",
+      "section1Item3": "纽约西奈山医院",
+      "section1Item4": "纽约西奈山医疗中心住院医训练",
+      "section1Item5": "纽约威尔康奈尔医疗中心",
+      "section1Item6": "纽约威尔康奈尔医疗中心进修",
+      "section1Item7": "纽约大学医疗中心进修",
+      "section1Item8": "VYU医疗中心进修",
+      "section1Item9": "托马斯·杰斐逊大学（临床讲师）",
+      "section2Title": "学会所属",
+      "section2Item1": "美国激光医疗外科学会",
+      "section2Item2": "美国美容医学会",
+      "section2Item3": "肥胖医学协会",
+      "section2Item4": "美国抗衰老医学会",
+      "section2Item5": "在韩国及美国均已认证"
+    }
+  },
+  "login": {
+    "buttons": {
+      "google": "使用Google继续",
+      "kakao": "使用Kakao继续",
+      "naver": "使用Naver继续"
+    },
+    "metadata": "登录 - Dr.Pureen",
+    "welcomeBack": "欢迎回来",
+    "noAccount": "还没有账号？",
+    "signUp": "注册",
+    "form": {
+      "invalid": "认证信息无效",
+      "forgot": "忘记密码？",
+      "continue": "继续"
+    }
+  },
+  "signup": {
+    "metadata": {
+      "title": "注册 - Dr.Pureen"
+    },
+    "createAnAccount": "创建账号",
+    "continue": "继续",
+    "alreadyHaveAccount": "已经有账号？",
+    "login": "登录",
+    "title": "创建账号",
+    "form": {
+      "submit": "继续",
+      "loading": "处理中...",
+      "wrongPw": "密码格式不正确",
+      "back": "返回"
+    },
+    "rule": {
+      "hasMinLength": "不少于10个字符",
+      "hasLetter": "包含字母",
+      "hasDigit": "包含数字",
+      "hasSpecial": "包含特殊字符"
+    },
+    "info": {
+      "title": "详细信息",
+      "later": "稍后设置",
+      "name": "姓名",
+      "complete": "注册完成",
+      "zipCode": "邮政编码",
+      "find": "查找地址",
+      "address": "地址",
+      "detail": "详细地址"
+    }
+  },
+  "info": {
+    "personal": {
+      "name": "姓名",
+      "email": "电子邮箱",
+      "phone": "电话号码"
+    },
+    "tabs": {
+      "personal": "个人信息",
+      "shipping": "订单状态",
+      "security": "安全设置"
+    }
+  },
+  "aftercare": {
+    "title": "术后护理指南",
+    "introduction": "感谢您选择普林皮肤科。",
+    "instructions": "以下信息用于术后恢复及护理，如有疑问，请随时联系我们。",
+    "noInstructions": "暂无该设备的术后护理指南。"
+  },
+  "layout": {
+    "back": "返回首页"
+  },
+  "input": {
+    "email": "电子邮箱*",
+    "pw": "密码*",
+    "newPw": "新密码*",
+    "pwConfirm": "确认密码*"
+  }
+}

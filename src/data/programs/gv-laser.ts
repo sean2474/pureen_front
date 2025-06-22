@@ -341,8 +341,129 @@ export const gvLaserDataJP: Program = {
   ]
 };
 
+export const gvLaserDataCN: Program = {
+  id: "gv-laser",
+  title: "GV激光",
+  subtitle: "德国制造的高端激光结晶",
+  heroImage: "https://lh7-rt.googleusercontent.com/docsz/AD_4nXfhQ2ZdtN1T8s6zo-TwHfUpFTW_-V9stzbLWJmupWm6jY3iRuwUxvYxKopz35SFt7PZG_RCNogxLTzmnya-ng_b0oZOUimp6OB1O--2kZ_hMpwa9oBoBNdOMKxuYXLf0CUWT_uk?key=CQz3hROyl6yXJM-AEPEu-NdB",
+  description: [
+    "GV激光汇集了HLS公司先进的德国光学技术，将1064 nm Nd:YAG激光和532 nm KTP激光集成于一体，可同时、最佳地改善血管、色素、毛孔和肌肤弹性，并已获得CE和KFDA认证，安全可靠。"
+  ],
+  sections: [
+    {
+      type: "about",
+      title: "什么是GV激光？",
+      subtitle: "GV Laser",
+      content:
+        "GV激光是一种一站式解决方案激光，不仅能同时改善色素，还能解决血管问题、毛孔粗大以及肌肤弹性等多重肌肤困扰。" +
+        "通过四种可切换模式，可针对血管、色素、毛孔和紧致等多种需求进行个性化治疗。"
+    },
+    {
+      type: "featureGrid",
+      title: "4种定制模式",
+      columns: 2,
+      features: [
+        {
+          title: "532 nm",
+          description:
+            "532 nm波长专注于表皮浅层的血管和色素，可改善痤疮痕迹；由于对血红蛋白的吸收高出约8倍，对扩张性血管和单一血管也具有出色效果。"
+        },
+        {
+          title: "1064 nm",
+          description:
+            "1064 nm波长可深入皮肤深层，改善血管和色素问题。高效的色素吸收能力，对雀斑、色斑及深层暗沉病变都有显著疗效。"
+        },
+        {
+          title: "532 Genesis",
+          description:
+            "高能量、短脉冲设计，在最小化疼痛和恢复期的同时，改善红血丝、色素和肤色。"
+        },
+        {
+          title: "1064 Genesis",
+          description:
+            "高能量、短脉冲设计，重塑肌理，收紧毛孔并促进胶原蛋白再生。"
+        }
+      ]
+    },
+    {
+      type: "keyPoints",
+      title: "4大关键词",
+      points: [
+        { content: "532 nm - 改善表皮血管、色素和痤疮痕迹，对扩张性血管亦有效" },
+        { content: "1064 nm - 改善深层血管和色素，适用于雀斑、色斑及暗沉病变" },
+        { content: "532 Genesis - 改善红血丝、色素，提亮肤色" },
+        { content: "1064 Genesis - 重塑肌理、收紧毛孔、促进胶原再生" }
+      ]
+    },
+    {
+      type: "keyPoints",
+      title: "GV激光的优势",
+      subtitle: "血管、色素、毛孔与弹性的全方位解决方案",
+      points: [
+        {
+          title: "广泛适应症",
+          content: "不仅能改善血管和色素问题，还能促进胶原作用，实现综合多重病变的同步治疗。"
+        },
+        {
+          title: "专属Genesis双模程序",
+          content: "独有的532 nm和1064 nm Genesis模式，提供卓越的临床效果。"
+        },
+        {
+          title: "最小疼痛与恢复期",
+          content: "几乎无痛、无副作用、恢复期极短，可即时恢复日常生活。"
+        },
+        {
+          title: "高级蓝宝石冷却系统",
+          content: "减少疼痛和灼伤风险，提升治疗安全性与舒适度。"
+        },
+        {
+          title: "短时间治疗",
+          content: "通常10~20分钟完成，适合忙碌的现代人。"
+        }
+      ]
+    },
+    {
+      type: "faq",
+      title: "GV激光 常见问答",
+      faqs: [
+        {
+          question: "可以期待哪些效果？",
+          answer: "一次治疗即可同步优化血管、色素、毛孔和肌肤弹性等多重问题。"
+        },
+        {
+          question: "治疗时长及疼痛程度？",
+          answer: "一般治疗时间为10~20分钟，先进冷却系统和短脉冲使不适感降到最低。"
+        },
+        {
+          question: "推荐的治疗间隔？",
+          answer: "通常建议根据肤质和目标，以4~6周为周期进行治疗。"
+        },
+        {
+          question: "有副作用吗？",
+          answer: "副作用极少，可能出现轻微红肿和温热感，通常数小时内消退。"
+        },
+        {
+          question: "术后如何护理？",
+          answer: "保持肌肤滋润，外出时务必使用防晒，并在术后2~3天内避免桑拿和剧烈运动。"
+        }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "术后注意事项",
+      precautions: [
+        { content: "可能出现轻微红肿和热感，但会迅速缓解。" },
+        { content: "如形成痂皮，请勿手动撕除，自然脱落即可。" },
+        { content: "术后保持皮肤保湿，并在户外使用防晒。" },
+        { content: "治疗后2~3天内请避免桑拿、蒸汽房和剧烈运动。" }
+      ]
+    }
+  ]
+};
+
 export const gvLaserData: ProgramWithLanguage = new Map([
   ["kr", gvLaserDataKR],
   ["en", gvLaserDataEN],
   ["jp", gvLaserDataJP],
+  ["cn", gvLaserDataCN],
 ]);

@@ -289,8 +289,93 @@ export const rejuranDataJP: Program = {
   ]
 };
 
+export const rejuranDataCN: Program = {
+  id: "rejuran",
+  title: "Rejuran Healer",
+  subtitle: "改善肤质与肤色，DNA再生",
+  heroImage: "/images/programs/rejuran/hero.png",
+  description: [
+    "Rejuran Healer 采用鲑鱼提取的多核苷酸（PN），促进表皮至真皮的深层再生，",
+    "使薄弱疲惫的肌肤恢复健康与弹性，",
+    "从细胞层面实现抗衰老，改善根本性老化迹象。"
+  ],
+  sections: [
+    {
+      type: "about",
+      title: "什么是 Rejuran Healer？",
+      subtitle: "REJURAN",
+      content: "Rejuran Healer 是一项注射鲑鱼提取的生物相容性多核苷酸（PN）至真皮层的抗衰老疗程，激活肌肤自身再生能力。 " +
+        "它通过改善皮肤内部的生理环境，在提升紧致度、减少皱纹与毛孔粗大、增强保湿力的同时，安全地重塑肌肤质地。"
+    },
+    {
+      type: "specialFeature",
+      title: "Rejuran Healer 的特点",
+      content: "它能提升肌肤自然修复力，修复受损组织，使肌肤健康有弹性。",
+      imagePath: "/images/programs/rejuran/리쥬란2.png",
+      imagePosition: "left"
+    },
+    {
+      type: "featureGrid",
+      title: "Rejuran Healer 的功效",
+      columns: 2,
+      features: [
+        {
+          title: "提升弹力",
+          description: "提升真皮密度与厚度，支持肌肤弹性提升和屏障功能修复。"
+        },
+        {
+          title: "平衡水分",
+          description: "抑制皮脂分泌，收紧毛孔，改善肤质，细腻光滑。"
+        },
+        {
+          title: "促进再生",
+          description: "激活肌肤自愈力，促进皱纹改善和角质剥落。"
+        },
+        {
+          title: "高生物相容性",
+          description: "采用鲑鱼提取PN，高生物相容性，几乎无副作用，24小时内被肌肤吸收。"
+        }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "适用人群",
+      precautions: [
+        { content: "想改善因衰老导致弹力下降的人群" },
+        { content: "需要抑制皮脂分泌或改善面部红斑的人群" },
+        { content: "使用肉毒或填充效果不佳的人群" },
+        { content: "觉得激光治疗过于刺激的人群" },
+        { content: "希望整体提拉和提升肌肤弹性的人群" }
+      ]
+    },
+    {
+      type: "featureGrid",
+      title: "Rejuran 皮肤方案",
+      subtitle: "REJURAN",
+      columns: 4,
+      features: [
+        { title: "年轻感", description: "饱满" },
+        { title: "保湿", description: "补水" },
+        { title: "皱纹改善", description: "减少" },
+        { title: "弹力提升", description: "增强" }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "术后注意事项",
+      precautions: [
+        { content: "请勿触碰治疗部位，可轻柔洁面并可进行轻度化妆。" },
+        { content: "如出现皮屑，请自然脱落，切勿强行剥除。" },
+        { content: "注射后3~5小时请避免平躺休息。" },
+        { content: "注射后约2周内请避免饮酒、吸烟、桑拿及剧烈运动。" }
+      ]
+    }
+  ]
+};
+
 export const rejuranData: ProgramWithLanguage = new Map([
   ["kr", rejuranDataKR],
   ["en", rejuranDataEN],
   ["jp", rejuranDataJP],
+  ["cn", rejuranDataCN],
 ]);

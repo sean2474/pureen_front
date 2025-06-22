@@ -365,8 +365,135 @@ export const agnesDataJP: Program = {
   ]
 };
 
+// 新增：中文版数据
+export const agnesDataCN: Program = {
+  id: "agnes",
+  title: "阿格尼斯",
+  subtitle: "针对问题的根本原因，\n彻底破坏皮脂腺",
+  heroImage: "/images/programs/agnes/hero.png",
+  description: [
+    "获韩国食品药品安全处 (KFDA) 批准的设备，安全性和效果均已得到证实。",
+    "在保护皮肤表面的同时，选择性破坏导致问题的皮脂腺，",
+    "减少治疗次数并提高疗效，是以患者为中心的治疗方式。",
+    "治疗后几乎不会出现皮肤干燥或敏感，副作用极少。"
+  ],
+  sections: [
+    {
+      type: "about",
+      title: "阿格尼斯是什么？",
+      subtitle: "AGNES激光",
+      content:
+        "获韩国食品药品安全处 (KFDA) 批准的设备，安全性和效果均已得到证实。\n" +
+        "在保护皮肤表面的同时，选择性破坏导致问题的皮脂腺，\n" +
+        "减少治疗次数并提高疗效，是以患者为中心的治疗方式。\n" +
+        "治疗后几乎不会出现皮肤干燥或敏感，副作用极少。"
+    },
+    {
+      type: "keyPoints",
+      title: "根本性痤疮治疗",
+      points: [
+        {
+          title: "低复发率治疗",
+          content: "将特殊设计的绝缘微针插入皮肤，选择性去除特定的皮脂腺。"
+        },
+        {
+          title: "安全性已获证实",
+          content: "该设备已获得KFDA认证及欧洲CE认证。"
+        },
+        {
+          title: "节省时间和成本",
+          content: "平均1~3次治疗即可获得满意效果，大幅降低复发率，从而节省时间和费用。"
+        },
+        {
+          title: "低负担感",
+          content: "术后几乎不会出现干燥或敏感，可无恢复期地恢复日常生活。"
+        }
+      ],
+      bulletStyle: "none"
+    },
+    {
+      type: "treatmentSteps",
+      title: "双手持探头确保疗效",
+      steps: [
+        {
+          step: 1,
+          title: "痤疮手持探头",
+          description:
+            "使用绝缘微针，将射频能量选择性照射到目标皮脂腺。",
+          image: "/images/programs/agnes/1.png"
+        },
+        {
+          step: 2,
+          title: "医用手持探头",
+          description:
+            "术后残留物通过射频温和松解，高效去除。",
+          image: "/images/programs/agnes/2.png"
+        }
+      ]
+    },
+    {
+      type: "featureGrid",
+      title: "阿格尼斯的原理",
+      columns: 2,
+      features: [
+        {
+          title: "痤疮手持探头",
+          description:
+            "注入绝缘微针，并利用射频 (RF) 能量选择性破坏反复发炎的特定皮脂腺。",
+          icon: "/images/programs/agnes/principle-1-en.png"
+        },
+        {
+          title: "绝缘微针",
+          description:
+            "绝缘微针防止表皮刺激和灼伤，实现安全有效的治疗。",
+          icon: "/images/programs/agnes/principle-2-en.png"
+        }
+      ]
+    },
+    {
+      type: "faq",
+      title: "阿格尼斯问答",
+      faqs: [
+        {
+          question: "需要进行多少次治疗？",
+          answer:
+            "通常在首次治疗后1~2个月进行第二次治疗。如数月后出现复发，建议进行第三次治疗。"
+        },
+        {
+          question: "疼痛程度如何？",
+          answer:
+            "因人而异，但在涂抹麻醉膏后进行治疗，仅有轻微刺痛感。治疗后可能出现红肿和灼热感。"
+        },
+        {
+          question: "破坏皮脂腺会导致皮肤干燥吗？",
+          answer:
+            "面部拥有数万余个皮脂腺，治疗数百个并不会造成干燥。正常皮脂分泌得以维持，胶原再生改善肤质与弹性。"
+        },
+        {
+          question: "真的不会复发吗？",
+          answer:
+            "治疗后约一周红肿与灼热感消退，约一月可感受效果。因其他部位仍可能出现痤疮，建议每1~2个月进行一次持续治疗。平均3次治疗可有效抑制复发。"
+        }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "术后注意事项",
+      precautions: [
+        { content: "术后2~3天可能出现肿胀和红肿。" },
+        { content: "术后约1周避免桑拿、蒸汽浴及剧烈运动。" },
+        { content: "如感到皮肤紧绷或干燥，请充分涂抹保湿霜。" },
+        { content: "尽量避免紫外线照射，并认真涂抹防晒霜。" },
+        { content: "请避免在治疗部位使用磨砂或去角质产品。" }
+      ]
+    }
+  ]
+};
+
+// 更新：在最后的 Map 中新增 ["cn", agnesDataCN]
 export const agnesData: ProgramWithLanguage = new Map([
   ["kr", agnesDataKR],
   ["en", agnesDataEN],
   ["jp", agnesDataJP],
+  ["cn", agnesDataCN],
 ]);

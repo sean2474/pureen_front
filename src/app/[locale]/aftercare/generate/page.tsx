@@ -91,7 +91,8 @@ export default function GenerateQRPage() {
                 {{
                   kr: "한국어",
                   en: "영어",
-                  jp: "일본어"
+                  jp: "일본어",
+                  cn: "중국어"
                 }[locale]}
               </button>
             ))}

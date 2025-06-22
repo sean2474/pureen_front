@@ -221,8 +221,84 @@ export const skinBotoxDataJP: Program = {
   ]
 };
 
+export const skinBotoxDataCN: Program = {
+  id: "skinbotox",
+  title: "皮肤肉毒杆菌注射",
+  subtitle: "让松弛、皱纹肌肤宛如提拉般紧致",
+  heroImage: "/images/programs/skinbotox/hero.png",
+  description: [
+    "皮肤肉毒杆菌注射与传统用于放松肌肉以抚平皱纹的“肉毒杆菌毒素”（Botox）不同，因其注射于皮肤表层而得名。",
+    "所用的皮肤肉毒素（Derma toxin）将少量肉毒杆菌毒素分散注入真皮多处，而非肌肉，能有效提升细纹、提拉松弛肌肤并收缩毛孔。"
+  ],
+  sections: [
+    {
+      type: "about",
+      title: "什么是皮肤肉毒杆菌注射？",
+      subtitle: "Skin Botox",
+      content:
+        "“Derma toxin”由“Derma”（真皮）和“Botulinum toxin”（肉毒杆菌毒素）组合而成。"
+        + "与传统注射至肌肉的Botox不同，皮肤肉毒杆菌注射将毒素注入真皮层，有助于改善细纹、提升皮肤弹性及收紧毛孔。"
+    },
+    {
+      type: "treatmentSteps",
+      title: "与传统Botox的不同",
+      steps: [
+        {
+          title: "皮肤肉毒杆菌注射",
+          description:
+            "- 广泛注射于真皮层\n"
+            + "- 改善皮肤弹性、细纹和提拉效果\n"
+            + "- 全脸紧致提升\n"
+            + "- 优化整体肤质",
+          image: "/images/programs/skinbotox/1.png"
+        },
+        {
+          title: "传统Botox",
+          description:
+            "- 将少量肉毒杆菌毒素注射于肌肉局部以放松肌肉\n"
+            + "- 采用中胚层疗法形式，将少量分散注射于真皮多处",
+          image: "/images/programs/skinbotox/2.jpg"
+        }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "适用人群",
+      precautions: [
+        { content: "有额头、眼周或眉间细纹困扰者" },
+        { content: "为皮肤松弛、弹性下降感到烦恼者" },
+        { content: "想改善粗大毛孔和粗糙肤质者" },
+        { content: "对方颌突出和皮肤松垂感到困扰者" },
+        { content: "对暗沉肤色和黑眼圈感到烦恼者" }
+      ]
+    },
+    {
+      type: "featureGrid",
+      title: "紧致弹润肌肤方案",
+      subtitle: "Skin Botox",
+      columns: 4,
+      features: [
+        { title: "额头/眉间", description: "细纹改善" },
+        { title: "眼周/口周", description: "细纹改善" },
+        { title: "咬肌", description: "肌肉放松" },
+        { title: "斜方肌", description: "颈纹改善" }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "术后注意事项",
+      precautions: [
+        { content: "术后可能出现酸胀感、轻微肿胀和淤青，但会随时间自然消退。" },
+        { content: "术后3~5小时内请勿平躺，以防药物扩散至周围肌肉。" },
+        { content: "施术当日可洗脸和淋浴，但请避免桑拿、蒸汽房及剧烈运动。" }
+      ]
+    }
+  ]
+};
+
 export const skinBotoxData: ProgramWithLanguage = new Map([
   ["kr", skinBotoxDataKR],
   ["en", skinBotoxDataEN],
   ["jp", skinBotoxDataJP],
+  ["cn", skinBotoxDataCN],
 ]);

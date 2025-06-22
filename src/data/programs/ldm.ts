@@ -304,8 +304,61 @@ export const ldmDataJP: Program = {
   ]
 };
 
+export const ldmDataCN: Program = {
+  id: "ldm",
+  title: "欧洲顶级LDM",
+  subtitle: "锁定肌肤老化根源",
+  heroImage: "/images/programs/ldm/hero.png",
+  description: [
+    "LDM激光靶向肌肤老化根源，平衡透明质酸（GAG），让肌肤保持水润饱满。"
+  ],
+  sections: [
+    {
+      type: "keyPoints",
+      title: "LDM治疗效果",
+      points: [
+        { title: "透明质酸", content: "平衡透明质酸（GAG），打造水润亮泽肌肤。" },
+        { title: "肌肤平衡提升", content: "促进均衡皮肤组织表达，带来卓越的肌肤平衡效果。" },
+        { title: "肌肤防御力增强", content: "缓解肌肤问题和病症诱发，提升肌肤防御力。" },
+        { title: "胶原蛋白", content: "持续支持胶原蛋白生成。" }
+      ]
+    },
+    {
+      type: "processSteps",
+      title: "LDM的优势",
+      steps: [
+        { step: 1, title: "无痛无肿胀，无恢复期。（治疗无需麻醉膏）", description: "" },
+        { step: 2, title: "专利LDM(Local Dynamic Micro wave)技术，治疗后即可感受肌质与肤色改善。", description: "" },
+        { step: 3, title: "在无刺激情况下健康改善肌肤。", description: "" },
+        { step: 4, title: "可与紧致/提升美容治疗同时进行肌肤问题改善。", description: "" },
+        { step: 5, title: "与其他治疗（激光、射频、填充、手术等）联合，可提高效果并减少副作用。", description: "" }
+      ]
+    },
+    {
+      type: "beforeAfter",
+      title: "LDM治疗前后肌肤",
+      items: [
+        { title: "酸性保护膜与水分改善", before: "/images/programs/ldm/before1-en.jpg", after: "/images/programs/ldm/after1-en.jpg" },
+        { title: "肌肤表面弹性提升", before: "/images/programs/ldm/before2-en.jpg", after: "/images/programs/ldm/after2-en.jpg" }
+      ]
+    },
+    {
+      type: "featureGrid",
+      title: "多种LDM治疗方案",
+      columns: 2,
+      features: [
+        { title: "水滴提拉", description: "有效改善肌肤水润、弹性、细纹和毛孔。" },
+        { title: "LDM自体再生术", description: "促进真皮层再生，有效改善毛孔、肤色及肌肤问题。" },
+        { title: "LDM面部红斑疗法", description: "改善肤质、毛孔、面部红斑及肌肤问题。" },
+        { title: "LDM青春疫苗", description: "有效改善肤质、毛孔，预防和减少痤疮及红肿。" }
+      ]
+    }
+  ]
+};
+
 export const ldmData: ProgramWithLanguage = new Map([
   ["kr", ldmDataKR],
   ["en", ldmDataEN],
   ["jp", ldmDataJP],
+  ["cn", ldmDataCN],
 ]);

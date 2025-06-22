@@ -3,7 +3,6 @@ import { DeviceType } from "./bit-index";
 
 export const afterCareSentences: Map<Locale, [string, DeviceType[]][]> = new Map([
   ["en", [
-    // Juvelook After Care
     [
       "Pain, bruising, and mild swelling may occur after the procedure, typically resolving within seven days.",
       ["juvelook"]
@@ -28,8 +27,6 @@ export const afterCareSentences: Map<Locale, [string, DeviceType[]][]> = new Map
       "Please avoid steam rooms, saunas, swimming pools for a week following the procedure.",
       ["juvelook"]
     ],
-
-    // Skin Botox After Care
     [
       "Avoid skincare products containing irritating ingredients such as retinoids or vitamin C for seven days.",
       ["skin-botox"]
@@ -50,14 +47,10 @@ export const afterCareSentences: Map<Locale, [string, DeviceType[]][]> = new Map
       "Stay well-hydrated and apply moisturizers and sunscreen diligently.",
       ["skin-botox"]
     ],
-
-    // Skin Booster & Toning Laser (spot mode) shared
     [
       "Please avoid using scrubs for one week after the procedure.",
       ["skin-booster", "toning-laser-spot"]
     ],
-
-    // Skin Booster After Care
     [
       "You may notice embossing and redness in the treated area up to a week.",
       ["skin-booster"]
@@ -78,8 +71,6 @@ export const afterCareSentences: Map<Locale, [string, DeviceType[]][]> = new Map
       "If redness persists after seven days or facial swelling develops, please contact our office.",
       ["skin-booster"]
     ],
-
-    // Hair Removal After Care
     [
       "Apply regeneration or anti-inflammatory cream to the hair removal area daily for three days.",
       ["hair-removal"]
@@ -100,8 +91,6 @@ export const afterCareSentences: Map<Locale, [string, DeviceType[]][]> = new Map
       "Please shave 2-3 days prior to your next treatment.",
       ["hair-removal"]
     ],
-
-    // Toning Laser (spot mode) After Care
     [
       "Apply regeneration or anti-inflammatory cream to the treated area daily for three days.",
       ["toning-laser-spot"]
@@ -118,20 +107,14 @@ export const afterCareSentences: Map<Locale, [string, DeviceType[]][]> = new Map
       "Once the scabs have fallen off, avoid strong sun exposure. Additionally, refrain from using saunas for about a week.",
       ["toning-laser-spot"]
     ],
-
-    // Shared sauna/steam rule
     [
       "Refrain from using steam rooms and saunas for one week.",
       ["skin-botox", "thermage"]
     ],
-
-    // Shared burn warning
     [
       "In rare instances, burns can develop; please contact our office immediately if this happens.",
       ["thermage", "ultherapy"]
     ],
-
-    // Thermage After Care
     [
       "Please avoid applying ice or cool packs to the treated areas.",
       ["thermage"]
@@ -140,8 +123,6 @@ export const afterCareSentences: Map<Locale, [string, DeviceType[]][]> = new Map
       "Mild redness or swelling may occur, which is normal and should resolve within 1-2 days.",
       ["thermage"]
     ],
-
-    // CO2 Laser After Care (part 1)
     [
       "Cleanse your face while keeping the Duoderm on the procedure site.",
       ["co2-laser"]
@@ -166,8 +147,6 @@ export const afterCareSentences: Map<Locale, [string, DeviceType[]][]> = new Map
       "There will be no scab formation, but a red mark will remain.",
       ["co2-laser"]
     ],
-
-    // CO2 Laser After Care (part 2)
     [
       "At this stage, we recommend applying ample sunscreen to prevent hyperpigmentation.",
       ["co2-laser"]
@@ -188,8 +167,6 @@ export const afterCareSentences: Map<Locale, [string, DeviceType[]][]> = new Map
       "Lesions may recur, and retreatment is recommended after six weeks. Please note that a separate fee will apply for the second treatment.",
       ["co2-laser"]
     ],
-
-    // Ultherapy After Care
     [
       "Please avoid using ice packs for about a week after the procedure.",
       ["ultherapy"]
@@ -210,8 +187,6 @@ export const afterCareSentences: Map<Locale, [string, DeviceType[]][]> = new Map
       "Thin lines or marks around the eyes may develop, but these are common and should disappear within 2-3 weeks.",
       ["ultherapy"]
     ],
-
-    // Potenza (microneedling) After Care
     [
       "Please avoid using scrubs for one week following the procedure.",
       ["potenza"]
@@ -236,8 +211,6 @@ export const afterCareSentences: Map<Locale, [string, DeviceType[]][]> = new Map
       "Additionally, avoid saunas for about a week.",
       ["potenza"]
     ],
-
-    // Botox Injection After Care (shared)
     [
       "Avoid saunas, steam rooms, alcohol consumption, and strenuous activities for one day. You may wash your face and apply makeup today.",
       ["wrinkle-botox", "jaw-botox", "trapezius-botox", "hyperhidrosis-botox"]
@@ -246,8 +219,6 @@ export const afterCareSentences: Map<Locale, [string, DeviceType[]][]> = new Map
       "If you experience pain or swelling at the injection site, please contact our office.",
       ["wrinkle-botox", "jaw-botox", "trapezius-botox", "hyperhidrosis-botox"]
     ],
-
-    // Specific Botox After Care
     [
       "Wrinkles: Effects appear within 2 to 7 days. Repeat treatments are recommended every 6 months.",
       ["wrinkle-botox"]
@@ -265,8 +236,6 @@ export const afterCareSentences: Map<Locale, [string, DeviceType[]][]> = new Map
       ["hyperhidrosis-botox"]
     ]
   ]],
-
-  // Korean version
   ["kr", [
     [
       "시술 후 통증, 멍 및 가벼운 부기가 발생할 수 있으며, 일반적으로 7일 이내에 가라앉습니다.",
@@ -514,8 +483,6 @@ export const afterCareSentences: Map<Locale, [string, DeviceType[]][]> = new Map
       ["hyperhidrosis-botox"]
     ]
   ]],
-
-  // Japanese version
   ["jp", [
     [
       "施術後に痛み、あざ、軽度の腫れが生じることがあり、通常7日以内に治まります。",
@@ -760,6 +727,240 @@ export const afterCareSentences: Map<Locale, [string, DeviceType[]][]> = new Map
     ],
     [
       "多汗症：3～4日で効果が現れ、6～12ヶ月ごとの再施術を推奨します。",
+      ["hyperhidrosis-botox"]
+    ]
+  ]],
+  ["cn", [
+    [
+      "手术后可能出现疼痛、淤青和轻度肿胀，通常在七天内消退。",
+      ["juvelook"]
+    ],
+    [
+      "如果疼痛和淤青持续存在，请联系我们。",
+      ["juvelook"]
+    ],
+    [
+      "建议在肿胀和红肿消退前，避免剧烈的户外活动。",
+      ["juvelook"]
+    ],
+    [
+      "在皮下可能形成小硬块，可通过触摸感觉到。为预防硬块，建议在五天内每天进行五次、每次五分钟的按摩（5-5-5规则）。",
+      ["juvelook"]
+    ],
+    [
+      "平均需要 3 到 5 次治疗，间隔 3-6 周。",
+      ["juvelook"]
+    ],
+    [
+      "术后一周内请避免使用蒸汽房、桑拿和游泳池。",
+      ["juvelook"]
+    ],
+    [
+      "术后一周内避免使用含视黄醇或维生素C等刺激性成分的护肤品。",
+      ["skin-botox"]
+    ],
+    [
+      "治疗部位可能出现凹凸不平和红肿，持续时间可达一周。",
+      ["skin-botox"]
+    ],
+    [
+      "可能出现淤青，一般在 3-10 天内消退。",
+      ["skin-botox"]
+    ],
+    [
+      "一周内您会发现毛孔收缩，肤质改善。",
+      ["skin-botox"]
+    ],
+    [
+      "请保持良好补水，勤涂保湿霜和防晒霜。",
+      ["skin-botox"]
+    ],
+    [
+      "术后一周内请勿使用磨砂膏。",
+      ["skin-booster", "toning-laser-spot"]
+    ],
+    [
+      "治疗部位可能出现凹凸不平和红肿，持续可达一周。",
+      ["skin-booster"]
+    ],
+    [
+      "术后一周内避免使用含视黄醇或维生素C等刺激性成分的护肤品。",
+      ["skin-booster"]
+    ],
+    [
+      "外出时请额外涂抹防晒霜，并继续您的常规护肤程序。",
+      ["skin-booster"]
+    ],
+    [
+      "治疗部位可能出现红肿和淤青，但通常会自行消退。",
+      ["skin-booster"]
+    ],
+    [
+      "如红肿在七天后仍未消退或出现面部肿胀，请联系我们。",
+      ["skin-booster"]
+    ],
+    [
+      "在脱毛部位每天涂抹再生或抗炎霜，持续三天。",
+      ["hair-removal"]
+    ],
+    [
+      "请避免打蜡和日光浴，以免降低治疗效果。",
+      ["hair-removal"]
+    ],
+    [
+      "治疗部位感到刺痛和压痛属于正常，但如持续超过 5-7 天，请联系我们。",
+      ["hair-removal"]
+    ],
+    [
+      "术后一周内请勿使用蒸汽房和桑拿，并在治疗部位涂抹防晒霜。",
+      ["hair-removal"]
+    ],
+    [
+      "请在下次治疗前 2-3 天剃毛。",
+      ["hair-removal"]
+    ],
+    [
+      "在治疗部位每天涂抹再生或抗炎霜，持续三天。",
+      ["toning-laser-spot"]
+    ],
+    [
+      "术后一周外出时请额外涂抹防晒霜，并继续常规护肤。",
+      ["toning-laser-spot"]
+    ],
+    [
+      "治疗部位可能结痂，通常在 4-5 天内脱落，但可能持续超过七天。",
+      ["toning-laser-spot"]
+    ],
+    [
+      "痂脱落后请避免强烈日晒，并在一周内避免桑拿。",
+      ["toning-laser-spot"]
+    ],
+    [
+      "术后一周内请勿使用蒸汽房和桑拿。",
+      ["skin-botox", "thermage"]
+    ],
+    [
+      "极少数情况下可能出现烧伤，如发生请立即联系我们。",
+      ["thermage", "ultherapy"]
+    ],
+    [
+      "请避免在术区使用冰袋或冷敷包。",
+      ["thermage"]
+    ],
+    [
+      "可能出现轻度红肿，1-2 天内消退属于正常。",
+      ["thermage"]
+    ],
+    [
+      "清洁面部时请保持 Duoderm 贴敷在术区。",
+      ["co2-laser"]
+    ],
+    [
+      "待部位干燥后，去除旧 Duoderm 并贴上新的。Duoderm 可促进皮肤再生而不形成痂。",
+      ["co2-laser"]
+    ],
+    [
+      "如 Duoderm 下出现出血，请轻柔取下，用棉棒或纱布清洁后再贴新的。",
+      ["co2-laser"]
+    ],
+    [
+      "无需额外使用药膏。",
+      ["co2-laser"]
+    ],
+    [
+      "建议面部使用 Duoderm 贴 7-10 天，身体部位约 14 天。",
+      ["co2-laser"]
+    ],
+    [
+      "术后不会形成痂，但会留下红印。",
+      ["co2-laser"]
+    ],
+    [
+      "此阶段请充分涂抹防晒霜以防色素沉着。",
+      ["co2-laser"]
+    ],
+    [
+      "红印可持续超过一个月，请避免使用磨砂和去角质，减少刺激接触。",
+      ["co2-laser"]
+    ],
+    [
+      "请避免桑拿、长时间沐浴或蒸汽房等高温环境。",
+      ["co2-laser"]
+    ],
+    [
+      "术后一周内请避免饮酒。",
+      ["co2-laser"]
+    ],
+    [
+      "病变可能会复发，建议六周后再治疗，二次治疗费用另计。",
+      ["co2-laser"]
+    ],
+    [
+      "术后一周内请勿使用冰袋。",
+      ["ultherapy"]
+    ],
+    [
+      "治疗部位可能出现轻度肿胀。",
+      ["ultherapy"]
+    ],
+    [
+      "触及时可能感到麻木和轻微压痛，可持续至四周。",
+      ["ultherapy"]
+    ],
+    [
+      "术后一周内请避免桑拿和热气房。",
+      ["ultherapy"]
+    ],
+    [
+      "眼周可能出现细纹或痕迹，但通常在 2-3 周内消失。",
+      ["ultherapy"]
+    ],
+    [
+      "术后一周内请勿使用磨砂膏。",
+      ["potenza"]
+    ],
+    [
+      "外出活动前请额外涂抹防晒霜。",
+      ["potenza"]
+    ],
+    [
+      "术后 2-3 天内，请避免使用含酒精、维生素C或视黄醇的产品。",
+      ["potenza"]
+    ],
+    [
+      "术后可能出现暂时性痤疮，但应自然消退。",
+      ["potenza"]
+    ],
+    [
+      "治疗部位红肿属于正常，通常在 2-3 天内消退。",
+      ["potenza"]
+    ],
+    [
+      "此外，请在一周内避免桑拿。",
+      ["potenza"]
+    ],
+    [
+      "术后一天内请避免桑拿、蒸汽房、饮酒和剧烈运动，当日可洗脸和化妆。",
+      ["wrinkle-botox", "jaw-botox", "trapezius-botox", "hyperhidrosis-botox"]
+    ],
+    [
+      "如注射部位出现疼痛或肿胀，请联系我们。",
+      ["wrinkle-botox", "jaw-botox", "trapezius-botox", "hyperhidrosis-botox"]
+    ],
+    [
+      "除皱：效果在 2-7 天内显现，建议每六个月重复治疗。",
+      ["wrinkle-botox"]
+    ],
+    [
+      "下颌：效果在 1-2 周内显现，建议每六个月或根据需要重复治疗。",
+      ["jaw-botox"]
+    ],
+    [
+      "斜方肌：效果在 1-2 周内显现，建议每六个月或根据需要重复治疗。",
+      ["trapezius-botox"]
+    ],
+    [
+      "多汗症：效果在 3-4 天内显现，建议每 6-12 个月重复治疗。",
       ["hyperhidrosis-botox"]
     ]
   ]]

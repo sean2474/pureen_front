@@ -187,8 +187,72 @@ export const ultheraDataJP: Program = {
   ]
 };
 
+export const ultheraDataCN: Program = {
+  id: "ulthera",
+  title: "Ulthera",
+  subtitle: "超声影像无切口提拉系统",
+  heroImage: "/images/programs/ulthera/hero.png",
+  description: [
+    "Ulthera 是首款采用高密度聚焦超声（HIFU-Knife）技术的无切口美容仪器。",
+    "凭借超声影像功能，可实时可视化治疗层，实现安全精确的施术。"
+  ],
+  sections: [
+    {
+      type: "about",
+      title: "什么是 Ulthera？",
+      subtitle: "Ulthera",
+      content:
+        "借助内置影像可确认目标，将超声聚焦于表皮下 3~4.5 毫米深处的结缔组织（SMAS+真皮+筋膜）。" +
+        "形成热凝固区，即刻启动紧肤和伤口愈合过程。" +
+        "细胞因子释放激活成纤维细胞生成新胶原，对改善皱纹和松弛、肌肤再生起关键作用。"
+    },
+    {
+      type: "precautions",
+      title: "适用人群",
+      precautions: [
+        { content: "想要无切口提拉的人群" },
+        { content: "担心面部轮廓下垂的人群" },
+        { content: "关注肌肤松弛和皱纹的人群" },
+        { content: "希望即效性和短恢复期的人群" }
+      ]
+    },
+    {
+      type: "featureGrid",
+      title: "Ulthera 施术流程",
+      features: [
+        {
+          title: "STEP. 1",
+          description: "随年龄增长，组织变化导致皱纹和松弛。",
+          icon: "/images/programs/ulthera/step-1.jpg"
+        },
+        {
+          title: "STEP. 2",
+          description: "以非侵入方式释放超声能量，促进胶原再生。",
+          icon: "/images/programs/ulthera/step-2.jpg"
+        },
+        {
+          title: "STEP. 3",
+          description: "效果逐步显现，并在数月内持续。",
+          icon: "/images/programs/ulthera/step-3.jpg"
+        }
+      ]
+    },
+    {
+      type: "precautions",
+      title: "术后注意事项",
+      precautions: [
+        { content: "术后一周左右可能出现淤青或肿胀，但会自然消退。" },
+        { content: "请勿摩擦或压迫治疗部位。" },
+        { content: "一周内避免桑拿、剧烈运动、按摩和蒸汽浴。" },
+        { content: "一周内尽量避免饮酒和吸烟。" }
+      ]
+    }
+  ]
+};
+
 export const ultheraData: ProgramWithLanguage = new Map([
   ["kr", ultheraDataKR],
   ["en", ultheraDataEN],
   ["jp", ultheraDataJP],
+  ["cn", ultheraDataCN],
 ]);
